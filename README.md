@@ -112,6 +112,9 @@ npm.cmd run review -- report-xxxx --supersede
 后续 Agent 接手、内容维护、报告审核和发布排障见
 [docs/agent-handover.md](docs/agent-handover.md)。
 
+2026-11-26 本地界面优化、版本恢复方法与验证记录见
+[docs/ui-craft-refresh-2026-11-26.md](docs/ui-craft-refresh-2026-11-26.md)。
+
 ## 数据与安全边界
 
 - 不提交原始 XLSX、DOCX、内部 PDF 或企业机密资料。

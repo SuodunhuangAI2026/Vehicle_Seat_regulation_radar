@@ -1,30 +1,36 @@
 import { Link } from "react-router-dom";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ChangeCard } from "../components/ChangeCard";
+import { Icon } from "../components/Icon";
 import { MetricCard } from "../components/MetricCard";
 import { ReportCard } from "../components/ReportCard";
 import { StatusBadge } from "../components/StatusBadge";
+import { groupStandards } from "../lib/filters";
 import {
   formatDate,
   formatDateTime,
   publicAssetPath,
   relativeRunLabel,
+  reviewLabels,
 } from "../lib/format";
 import type {
   ImportReport,
+  KnowledgeItem,
   MonitorMeta,
+  NewsFeedItem,
   RegulationChange,
   ReportRecord,
+  ReviewStatus,
   SourceHealth,
   SourceRecord,
   StandardRecord,
-  KnowledgeItem,
-  NewsFeedItem,
 } from "../types";
 
 type HeadlineItem = NewsFeedItem & {
   opensReport?: boolean;
   reportPriority?: number;
+  reviewStatus?: ReviewStatus;
+  summary?: string;
 };
 
 function HeadlineLink({
@@ -38,21 +44,17 @@ function HeadlineLink({
   children: ReactNode;
   onClick?: () => void;
 }) {
-  if (item.opensReport) {
-    return (
-      <a
-        className={className}
-        href={item.href}
-        target="_blank"
-        rel="noreferrer noopener"
-        onClick={onClick}
-      >
-        {children}
-      </a>
-    );
-  }
-
-  return (
+  return item.opensReport ? (
+    <a
+      className={className}
+      href={item.href}
+      target="_blank"
+      rel="noreferrer noopener"
+      onClick={onClick}
+    >
+      {children}
+    </a>
+  ) : (
     <Link className={className} to={item.href} onClick={onClick}>
       {children}
     </Link>
@@ -74,7 +76,6 @@ export function OverviewPage({
   sources,
   changes,
   reports,
-  importReport,
   meta,
   knowledge,
   newsfeed,
@@ -89,11 +90,12 @@ export function OverviewPage({
   newsfeed: NewsFeedItem[];
 }) {
   const pending = changes.filter((change) => change.reviewStatus === "draft");
-  const highImpact = changes.filter((change) =>
+  const highImpact = pending.filter((change) =>
     ["critical", "high"].includes(change.severity),
   );
   const health = meta.sourceHealth ?? [];
   const healthCounts = sourceStatusCounts(health);
+  const checkedSources = healthCounts.unchanged + healthCounts.changed;
   const latestReport = [...reports].sort((a, b) =>
     b.generatedAt.localeCompare(a.generatedAt),
   )[0];
@@ -101,19 +103,20 @@ export function OverviewPage({
   for (const report of reports) {
     for (const changeId of report.changeIds) {
       const current = reportByChangeId.get(changeId);
-      if (!current || report.generatedAt > current.generatedAt) {
+      if (!current || report.generatedAt > current.generatedAt)
         reportByChangeId.set(changeId, report);
-      }
     }
   }
   const systemCounts = standards.reduce<Record<string, number>>((acc, item) => {
     acc[item.system] = (acc[item.system] ?? 0) + 1;
     return acc;
   }, {});
-  const dominantSystems = Object.entries(systemCounts)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 5);
-
+  const dominantSystems = Object.entries(systemCounts).sort(
+    (a, b) => b[1] - a[1],
+  );
+  const recentChanges = [...changes]
+    .sort((a, b) => b.detectedAt.localeCompare(a.detectedAt))
+    .slice(0, 3);
   const changeNews: HeadlineItem[] = [...changes]
     .filter((change) => change.reviewStatus !== "rejected")
     .map((change) => {
@@ -130,6 +133,8 @@ export function OverviewPage({
         updatedAt:
           reportHref && report ? report.generatedAt : change.detectedAt,
         reportPriority: reportHref ? 1 : 0,
+        reviewStatus: change.reviewStatus,
+        summary: report?.summary ?? change.summaryZh,
       };
     })
     .sort(
@@ -144,18 +149,49 @@ export function OverviewPage({
       : [...newsfeed]
           .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
           .slice(0, 5);
-
   const [activeNews, setActiveNews] = useState(0);
-  const newsTimer = useRef<number | null>(null);
+  const [autoPlaying, setAutoPlaying] = useState(true);
+  const [hovered, setHovered] = useState(false);
+  const [focusWithin, setFocusWithin] = useState(false);
+  const [reducedMotion, setReducedMotion] = useState(
+    () =>
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+  );
+  const touchStart = useRef<number | null>(null);
+  const activeIndex = topNews.length ? activeNews % topNews.length : 0;
+  const currentNews = topNews[activeIndex];
+
   useEffect(() => {
-    newsTimer.current = window.setInterval(() => {
-      setActiveNews((current) => (topNews.length ? (current + 1) % topNews.length : 0));
-    }, 5000);
-    return () => {
-      if (newsTimer.current !== null) window.clearInterval(newsTimer.current);
-    };
-  }, [topNews.length]);
-  const currentNews = topNews[activeNews];
+    if (typeof window.matchMedia !== "function") return;
+    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const sync = () => setReducedMotion(preference.matches);
+    sync();
+    preference.addEventListener("change", sync);
+    return () => preference.removeEventListener("change", sync);
+  }, []);
+
+  useEffect(() => {
+    if (
+      !autoPlaying ||
+      hovered ||
+      focusWithin ||
+      reducedMotion ||
+      topNews.length < 2
+    )
+      return;
+    const timer = window.setInterval(
+      () => setActiveNews((current) => (current + 1) % topNews.length),
+      5000,
+    );
+    return () => window.clearInterval(timer);
+  }, [autoPlaying, hovered, focusWithin, reducedMotion, topNews.length]);
+
+  function selectNews(index: number) {
+    if (!topNews.length) return;
+    setActiveNews((index + topNews.length) % topNews.length);
+    setAutoPlaying(false);
+  }
 
   const topKnowledge = [...knowledge]
     .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
@@ -163,297 +199,453 @@ export function OverviewPage({
 
   return (
     <div className="overview-page">
-      {topNews.length === 0 ? (
-        <section className="hero">
-          <div className="hero-copy">
-            <span className="eyebrow">
-              Regulatory intelligence / M1 seat systems
-            </span>
-            <h1>
-              <span>SeatScope</span>
-              <small>座椅法规雷达</small>
-            </h1>
-            <p className="hero-lead">
-              为 M1 座椅、固定点与头枕建立一条可追溯的法规变更链路：官方信源采集、
-              AI 辅助对比、人工审核，再交由锁老师决定是否发送飞书。
-            </p>
-            <div className="hero-actions">
-              <Link className="button button-primary" to="/changes">
-                查看变更雷达
-              </Link>
-              <Link className="button button-quiet" to="/standards">
-                浏览 {standards.length} 条标准
-              </Link>
-            </div>
-          </div>
-          <div className="hero-radar" aria-hidden="true">
-            <span className="radar-ring ring-one" />
-            <span className="radar-ring ring-two" />
-            <span className="radar-ring ring-three" />
-            <span className="radar-axis axis-x" />
-            <span className="radar-axis axis-y" />
-            <span className="radar-sweep" />
-            <span className="radar-blip blip-one" />
-            <span className="radar-blip blip-two" />
-            <span className="radar-blip blip-three" />
-            <div className="radar-caption">
-              <b>M1</b>
-              <span>SEAT / RESTRAINT / HEADREST</span>
-            </div>
-          </div>
-          <div className="hero-status">
-            <span className="live-dot" />
-            <div>
-              <strong>
-                {meta.lastSuccessfulRun ? "监控数据已载入" : "等待首次监控运行"}
-              </strong>
-              <small>
-                最近成功 {relativeRunLabel(meta.lastSuccessfulRun)} ·{" "}
-                {formatDateTime(meta.lastSuccessfulRun)}
-              </small>
-            </div>
-          </div>
-        </section>
-      ) : (
-        <section
-          className="hero-carousel"
-          aria-roledescription="carousel"
-          aria-label="变化报告头条轮播"
-        >
-          <div className="hero-carousel-radar" aria-hidden="true">
-            <span className="radar-ring ring-one" />
-            <span className="radar-ring ring-two" />
-            <span className="radar-ring ring-three" />
-            <span className="radar-axis axis-x" />
-            <span className="radar-axis axis-y" />
-            <span className="radar-sweep" />
-            <span className="radar-blip blip-one" />
-            <span className="radar-blip blip-two" />
-            <span className="radar-blip blip-three" />
-            <div className="radar-caption">
-              <b>M1</b>
-              <span>SEAT / RESTRAINT / HEADREST</span>
-            </div>
-          </div>
-          <div className="hero-carousel-main" aria-live="polite">
-            <span className="hero-carousel-kicker">
-              SeatScope · M1 座椅法规雷达 · 锁老师
-            </span>
-            <div className="hero-carousel-topline">
-              <span className="eyebrow">Change headlines</span>
-              <StatusBadge value={currentNews.severity} />
-            </div>
-            <HeadlineLink
-              className="hero-carousel-title"
-              item={currentNews}
-            >
-              <h1>{currentNews.title}</h1>
-            </HeadlineLink>
-            <p className="hero-carousel-date">
-              {formatDateTime(currentNews.updatedAt)} ·{" "}
-              {currentNews.opensReport ? "已完成审核稿" : "官方信源监测"}
-            </p>
-            <div className="hero-carousel-actions">
-              <Link className="button button-primary" to="/changes">
-                查看变更雷达
-              </Link>
-              <HeadlineLink
-                className="button button-quiet"
-                item={currentNews}
-              >
-                阅读本条
-              </HeadlineLink>
-            </div>
-            <div className="hero-carousel-dots" aria-label="轮播指示器">
-              {topNews.map((item, index) => (
-                <button
-                  key={`${item.id}-${item.title}`}
-                  type="button"
-                  className={index === activeNews ? "is-active" : ""}
-                  aria-label={`显示第 ${index + 1} 条变化报告`}
-                  aria-current={index === activeNews ? "true" : undefined}
-                  onClick={() => setActiveNews(index)}
-                />
-              ))}
-            </div>
-          </div>
-          <aside className="hero-carousel-side" aria-label="其他变化报告">
-            <span className="hero-carousel-side-label">更多变化</span>
-            {topNews.map((item, index) =>
-              index === activeNews ? null : (
-                <HeadlineLink
-                  key={`${item.id}-${item.title}`}
-                  item={item}
-                  onClick={() => setActiveNews(index)}
-                >
-                  <StatusBadge value={item.severity} />
-                  <b>{item.title}</b>
-                </HeadlineLink>
-              ),
-            )}
-            <Link className="hero-carousel-all" to="/changes">
-              查看全部变化 <span aria-hidden="true">→</span>
-            </Link>
-          </aside>
-          <div className="hero-carousel-status">
-            <span className="live-dot" />
-            <span>
-              {meta.lastSuccessfulRun ? "监控数据已载入" : "等待首次监控运行"}
-              {" · "}
-              {relativeRunLabel(meta.lastSuccessfulRun)}
-            </span>
-          </div>
-        </section>
-      )}
+      <header className="dashboard-heading">
+        <div>
+          <h1>
+            法规总览<span className="workspace-tag">M1 座椅</span>
+          </h1>
+          <p>关注法规变化，让每一次工程判断有据可循。</p>
+        </div>
+        <Link className="button button-primary" to="/changes?review=draft">
+          查看待审核
+          <Icon name="arrow" size={16} />
+        </Link>
+      </header>
 
       <section className="metric-grid" aria-label="核心指标">
         <MetricCard
+          label="待审核"
+          value={pending.length}
+          detail={`${highImpact.length} 条高影响待审核`}
+          index={0}
+          accent="orange"
+        />
+        <MetricCard
           label="标准记录"
           value={standards.length}
-          detail={`${importReport.standards.summaryRows} 个标准号汇总`}
-          index={0}
-          accent="navy"
+          detail={`${groupStandards(standards).length} 个标准族 · ${dominantSystems.length} 个体系`}
+          index={1}
         />
         <MetricCard
           label="信源目录"
           value={sources.length}
           detail={`${sources.filter((source) => source.monitoringMode === "automated").length} 个已接自动适配器`}
-          index={1}
-          accent="green"
-        />
-        <MetricCard
-          label="待审核"
-          value={pending.length}
-          detail={`${highImpact.length} 条高影响记录`}
           index={2}
-          accent="orange"
         />
         <MetricCard
           label="审核报告"
           value={reports.length}
           detail={`${reports.filter((report) => report.reviewStatus === "approved").length} 份已批准`}
           index={3}
-          accent="red"
         />
       </section>
 
-      <div className="overview-main-grid">
-        <section className="panel panel-large">
-          <div className="section-heading">
-            <div>
-              <span className="eyebrow">Change radar</span>
-              <h2>变更雷达</h2>
+      <div className="monitor-status-strip">
+        <span>
+          <Icon name="clock" size={15} />
+          {meta.lastSuccessfulRun ? "监控数据已载入" : "等待首次监控运行"}
+        </span>
+        <span>
+          最近成功{" "}
+          <time dateTime={meta.lastSuccessfulRun}>
+            {formatDateTime(meta.lastSuccessfulRun)}
+          </time>
+          <span className="run-age">
+            {relativeRunLabel(meta.lastSuccessfulRun)}
+          </span>
+        </span>
+        <span
+          className={healthCounts.failed ? "monitor-issue" : "monitor-neutral"}
+        >
+          {health.length
+            ? `${health.length} 个信源已检查${healthCounts.failed ? ` · ${healthCounts.failed} 个抓取失败` : ""}`
+            : "尚无信源检查记录"}
+        </span>
+      </div>
+
+      {currentNews ? (
+        <section
+          className="hero-carousel"
+          aria-roledescription="carousel"
+          aria-label="变化报告头条轮播"
+          onMouseEnter={() => setHovered(true)}
+          onMouseLeave={() => setHovered(false)}
+          onFocusCapture={() => setFocusWithin(true)}
+          onBlurCapture={(event) => {
+            if (!event.currentTarget.contains(event.relatedTarget))
+              setFocusWithin(false);
+          }}
+          onTouchStart={(event) => {
+            touchStart.current = event.touches[0]?.clientX ?? null;
+          }}
+          onTouchEnd={(event) => {
+            const end = event.changedTouches[0]?.clientX;
+            if (
+              touchStart.current !== null &&
+              end !== undefined &&
+              Math.abs(end - touchStart.current) > 48
+            ) {
+              selectNews(activeIndex + (end < touchStart.current ? 1 : -1));
+            }
+            touchStart.current = null;
+          }}
+        >
+          <div className="hero-carousel-main">
+            <div className="hero-carousel-topline">
+              <span className="headline-label">
+                <Icon name="file" size={16} />
+                变化报告
+              </span>
+              <StatusBadge value={currentNews.severity} />
             </div>
-            <Link className="text-link" to="/changes">
-              全部变化 <span aria-hidden="true">→</span>
-            </Link>
+            <div
+              className="headline-content"
+              aria-live={
+                autoPlaying && !hovered && !focusWithin && !reducedMotion
+                  ? "off"
+                  : "polite"
+              }
+              aria-atomic="true"
+            >
+              <HeadlineLink className="hero-carousel-title" item={currentNews}>
+                <h2>{currentNews.title}</h2>
+              </HeadlineLink>
+              {currentNews.summary && (
+                <p className="headline-summary">{currentNews.summary}</p>
+              )}
+              <p className="hero-carousel-date">
+                <time dateTime={currentNews.updatedAt}>
+                  {formatDateTime(currentNews.updatedAt)}
+                </time>
+                <span aria-hidden="true">·</span>
+                <span>
+                  {currentNews.opensReport
+                    ? currentNews.reviewStatus === "approved"
+                      ? "已完成审核稿"
+                      : currentNews.reviewStatus &&
+                          currentNews.reviewStatus !== "draft"
+                        ? reviewLabels[currentNews.reviewStatus]
+                        : "待人工复核"
+                    : "官方信源监测"}
+                </span>
+              </p>
+            </div>
+            <div className="headline-footer">
+              <HeadlineLink
+                className="text-link headline-read"
+                item={currentNews}
+              >
+                阅读本条
+                <Icon name="arrow" size={16} />
+              </HeadlineLink>
+              <div className="carousel-controls" aria-label="变化报告切换">
+                <span className="carousel-position">
+                  {String(activeIndex + 1).padStart(2, "0")}
+                  <span> / {String(topNews.length).padStart(2, "0")}</span>
+                </span>
+                <div className="hero-carousel-dots" aria-label="轮播指示器">
+                  {topNews.map((item, index) => (
+                    <button
+                      key={item.id}
+                      type="button"
+                      className={index === activeIndex ? "is-active" : ""}
+                      aria-label={`显示第 ${index + 1} 条变化报告`}
+                      aria-current={index === activeIndex ? "true" : undefined}
+                      onClick={() => selectNews(index)}
+                    />
+                  ))}
+                </div>
+                {topNews.length > 1 && (
+                  <>
+                    <button
+                      className="icon-button"
+                      type="button"
+                      aria-label="上一条变化报告"
+                      onClick={() => selectNews(activeIndex - 1)}
+                    >
+                      <Icon name="previous" size={16} />
+                    </button>
+                    {!reducedMotion && (
+                      <button
+                        className="icon-button"
+                        type="button"
+                        aria-label={
+                          autoPlaying ? "暂停自动切换" : "继续自动切换"
+                        }
+                        onClick={() => setAutoPlaying((current) => !current)}
+                      >
+                        <Icon name={autoPlaying ? "pause" : "play"} size={14} />
+                      </button>
+                    )}
+                    <button
+                      className="icon-button"
+                      type="button"
+                      aria-label="下一条变化报告"
+                      onClick={() => selectNews(activeIndex + 1)}
+                    >
+                      <Icon name="next" size={16} />
+                    </button>
+                  </>
+                )}
+              </div>
+            </div>
           </div>
-          <div className="change-list">
-            {changes.slice(0, 3).map((change) => (
-              <ChangeCard key={change.id} change={change} compact />
+          <aside className="hero-carousel-side" aria-label="其他变化报告">
+            <span className="hero-carousel-side-label">
+              报告目录<span>{topNews.length} 条</span>
+            </span>
+            {topNews.map((item, index) => (
+              <HeadlineLink
+                key={item.id}
+                className={
+                  index === activeIndex
+                    ? "headline-index-link is-current"
+                    : "headline-index-link"
+                }
+                item={item}
+                onClick={() => selectNews(index)}
+              >
+                <span className="headline-index" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <b>{item.title}</b>
+                <Icon name="external" size={13} />
+              </HeadlineLink>
             ))}
-            {changes.length === 0 && (
-              <p className="inline-empty">本次周期未记录到可展示变化。</p>
-            )}
-          </div>
+            <Link className="hero-carousel-all" to="/changes">
+              查看全部变化
+              <Icon name="arrow" size={14} />
+            </Link>
+          </aside>
         </section>
+      ) : (
+        <section className="dashboard-empty-headline" aria-label="变化报告">
+          <Icon name="radar" size={28} />
+          <div>
+            <h2>暂无可滚动变化报告</h2>
+            <p>监测到法规变化后，报告会显示在这里。</p>
+          </div>
+          <Link className="button button-quiet" to="/standards">
+            浏览标准库
+            <Icon name="arrow" size={16} />
+          </Link>
+        </section>
+      )}
+
+      <div className="overview-main-grid">
+        <div className="overview-work">
+          <section
+            className="panel panel-large change-queue"
+            aria-labelledby="recent-changes-heading"
+          >
+            <div className="section-heading">
+              <div className="section-title">
+                <Icon name="radar" size={18} />
+                <h2 id="recent-changes-heading">变更雷达</h2>
+                <span className="panel-count">{changes.length}</span>
+              </div>
+              <Link className="text-link" to="/changes">
+                全部变化
+                <Icon name="arrow" size={14} />
+              </Link>
+            </div>
+            <div className="queue-column-labels" aria-hidden="true">
+              <span>最新变更与工程影响</span>
+              <span>检测日期</span>
+            </div>
+            <div className="change-list">
+              {recentChanges.map((change) => (
+                <ChangeCard key={change.id} change={change} compact />
+              ))}
+              {changes.length === 0 && (
+                <div className="queue-empty">
+                  <Icon name="check" size={24} />
+                  <p>本次周期未记录到可展示变化。</p>
+                  <Link className="text-link" to="/standards">
+                    查看标准库
+                    <Icon name="arrow" size={14} />
+                  </Link>
+                </div>
+              )}
+            </div>
+          </section>
+
+          <section
+            className="panel latest-report-panel"
+            aria-labelledby="latest-report-heading"
+          >
+            <div className="section-heading">
+              <div className="section-title">
+                <Icon name="file" size={18} />
+                <h2 id="latest-report-heading">最新审核稿</h2>
+              </div>
+              <Link className="text-link" to="/reports">
+                审核档案
+                <Icon name="arrow" size={14} />
+              </Link>
+            </div>
+            {latestReport ? (
+              <ReportCard report={latestReport} changes={changes} />
+            ) : (
+              <div className="report-placeholder">
+                <StatusBadge value="draft" label="待生成" />
+                <h3>尚未生成 HTML 审核稿</h3>
+                <p>完成法规变化对比后，生成的审核稿将在这里归档。</p>
+              </div>
+            )}
+          </section>
+        </div>
 
         <aside className="overview-side">
-          <section className="panel">
+          <section
+            className="panel source-health-panel"
+            aria-labelledby="source-health-heading"
+          >
             <div className="section-heading">
-              <div>
-                <span className="eyebrow">Source health</span>
-                <h2>信源健康</h2>
+              <div className="section-title">
+                <Icon name="overview" size={17} />
+                <h2 id="source-health-heading">信源健康</h2>
               </div>
+              <span className="panel-count">本次监测</span>
             </div>
             {health.length > 0 ? (
-              <div className="health-grid">
-                <span>
-                  <b>{healthCounts.unchanged}</b> 无变化
-                </span>
-                <span>
-                  <b>{healthCounts.changed}</b> 有变化
-                </span>
-                <span>
-                  <b>{healthCounts.failed}</b> 失败
-                </span>
-                <span>
-                  <b>{healthCounts.skipped}</b> 跳过
-                </span>
-              </div>
+              <>
+                <div className="health-summary">
+                  <div>
+                    <strong>
+                      {checkedSources}
+                      <small> / {health.length}</small>
+                    </strong>
+                    <span>信源完成抓取</span>
+                  </div>
+                  <Icon
+                    name={healthCounts.failed ? "alert" : "check"}
+                    size={22}
+                  />
+                </div>
+                <div className="health-segments" aria-hidden="true">
+                  {(["unchanged", "changed", "failed", "skipped"] as const)
+                    .filter((status) => healthCounts[status] > 0)
+                    .map((status) => (
+                      <span
+                        className={`health-segment-${status}`}
+                        key={status}
+                        style={{ flex: healthCounts[status] }}
+                      />
+                    ))}
+                </div>
+                <div className="health-legend">
+                  <span>
+                    <i className="health-dot-success" />
+                    无变化 {healthCounts.unchanged}
+                  </span>
+                  <span>
+                    <i className="health-dot-change" />
+                    有变化 {healthCounts.changed}
+                  </span>
+                  <span>
+                    <i className="health-dot-failure" />
+                    失败 {healthCounts.failed}
+                  </span>
+                  <span>
+                    <i className="health-dot-skipped" />
+                    跳过 {healthCounts.skipped}
+                  </span>
+                </div>
+                <ul className="health-source-list">
+                  {health.map((item) => {
+                    const source = sources.find(
+                      (entry) => entry.id === item.sourceId,
+                    );
+                    return (
+                      <li key={item.sourceId}>
+                        <div className="health-source-line">
+                          {source ? (
+                            <a
+                              href={source.url}
+                              target="_blank"
+                              rel="noreferrer noopener"
+                            >
+                              {source.name}
+                            </a>
+                          ) : (
+                            <span>{item.sourceId}</span>
+                          )}
+                          <StatusBadge value={item.status} />
+                        </div>
+                        {item.error && (
+                          <details className="health-source-detail">
+                            <summary>
+                              {item.status === "failed"
+                                ? "抓取失败详情"
+                                : "来源说明"}
+                            </summary>
+                            <p>{item.error}</p>
+                          </details>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
             ) : (
               <p className="quiet-note">
-                尚未生成来源检查状态。工作流首次运行后，此处显示每个自动适配器的检查结果。
+                尚未生成来源检查状态。首次监测完成后，这里会显示信源的检查结果。
               </p>
+            )}
+          </section>
+
+          <section
+            className="panel coverage-panel"
+            aria-labelledby="coverage-heading"
+          >
+            <div className="section-heading">
+              <div className="section-title">
+                <Icon name="library" size={17} />
+                <h2 id="coverage-heading">库内体系</h2>
+              </div>
+              <span className="panel-count">{dominantSystems.length} 类</span>
+            </div>
+            <div className="system-bars">
+              {dominantSystems.map(([system, count]) => (
+                <div className="system-bar" key={system}>
+                  <span>{system}</span>
+                  <span className="system-bar-track">
+                    <i
+                      style={{ width: `${(count / standards.length) * 100}%` }}
+                    />
+                  </span>
+                  <b>{count}</b>
+                </div>
+              ))}
+            </div>
+            {standards.length === 0 && (
+              <p className="quiet-note">标准库暂无记录。</p>
             )}
           </section>
         </aside>
       </div>
 
-      <div className="overview-lower-grid">
-        <section className="panel">
-          <div className="section-heading">
-            <div>
-              <span className="eyebrow">Coverage</span>
-              <h2>库内体系</h2>
-            </div>
-            <span className="panel-count">{Object.keys(systemCounts).length} 类</span>
-          </div>
-          <div className="system-bars">
-            {dominantSystems.map(([system, count]) => (
-              <div className="system-bar" key={system}>
-                <span>{system}</span>
-                <i style={{ width: `${(count / standards.length) * 100}%` }} />
-                <b>{count}</b>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="panel">
-          <div className="section-heading">
-            <div>
-              <span className="eyebrow">Review desk</span>
-              <h2>最新审核稿</h2>
-            </div>
-            <Link className="text-link" to="/reports">
-              审核档案
-            </Link>
-          </div>
-          {latestReport ? (
-            <ReportCard report={latestReport} changes={changes} />
-          ) : (
-            <div className="report-placeholder">
-              <StatusBadge value="draft" label="待生成" />
-              <h3>尚未生成 HTML 审核稿</h3>
-              <p>
-                只有当自动信源检测到变化，并完成结构化分析和校验后，系统才会生成独立审核稿。
-                没有 DeepSeek Key 时不会伪造分析报告。
-              </p>
-            </div>
-          )}
-        </section>
-      </div>
-
       {topKnowledge.length > 0 && (
         <section className="knowledge-panel" aria-label="法规小知识">
           <div className="section-heading">
-            <div>
-              <span className="eyebrow">Regulatory knowledge</span>
+            <div className="section-title">
+              <Icon name="info" size={18} />
               <h2>法规小知识</h2>
             </div>
+            <span className="panel-count">工程参考</span>
           </div>
           <div className="knowledge-grid">
             {topKnowledge.map((item) => (
               <article key={item.id} className="knowledge-card">
                 <h3>{item.title}</h3>
                 <p>{item.body}</p>
-                {item.source && (
-                  <footer>
-                    <span>来源：{item.source}</span>
-                    <time>{formatDate(item.updatedAt)}</time>
-                  </footer>
-                )}
+                <footer>
+                  <span>来源：{item.source || "来源待确认"}</span>
+                  <time dateTime={item.updatedAt}>
+                    {formatDate(item.updatedAt)}
+                  </time>
+                </footer>
               </article>
             ))}
           </div>
