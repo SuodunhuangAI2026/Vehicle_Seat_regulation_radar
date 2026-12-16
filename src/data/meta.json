@@ -1,39 +1,40 @@
 {
-  "lastSuccessfulRun": "2026-12-08T23:29:22.854Z",
-  "lastAttemptedRun": "2026-12-08T23:29:22.854Z",
+  "lastSuccessfulRun": "2026-12-16T09:56:06.715Z",
+  "lastAttemptedRun": "2026-12-16T09:56:06.715Z",
   "sourceHealth": [
     {
       "sourceId": "src-d74762a20471",
       "status": "failed",
-      "checkedAt": "2026-12-08T23:29:22.866Z",
+      "checkedAt": "2026-12-16T09:56:06.723Z",
       "error": "HTTP 403 Forbidden for https://unece.org/un-regulations-addenda-1958-agreement"
     },
     {
       "sourceId": "src-04c50911ee83",
       "status": "unchanged",
-      "checkedAt": "2026-12-08T23:29:23.517Z",
-      "lastSuccessAt": "2026-12-08T23:29:23.517Z",
-      "error": "eCFR 当前可用发布日期为 2026-12-02，未使用未来日期。"
+      "checkedAt": "2026-12-16T09:56:07.332Z",
+      "lastSuccessAt": "2026-12-16T09:56:07.332Z",
+      "error": "eCFR 当前可用发布日期为 2026-12-11，未使用未来日期。"
     },
     {
       "sourceId": "src-92f69b114c87",
       "status": "unchanged",
-      "checkedAt": "2026-12-08T23:29:25.672Z",
-      "lastSuccessAt": "2026-12-08T23:29:25.672Z",
-      "error": "eCFR 当前可用发布日期为 2026-12-02，未使用未来日期。"
+      "checkedAt": "2026-12-16T09:56:09.145Z",
+      "lastSuccessAt": "2026-12-16T09:56:09.145Z",
+      "error": "eCFR 当前可用发布日期为 2026-12-11，未使用未来日期。"
     },
     {
       "sourceId": "src-998c7255b8ff",
       "status": "unchanged",
-      "checkedAt": "2026-12-08T23:29:28.224Z",
-      "lastSuccessAt": "2026-12-08T23:29:28.224Z",
+      "checkedAt": "2026-12-16T09:56:11.187Z",
+      "lastSuccessAt": "2026-12-16T09:56:11.187Z",
       "error": "NHTSA 页面无法自动读取（HTTP 403 Forbidden for https://www.nhtsa.gov/laws-regulations/fmvss），本轮使用美国 GPO 2025 版 49 CFR Part 571 XML 作官方备份。"
     },
     {
       "sourceId": "src-555fab194e45",
-      "status": "unchanged",
-      "checkedAt": "2026-12-08T23:29:29.739Z",
-      "lastSuccessAt": "2026-12-08T23:29:29.739Z"
+      "status": "failed",
+      "checkedAt": "2026-12-16T09:56:11.937Z",
+      "lastSuccessAt": "2026-12-08T23:29:29.739Z",
+      "error": "HTTP 403 Forbidden for https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/motor-vehicle-safety-regulations-crc-c-1038-regulatory-change"
     }
   ],
   "promptVersion": "seats-v2",
