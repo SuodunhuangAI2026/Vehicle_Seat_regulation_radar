@@ -1,12 +1,12 @@
 {
-  "lastSuccessfulRun": "2026-12-17T08:28:17.098Z",
-  "lastAttemptedRun": "2026-12-17T08:28:17.098Z",
+  "lastSuccessfulRun": "2026-12-17T08:42:35.720Z",
+  "lastAttemptedRun": "2026-12-17T08:42:35.720Z",
   "sourceHealth": [
     {
       "sourceId": "src-d74762a20471",
       "status": "partial",
-      "checkedAt": "2026-12-17T08:28:17.183Z",
-      "lastSuccessAt": "2026-12-17T08:28:17.183Z",
+      "checkedAt": "2026-12-17T08:42:35.731Z",
+      "lastSuccessAt": "2026-12-17T08:42:35.731Z",
       "error": "UNECE 主目录无法读取（HTTP 403 Forbidden for https://unece.org/un-regulations-addenda-1958-agreement）。本轮使用联合国条约库官方备用：185 项法规登记目录，以及 R14、R16、R17、R25、R145 修订通知。最新通知：R14：C.N.292.2025（2025-06-24）；R16：C.N.197.2026 / C.N.198.2026 / C.N.199.2026（2026-06-12）；R17：C.N.21.2026（2026-01-19）；R25：C.N.298.2025（2025-06-24）；R145：C.N.336.2025（2025-06-24）。通知日期不是技术合订本版本或生效日期；此范围不包含 UNECE 全部草案、补充件及技术原文。首次成功抓取仅建立监测基线。",
       "retrievalUrls": [
         "https://treaties.un.org/Pages/Treaties.aspx?id=11&subid=B&lang=_en&clang=_en",
@@ -20,28 +20,28 @@
     {
       "sourceId": "src-04c50911ee83",
       "status": "unchanged",
-      "checkedAt": "2026-12-16T09:56:07.332Z",
-      "lastSuccessAt": "2026-12-16T09:56:07.332Z",
-      "error": "eCFR 当前可用发布日期为 2026-12-11，未使用未来日期。"
+      "checkedAt": "2026-12-17T08:42:45.629Z",
+      "lastSuccessAt": "2026-12-17T08:42:45.629Z",
+      "error": "eCFR 当前可用发布日期为 2026-12-15，未使用未来日期。"
     },
     {
       "sourceId": "src-92f69b114c87",
       "status": "unchanged",
-      "checkedAt": "2026-12-16T09:56:09.145Z",
-      "lastSuccessAt": "2026-12-16T09:56:09.145Z",
-      "error": "eCFR 当前可用发布日期为 2026-12-11，未使用未来日期。"
+      "checkedAt": "2026-12-17T08:42:47.737Z",
+      "lastSuccessAt": "2026-12-17T08:42:47.737Z",
+      "error": "eCFR 当前可用发布日期为 2026-12-15，未使用未来日期。"
     },
     {
       "sourceId": "src-998c7255b8ff",
       "status": "unchanged",
-      "checkedAt": "2026-12-16T09:56:11.187Z",
-      "lastSuccessAt": "2026-12-16T09:56:11.187Z",
+      "checkedAt": "2026-12-17T08:42:50.296Z",
+      "lastSuccessAt": "2026-12-17T08:42:50.296Z",
       "error": "NHTSA 页面无法自动读取（HTTP 403 Forbidden for https://www.nhtsa.gov/laws-regulations/fmvss），本轮使用美国 GPO 2025 版 49 CFR Part 571 XML 作官方备份。"
     },
     {
       "sourceId": "src-555fab194e45",
       "status": "failed",
-      "checkedAt": "2026-12-16T09:56:11.937Z",
+      "checkedAt": "2026-12-17T08:42:50.937Z",
       "lastSuccessAt": "2026-12-08T23:29:29.739Z",
       "error": "HTTP 403 Forbidden for https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/motor-vehicle-safety-regulations-crc-c-1038-regulatory-change"
     }
