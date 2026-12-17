@@ -11,7 +11,7 @@ import {
   formatDateTime,
   publicAssetPath,
   relativeRunLabel,
-  reviewLabels,
+  severityLabels,
 } from "../lib/format";
 import type {
   ImportReport,
@@ -67,7 +67,7 @@ function sourceStatusCounts(health: SourceHealth[]) {
       counts[item.status] += 1;
       return counts;
     },
-    { unchanged: 0, changed: 0, failed: 0, skipped: 0 },
+    { unchanged: 0, changed: 0, partial: 0, failed: 0, skipped: 0 },
   );
 }
 
@@ -95,7 +95,8 @@ export function OverviewPage({
   );
   const health = meta.sourceHealth ?? [];
   const healthCounts = sourceStatusCounts(health);
-  const checkedSources = healthCounts.unchanged + healthCounts.changed;
+  const checkedSources =
+    healthCounts.unchanged + healthCounts.changed + healthCounts.partial;
   const latestReport = [...reports].sort((a, b) =>
     b.generatedAt.localeCompare(a.generatedAt),
   )[0];
@@ -296,7 +297,20 @@ export function OverviewPage({
                 <Icon name="file" size={16} />
                 变化报告
               </span>
-              <StatusBadge value={currentNews.severity} />
+              {currentNews.reviewStatus && (
+                <StatusBadge
+                  value={currentNews.reviewStatus}
+                  label={
+                    currentNews.reviewStatus === "approved"
+                      ? "已审核"
+                      : undefined
+                  }
+                />
+              )}
+              <StatusBadge
+                value={currentNews.severity}
+                label={`影响等级：${severityLabels[currentNews.severity]}`}
+              />
             </div>
             <div
               className="headline-content"
@@ -324,7 +338,7 @@ export function OverviewPage({
                       ? "已完成审核稿"
                       : currentNews.reviewStatus &&
                           currentNews.reviewStatus !== "draft"
-                        ? reviewLabels[currentNews.reviewStatus]
+                        ? "归档审核稿"
                         : "待人工复核"
                     : "官方信源监测"}
                 </span>
@@ -506,7 +520,7 @@ export function OverviewPage({
                 <Icon name="overview" size={17} />
                 <h2 id="source-health-heading">信源健康</h2>
               </div>
-              <span className="panel-count">本次监测</span>
+              <span className="panel-count">最近检测</span>
             </div>
             {health.length > 0 ? (
               <>
@@ -516,15 +530,27 @@ export function OverviewPage({
                       {checkedSources}
                       <small> / {health.length}</small>
                     </strong>
-                    <span>信源完成抓取</span>
+                    <span>信源取得数据</span>
                   </div>
                   <Icon
-                    name={healthCounts.failed ? "alert" : "check"}
+                    name={
+                      healthCounts.failed || healthCounts.partial
+                        ? "alert"
+                        : "check"
+                    }
                     size={22}
                   />
                 </div>
                 <div className="health-segments" aria-hidden="true">
-                  {(["unchanged", "changed", "failed", "skipped"] as const)
+                  {(
+                    [
+                      "unchanged",
+                      "changed",
+                      "partial",
+                      "failed",
+                      "skipped",
+                    ] as const
+                  )
                     .filter((status) => healthCounts[status] > 0)
                     .map((status) => (
                       <span
@@ -543,6 +569,12 @@ export function OverviewPage({
                     <i className="health-dot-change" />
                     有变化 {healthCounts.changed}
                   </span>
+                  {healthCounts.partial > 0 && (
+                    <span>
+                      <i className="health-dot-change" />
+                      备用 {healthCounts.partial}
+                    </span>
+                  )}
                   <span>
                     <i className="health-dot-failure" />
                     失败 {healthCounts.failed}
@@ -573,6 +605,12 @@ export function OverviewPage({
                           )}
                           <StatusBadge value={item.status} />
                         </div>
+                        <time
+                          className="health-checked-at"
+                          dateTime={item.checkedAt}
+                        >
+                          检查于 {formatDateTime(item.checkedAt)}
+                        </time>
                         {item.error && (
                           <details className="health-source-detail">
                             <summary>
@@ -581,6 +619,16 @@ export function OverviewPage({
                                 : "来源说明"}
                             </summary>
                             <p>{item.error}</p>
+                            {item.retrievalUrls?.[0] && (
+                              <a
+                                href={item.retrievalUrls[0]}
+                                target="_blank"
+                                rel="noreferrer noopener"
+                              >
+                                打开官方备用目录{" "}
+                                <Icon name="external" size={12} />
+                              </a>
+                            )}
                           </details>
                         )}
                       </li>

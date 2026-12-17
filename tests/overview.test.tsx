@@ -74,6 +74,61 @@ it("keeps superseded report headlines visibly replaced rather than awaiting revi
   expect(within(headlines).getByText("已被替代")).toBeInTheDocument();
 });
 
+it("distinguishes an approved report from its unassessed engineering impact", () => {
+  const headlines = renderHeadlines([
+    {
+      ...sampleChanges[0],
+      reviewStatus: "approved",
+      severity: "unassessed",
+      reportPath: "reports/approved.html",
+    },
+  ]);
+  expect(within(headlines).getByText("已审核")).toHaveClass("status-positive");
+  expect(within(headlines).getByText("影响等级：未评估")).toBeInTheDocument();
+  expect(
+    within(headlines).queryByText("未评估", { exact: true }),
+  ).not.toBeInTheDocument();
+});
+
+it("discloses partial official backup coverage and links its checked source", () => {
+  const backupUrl =
+    "https://treaties.un.org/Pages/Treaties.aspx?id=11&subid=B&lang=_en&clang=_en";
+  render(
+    <MemoryRouter>
+      <OverviewPage
+        standards={sampleStandards}
+        sources={sampleSources}
+        changes={sampleChanges}
+        reports={[sampleReport]}
+        importReport={sampleImportReport}
+        knowledge={[]}
+        newsfeed={[]}
+        meta={{
+          ...sampleMeta,
+          sourceHealth: [
+            {
+              sourceId: sampleSources[0].id,
+              status: "partial",
+              checkedAt: "2026-12-17T08:03:07.790Z",
+              error: "UNECE HTTP 403；已读取官方登记目录，技术原文覆盖有限。",
+              retrievalUrls: [backupUrl],
+            },
+          ],
+        }}
+      />
+    </MemoryRouter>,
+  );
+  const health = screen.getByRole("region", { name: "信源健康" });
+  expect(within(health).getByText("官方备用")).toHaveClass("status-warning");
+  expect(
+    within(health).getByText("检查于 2026/12/17 16:03"),
+  ).toBeInTheDocument();
+  fireEvent.click(within(health).getByText("来源说明"));
+  expect(
+    within(health).getByRole("link", { name: "打开官方备用目录" }),
+  ).toHaveAttribute("href", backupUrl);
+});
+
 it("pauses automatic headlines while hovered and resumes when the pointer leaves", () => {
   vi.useFakeTimers();
   const headlines = renderHeadlines();

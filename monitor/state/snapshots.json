@@ -2282,6 +2282,972 @@
       "excerpt": "Acts and regulations | List of regulations | Motor Vehicle Safety Regulations (C.R.C., c. 1038) | About the regulations | October 21, 2020 | July 23, 2025 | January 30, 2026",
       "etag": "W/\"1794342502\"",
       "lastModified": "Tue, 10 Nov 2026 20:28:22 GMT"
+    },
+    "src-d74762a20471": {
+      "sourceId": "src-d74762a20471",
+      "sourceUrl": "https://unece.org/un-regulations-addenda-1958-agreement",
+      "fetchedAt": "2026-12-17T08:28:58.675Z",
+      "hash": "bff3182ede12569686dd666636cf2cc6e6d4ae9a2d9072e75b61d7b9000de640",
+      "title": "最新目录UN Regulations (Addenda to the 1958 Agreement) | UNECE",
+      "items": [
+        {
+          "key": "untc:XI-B-16-0",
+          "title": "United Nations Regulation No. 0. Uniform provisions concerning the International Whole Vehicle Type Approval (IWVTA). Geneva, 15 November 2017",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-0&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-1",
+          "title": "United Nations Regulation No. 1. Uniform provisions concerning the approval of motor vehicle headlamps emitting an asymmetrical passing beam and/or a driving beam and equipped with filament lamps of categories R2 and/or HS1. 8 August 1960",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-1&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-2",
+          "title": "United Nations Regulation No. 2. Uniform provisions concerning the approval of incandescent electric lamps for headlamps emitting an asymmetrical passing beam or a driving beam or both. 8 August 1960",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-2&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-3",
+          "title": "United Nations Regulation No. 3. Uniform provisions concerning the approval of retro-reflecting devices for power-driven vehicles and their trailers. Geneva, 1 November 1963",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-3&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-4",
+          "title": "United Nations Regulation No. 4. Uniform provisions concerning the approval of devices for the illumination of rear registration plates of power-driven vehicles and their trailers. Geneva, 15 April 1964",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-4&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-5",
+          "title": "United Nations Regulation No. 5. Uniform provisions concerning the approval of power-driven vehicle's \"sealed beam\" headlamps (SB) emitting a European asymmetrical passing beam or a driving beam or both. 30 September 1967",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-5&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-6",
+          "title": "United Nations Regulation No. 6. Uniform provisions concerning the approval of direction indicators for power-driven vehicles and their trailers. Geneva, 15 October 1967",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-6&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-7",
+          "title": "United Nations Regulation No. 7. Uniform provisions concerning the approval of front and rear position lamps, stop-lamps and end-outline marker lamps for motor vehicles and their trailers. Geneva, 15 October 1967",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-7&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-8",
+          "title": "United Nations Regulation No. 8. Uniform provisions concerning the approval of motor vehicle headlamps emitting an asymmetrical passing beam or a driving beam or both and equipped with halogen filament lamps (H1, H2, H3, HB3, HB4, H7, H8, H9, HIR1, HIR2 and/or H11). 15 November 1967",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-8&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-9",
+          "title": "United Nations Regulation No. 9. Uniform provisions concerning the approval of category L2, L4 and L5 vehicles with regard to sound emission.. 1 March 1969",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-9&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-10",
+          "title": "United Nations Regulation No. 10. Uniform provisions concerning the approval of vehicles with regard to electromagnetic compatibility. Geneva, 1 April 1969",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-10&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-11",
+          "title": "United Nations Regulation No. 11. Uniform provisions concerning the approval of vehicles with regard to door latches and door retention components. 1 June 1969",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-11&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-12",
+          "title": "United Nations Regulation No. 12. Uniform provisions concerning the approval of vehicles with regard to the protection of the driver against the steering mechanism in the event of impact. Geneva, 1 July 1969",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-12&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-13",
+          "title": "United Nations Regulation No. 13. Uniform provisions concerning the approval of vehicles of categories M, N and O with regard to braking. Geneva, 1 June 1970",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-13&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-13H",
+          "title": "United Nations Regulation No. 13-H. Uniform provisions concerning the approval of passenger cars with regard to braking. 11 May 1998",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-13H&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-14",
+          "title": "United Nations Regulation No. 14. Uniform provisions concerning the approval of vehicles with regard to safety-belt anchorages",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-14&chapter=11&clang=_en",
+          "version": "C.N.292.2025",
+          "publishedAt": "2025-06-24",
+          "contentHash": "8b95605927e0d9dca4a39009",
+          "summary": ".TR-2 of 19 August 2010 (Adoption); C.N.663.2011.TREATIES-3 of 13 October 2011 (proposal of amendments) and C.N.191.2012.TREATIES-XI.B.16.14 of 14 April 2012 (adoption); C.N.777.2011.TREATIES-2 of 5 January 2012 and doc. ECE/TRANS/WP.29/2011/67 (modifications); C.N.837.2011.TREATIES-2 of 26 January 2012 (proposal of amendments) and C.N.436.2012.TREATIES-XI.B.16.14 of 3 August 2012 (adoption of amendments); C.N.13.2013.TREATIES-XI.B.16.14 of 15 January 2013 (proposal of amendments) and C.N.442.2013.TREATIES-XI.B.16.14 of 24 July 2013 (adoption); C.N.978.2013.TREATIES-XI.B.16.14 of 10 December 2013 (proposal of amendments) and C.N.378.2014.TREATIES-XI.B.16.14 of 17 June 2014 (adoption); C.N.390.2015.TREATIES-XI.B.16.14 of 20 July 2015 (proposal of amendments) and C.N.18.2016.TREATIES-XI.B.16.14 of 3 February 2016 (adoption); C.N.522.2016.TREATIES-XI.B.16.14 of 9 August 2016 (proposal of amendments) and C.N.73.2017.TREATIES-XI.B.16.14 of 17 February 2017 (adoption); C.N.439.2017.TREATIES-XI.B.16.14 of 10 August 2017 (Proposal of Amendments) and C.N.94.2018.TREATIES-XI.B.16.14 of 20 February 2018 (Adoption); C.N.343.2018.TREATIES-XI.B.16.14 of 25 July 2018 (amendments); C.N.594.2018.TREATIES-XI.B.16.14 of 21 December 2018 (Corrections to United Nations Regulation No. 14); C.N.610.2018.TREATIES-XI.B.16.14 of 9 January 2019 (amendments); C.N.429.2019.TREATIES-XI.B.16.14 of 1 October 2019 (Corrections); C.N.18.2021.TREATIES-XI.B.16.14 of 27 January 2021 (amendments); C.N.196.2022.TREATIES-XI-B-16-14 of 25 July 2022 (Amendments); C.N.195.2022.TREATIES-XI-B-16-14 of 25 July 2022 (Amendments); C.N.194.2022.TREATIES-XI-B-16-14 of 25 July 2022 (Amendments); C.N.222.2024.TREATIES-XI.B.16.14 of 8 June 2024 (Amendments); C.N.292.2025.TREATIES-XI.B.16.14 of 24 June 2025 (Amendments). 1"
+        },
+        {
+          "key": "untc:XI-B-16-15",
+          "title": "United Nations Regulation No. 15. Uniform provisions concerning the approval of vehicles equipped with a positive-ignition engine or with a compression-ignition engine with regard to the emission of gaseous pollutants by the engine - method of measuring the power of positive-ignition engines - method of measuring the fuel consumption of vehicles. 1 August 1970",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-15&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-16",
+          "title": "United Nations Regulation No. 16. Uniform provisions concerning the approval of: Safety-Belts and Restraint Systems, for Occupants of PowerDriven Vehicles",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-16&chapter=11&clang=_en",
+          "version": "C.N.197.2026 / C.N.198.2026 / C.N.199.2026",
+          "publishedAt": "2026-06-12",
+          "contentHash": "15c63fbb1ad1ec63724d4ef8",
+          "summary": "(Adoption); C.N.441.2017.TREATIES-XI.B.16.16 of 10 August 2017 (Proposal of Amendments) and C.N.96.2018.TREATIES-XI.B.16.16 of 20 February 2018 (Adoption); CN.317.2018.TREATIES-XI.B.16.16 of 5 July 2018 (Corrections); CN.318.2018.TREATIES-XI.B.16.16 of 5 July 2018 (Corrections); CN.319.2018.TREATIES-XI.B.16.16 of 5 July 2018 (Corrections); CN.320.2018.TREATIES-XI.B.16.16 of 5 July 2018 (Corrections); C.N.344.2018.TREATIES-XI.B.16.16 of 25 July 2018 (amendments); C.N.611.2018.TREATIES-XI.B.16.16 of 9 January 2019 (amendments); C.N.244.2019.TREATIES-XI.B.16.16 of 14 June 2019 (Amendments); C.N.247.2019.TREATIES-XI.B.16.16 of 14 June 2019 (Amendments); C.N.248.2019.TREATIES-XI.B.16.16 of 14 June 2019 (Amendments); C.N.208.2020.TREATIES-XI.B.16.16 of 19 June 2020 (Amendments); C.N.209.2020.TREATIES-XI.B.16.16 of 19 June 2020 (Amendments); C.N.19.2021.TREATIES-XI.B.16.16 of 27 January 2021 (Amendments); C.N.179.2021.TREATIES-XI.B.16.16 of 22 June 2021 (Amendments); C.N.180.2021.TREATIES-XI.B.16.16 of 22 June 2021 (Amendments); C.N.401.2021.TREATIES-XI.B.16.16 of 28 December 2021 (Correction); C.N.197.2022.TREATIES-XI-B-16-16 of 25 July 2022 (Amendments); C.N.198.2022.TREATIES-XI-B-16-16 of 25 July 2022 (Amendments); C.N.5.2024.TREATIES-XI.B.16.16 of 15 January 2024 (amendments); C.N.231.2024.TREATIES-XI.B.16.16 of 8 June 2024 (Amendments); C.N.232.2024.TREATIES-XI.B.16.16 of 8 June 2024 (Amendments); C.N.293.2025.TREATIES-XI.B.16.16 of 24 June 2025 (Amendments); C.N.294.2025.TREATIES-XI.B.16.16 of 24 June 2025 (Amendments); C.N.20.2026.TREATIES-XI.B.16.16 of 19 January 2026 (Amendments); C.N.197.2026.TREATIES-XI.B.16.16 of 12 June 2026 (Amendments); C.N.198.2026.TREATIES-XI.B.16.16 of 12 June 2026 (Amendments); C.N.199.2026.TREATIES-XI.B.16.16 of 12 June 2026 (Amendments). 3"
+        },
+        {
+          "key": "untc:XI-B-16-17",
+          "title": "United Nations Regulation No. 17. Uniform provisions concerning the approval of vehicles with regard to the seats, their anchorages and any head restraints",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-17&chapter=11&clang=_en",
+          "version": "C.N.21.2026",
+          "publishedAt": "2026-01-19",
+          "contentHash": "1ebd2b480449382d05bb2c89",
+          "summary": "55.1999.TREATIES-1 of 19 July 1999 (modifications); C.N.425.2000.TREATIES-1 of 27 June 2000 (modifications); C.N.814.2001.TREATIES-1 of 23 August 2001 (modifications); C.N.165.2004.TREATIES-1 of 4 March 2004 and doc.TRANS/WP.29/965 (procès-verbal concerning certain modifications); C.N.1035.2004.TREATIES-1 of 4 October 2004 and doc.TRANS/WP.29/1021 (procès-verbal concerning certain modifications); C.N.1166.2006.TREATIES-1 of 11 December 2006 and doc. ECE/TRANS/WP.29/2006/114 (supplement 3 to amendments series 07) and C.N.684.2007.TREATIES-1 of 5 July 2007 (adoption); C.N.30.2009.TREATIES-1 of 22 January 2009 and doc. ECE/TRANS/WP.29/2008/107 (amendments series 08) and C.N.437.2009.TREATIES-2 of 22 July 2009 (adoption); C.N.839.2011.TREATIES-1 of 26 January 2012 (proposal of amendments) and C.N.434.2012.TREATIES-XI.B.16.17 of 3 August 2012 (adoption of amendments); C.N.982.2013.TREATIES-IX.B.16.17 of 10 December 2013 (proposal of amendments) and C.N.380.2014.TREATIES-XI.B.16.17 of 17 June 2014 (adoption); C.N.391.2015.TREATIES-XI-B-16-17 of 20 July 2015 (proposal of amendments) and C.N.19.2016.TREATIES-XI-B-16-17 of 3 February 2016 (adoption); C.N.20.2018.TREATIES-XI-B-16-17 of 19 January 2018 (Corrections); C.N.346.2018.TREATIES-XI-B-16-17 of 25 July 2018 (amendments); C.N.249.2019.TREATIES-XI.B.16.17 of 14 June 2019 (Amendments); C.N.8.2020.TREATIES-XI.B.16.17 of 14 January 2020 (Amendments); C.N.30.2020.TREATIES-XI.B.16.17 of 27 January 2020 (Correction); C.N.31.2020.TREATIES-XI.B.16.17 of 27 January 2020 (Correction); C.N.181.2021.TREATIES-XI.B.16.17 of 22 June 2021 (Amendments); C.N.233.2024.TREATIES-XI.B.16.17 of 8 June 2024 (Amendments); C.N.295.2025.TREATIES-XI.B.16.17 of 24 June 2025 (Amendments); C.N.21.2026.TREATIES-XI.B.16.17 of 19 January 2026 (Amendments). 1"
+        },
+        {
+          "key": "untc:XI-B-16-18",
+          "title": "United Nations Regulation No. 18. Uniform provisions concerning the approval of motor vehicles with regard to their protection against unauthorized use. 1 March 1971",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-18&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-19",
+          "title": "United Nations Regulation No. 19. Uniform provisions concerning the approval of power-driven vehicle front fog lamps. Geneva, 1 March 1971",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-19&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-20",
+          "title": "United Nations Regulation No. 20. Uniform provisions concerning the approval of motor vehicle headlamps emitting an asymmetrical passing beam or a driving beam or both and equipped with halogen filament lamps (H4 lamps). 1 May 1971",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-20&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-21",
+          "title": "United Nations Regulation No. 21. Uniform provisions concerning the approval of vehicles with regard to their interior fittings. Geneva, 1 December 1971",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-21&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-22",
+          "title": "United Nations Regulation No. 22. Uniform provisions concerning the approval of protective helmets, of their visors and of their accessories for drivers and passengers of motorcycles and mopeds. 1 June 1972",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-22&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-23",
+          "title": "United Nations Regulation No. 23. Uniform provisions concerning the approval of reversing and manoeuvring lamps for power-driven vehicles and their trailers. Geneva, 1 December 1971",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-23&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-24",
+          "title": "United Nations Regulation No. 24. Uniform provisions concerning: I.The approval of compression ignition (C.I.) engines with regard to the emission of visible pollutants; II. The approval of motor vehicles with regard to the installation of C.I. engines of an approved type; III.The approval of motor vehicles equipped with C.I. engines with regard to the emission of visible pollutants by t.... 15 September 1972",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-24&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-25",
+          "title": "United Nations Regulation No. 25. Uniform provisions concerning the approval of head restraints (headrests), whether or not incorporated in vehicle seats",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-25&chapter=11&clang=_en",
+          "version": "C.N.298.2025",
+          "publishedAt": "2025-06-24",
+          "contentHash": "31ba76051e2fb856eb527b75",
+          "summary": "United Nations, Treaty Series , vol. 814, p. 416 and doc. E/ECE/324-ECE/TRANS/505/Rev.1/ Add.24/Amend.1 (revised text incorporating amendments series 01); vol. 1425, p. 368 and doc. TRANS/SCI/WP29/112 and Corr.1 (amendments series 02); vol. 1462, p. 358 and doc. E/-ECE/324-ECE/TRANS/505/Rev.l/Add.24/Amend.3 (supplement l to amendments series 02); depositary notification C.N.106.1989.TREATIES-20 of 20 June 1989 and doc. TRANS/ SC1/WP29/233 (amendments series 03); C.N.232.1992.TREATIES-32 of 11 September 1992 (procès-verbal concerning certain modifications); vol. 1763, p. 289 and doc. TRANS/ SC1/WP29/358 (supplement 1 to amendments series 03); vol. 1962, p. 414 and doc. TRANS/WP.29/495 (amendments series 04); C.N.12.2009.TREATIES-1 of 15 January 2009 and doc. ECE/TRANS/WP.29/2008/108 (modifications); C.N.763.2014.TREATIES-IX.B.16.25 of 15 December 2014 (proposal of amendments) and C.N.338.2015.TREATIES-XI.B.16.25 of 19 June 2015 (adoption); C.N.298.2025.TREATIES-XI.B.16.25 of 24 June 2025 (Amendments). 1"
+        },
+        {
+          "key": "untc:XI-B-16-26",
+          "title": "United Nations Regulation No. 26. Uniform provisions concerning the approval of vehicles with regard to their external projections. Geneva, 1 July 1972",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-26&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-27",
+          "title": "United Nations Regulation No. 27. Uniform provisions concerning the approval of advance-warning triangles. 15 September 1972",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-27&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-28",
+          "title": "United Nations Regulation No. 28. Uniform provisions concerning the approval of audible warning devices and of motor vehicles with regard to their audible warning signals. 15 January 1973",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-28&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-29",
+          "title": "United Nations Regulation No. 29. Uniform provisions concerning the approval of vehicles with regard to the protection of the occupants of the cab of a commercial vehicle. 15 June 1974",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-29&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-30",
+          "title": "United Nations Regulation No. 30. Uniform provisions concerning the approval of pneumatic tyres for motor vehicles and their trailers. 1 April 1975",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-30&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-31",
+          "title": "United Nations Regulation No. 31. Uniform provisions concerning the approval of power-driven vehicle's halogen sealed-beam headlamps (HSB) emitting a European asymmetrical passing beam or a driving beam or both. Geneva, 1 May 1975",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-31&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-32",
+          "title": "United Nations Regulation No. 32. Uniform provisions concerning the approval of vehicles with regard to the behaviour of the structure of the impacted vehicle in a rear-end collision. 1 July 1975",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-32&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-33",
+          "title": "United Nations Regulation No. 33. Uniform provisions concerning the approval of vehicles with regard to the behaviour of the structure of the impacted vehicle in a head-on collision. 1 July 1975",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-33&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-34",
+          "title": "United Nations Regulation No. 34. Uniform provisions concerning the approval of vehicles with regard to the prevention of fire risks. 1 July 1975",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-34&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-35",
+          "title": "United Nations Regulation No. 35. Uniform provisions concerning the approval of vehicles with regard to the arrangement of foot controls. 10 November 1975",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-35&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-36",
+          "title": "United Nations Regulation No. 36. Uniform provisions concerning the approval of large passenger vehicles with regard to their general construction. 1 March 1976",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-36&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-37",
+          "title": "United Nations Regulation No. 37. Uniform provisions concerning the approval of filament light sources for use in approved lamps of power-driven vehicles and of their trailers. Geneva, 1 February 1978",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-37&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-38",
+          "title": "United Nations Regulation No. 38. Uniform provisions concerning the approval of rear fog lamps for power-driven vehicles and their trailers. Geneva, 1 August 1978",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-38&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-39",
+          "title": "United Nations Regulation No. 39. Uniform provisions concerning the approval of vehicles with regard to the speedometer and odometer equipment including its installation. 20 November 1978",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-39&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-40",
+          "title": "United Nations Regulation No. 40. Uniform provisions concerning the approval of motorcycles equipped with a positive-ignition engine with regard to the emission of gaseous pollutants by the engine. 1 September 1979",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-40&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-41",
+          "title": "United Nations Regulation No. 41. Uniform provisions concerning the approval of motor cycles with regard to noise. 1 June 1980",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-41&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-42",
+          "title": "United Nations Regulation No. 42. Uniform provisions concerning the approval of vehicles with regard to their front and rear protective devices (bumpers, etc). 1 June 1980",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-42&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-43",
+          "title": "United Nations Regulation No. 43. Uniform provisions concerning the approval of safety glazing materials and their installation on vehicles. 15 February 1981",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-43&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-44",
+          "title": "United Nations Regulation No. 44. Uniform provisions concerning the approval of restraining devices for child occupants of power-driven vehicles (“Child Restraint Systems”). Geneva, 1 February 1981",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-44&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-45",
+          "title": "United Nations Regulation No. 45. Uniform provisions concerning the approval of headlamp cleaners, and of power-driven vehicles with regard to headlamp cleaners. Geneva, 1 July 1981",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-45&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-46",
+          "title": "United Nations Regulation No. 46. Uniform provisions concerning the approval of devices for indirect vision and of motor vehicles with regard to the installation of these devices. Geneva, 1 September 1981",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-46&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-47",
+          "title": "United Nations Regulation No. 47. Uniform provisions concerning the approval of mopeds equipped with a positive-ignition engine with regard to the emission of gaseous pollutants by the engine. Geneva, 1 November 1981",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-47&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-48",
+          "title": "United Nations Regulation No. 48. Uniform provisions concerning the approval of vehicles with regard to the installation of lighting and light-signalling devices. Geneva, 1 January 1982",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-48&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-49",
+          "title": "United Nations Regulation No. 49. Uniform provisions concerning the measures to be taken against the emission of gaseous and particulate pollutants from compression-ignition engines and positive ignition engines for use in vehicles. Geneva, 15 April 1982",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-49&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-50",
+          "title": "United Nations Regulation No. 50. Uniform provisions concerning the approval of front position lamps, rear position lamps, stop lamps, direction indicators and rear-registration-plate illuminating devices for vehicles of category L. Geneva, 1 June 1982",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-50&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-51",
+          "title": "United Nations Regulation No. 51. Uniform provisions concerning the approval of motor vehicles having at least four wheels with regard to their sound emissions. 15 July 1982",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-51&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-52",
+          "title": "United Nations Regulation No. 52. Uniform provisions concerning the approval of M2 and M3 small capacity vehicles with regard to their general construction. 1 November 1982",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-52&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-53",
+          "title": "United Nations Regulation No. 53. Uniform provisions concerning the approval of category L3 vehicles with regard to the installation of lighting and light-signalling devices. Geneva, 1 February 1983",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-53&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-54",
+          "title": "United Nations Regulation No. 54. Uniform provisions concerning the approval of pneumatic tyres for commercial vehicles and their trailers. 1 March 1983",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-54&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-55",
+          "title": "United Nations Regulation No. 55. Uniform provisions concerning the approval of mechanical coupling components of combinations of vehicles. 1 March 1983",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-55&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-56",
+          "title": "United Nations Regulation No. 56. Uniform provisions concerning the approval of headlamps for mopeds and vehicles treated as such. 15 June 1983",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-56&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-57",
+          "title": "United Nations Regulation No. 57. Uniform provisions concerning the approval of headlamps for motor cycles and vehicles treated as such. 15 June 1983",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-57&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-58",
+          "title": "United Nations Regulation No. 58. Uniform provisions concerning the approval of: I. Rear underrun protective devices (RUPDs); II. Vehicles with regard to the installation of an RUPD of an approved type; III. Vehicles with regard to their rear underrun protection (RUP). Geneva, 1 July 1983",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-58&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-59",
+          "title": "United Nations Regulation No. 59. Uniform provisions concerning the approval of replacement silencing systems. 1 October 1983",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-59&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-60",
+          "title": "United Nations Regulation No. 60. Uniform provisions concerning the approval of two-wheeled motor cycles and mopeds with regard to driver-operated controls including the identification of controls, tell-tales and indicators. 1 July 1984",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-60&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-61",
+          "title": "United Nations Regulation No. 61. Uniform provisions concerning the approval of commercial vehicles with regard to their external projections forward of the cab's rear panel. Geneva, 15 July 1984",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-61&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-62",
+          "title": "United Nations Regulation No. 62. Uniform provisions concerning the approval of power-driven vehicles with handlebars with regard to their protection against unauthorized use. 1 September 1984",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-62&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-63",
+          "title": "United Nations Regulation No. 63. Uniform provisions concerning the approval of L1 category vehicles with regard to sound emission. 15 August 1985",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-63&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-64",
+          "title": "United Nations Regulation No. 64. Uniform provisions concerning the approval of vehicles with regard to their equipment which may include: a temporary use spare unit, run flat tyres and/or a run flat system and/or extended mobility tyres. Geneva, 1 October 1985",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-64&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-65",
+          "title": "United Nations Regulation No. 65. Uniform provisions concerning the approval of special warning lamps for power-driven vehicles and their trailers. 15 June 1986",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-65&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-66",
+          "title": "United Nations Regulation No. 66. Uniform provisions concerning the approval of large passenger vehicles with regard to the strength of their superstructure. Geneva, 2 December 1986",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-66&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-67",
+          "title": "United Nations Regulation No. 67. Uniform provisions concerning the approval of: I. Specific equipment of motor vehicles using liquefied petroleum gases in their propulsion system; II. A vehicle fitted with specific equipment for the use of liquefied petroleum gases in its propulsion system with regard to the installation of such equipment. Geneva, 1 June 1987",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-67&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-68",
+          "title": "United Nations Regulation No. 68. Uniform provisions concerning the approval of power-driven vehicles including pure electric vehicles with regard to the measurement of the maximum speed. 1 May 1987",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-68&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-69",
+          "title": "United Nations Regulation No. 69. Uniform provisions concerning the approval of rear marking plates for slow-moving vehicles (by construction) and their trailers. 15 May 1987",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-69&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-70",
+          "title": "United Nations Regulation No. 70. Uniform provisions concerning the approval of rear marking plates for heavy and long vehicles. 15 May 1987",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-70&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-71",
+          "title": "United Nations Regulation No. 71. Uniform provisions concerning the approval of agricultural tractors with regard to the driver's field of vision. 1 August 1987",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-71&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-72",
+          "title": "United Nations Regulation No. 72. Uniform provisions concerning the approval of motor cycle headlamps emitting an asymmetrical passing beam and a driving beam and equipped with halogen lamps (HS1 lamps). Geneva, 15 February 1988",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-72&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-73",
+          "title": "United Nations Regulation No. 73. Uniform provisions concerning the approval of: I. Vehicles with regard to their lateral protection devices (LPD); II. Lateral protection devices (LPD); III. Vehicles with regard to the installation of LPD of an approved type according to Part II of this Regulation. 1 January 1988",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-73&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-74",
+          "title": "United Nations Regulation No. 74. Uniform provisions concerning the approval of category L1 vehicles with regard to the installation of lighting and light-signalling devices. 15 June 1988",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-74&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-75",
+          "title": "United Nations Regulation No. 75. Uniform provisions concerning the approval of pneumatic tyres for L-category vehicles. Geneva, 1 April 1988",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-75&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-76",
+          "title": "United Nations Regulation No. 76. Uniform provisions concerning the approval of headlamps for mopeds emitting a driving beam and a passing beam. Geneva, 1 July 1988",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-76&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-77",
+          "title": "United Nations Regulation No. 77. Uniform provisions concerning the approval of parking lamps for power-driven vehicles. 30 September 1988",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-77&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-78",
+          "title": "United Nations Regulation No. 78. Uniform provisions concerning the approval of vehicles of categories L1, L2, L3, L4 and L5 with regard to braking. 15 October 1988",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-78&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-79",
+          "title": "United Nations Regulation No. 79. Uniform provisions concerning the approval of vehicles with regard to steering equipment. 1 December 1988",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-79&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-80",
+          "title": "United Nations Regulation No. 80. Uniform provisions concerning the approval of seats of large passenger vehicles and of these vehicles with regard to the strength of the seats and their anchorages. 23 February 1989",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-80&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-81",
+          "title": "United Nations Regulation No. 81. Uniform provisions concerning the approval of rear-view mirrors of two-wheeled power-driven vehicles with or without side car, with regard to the mounting of rear-view mirrors on handlebars. 1 March 1989",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-81&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-82",
+          "title": "United Nations Regulation No. 82. Uniform provisions concerning the approval of moped headlamps equipped with filament halogen lamps (HS2). 17 March 1989",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-82&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-83",
+          "title": "United Nations Regulation No. 83. Uniform provisions concerning the approval of vehicles with regard to the emission of pollutants according to engine fuel requirements. Geneva, 5 November 1989",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-83&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-84",
+          "title": "United Nations Regulation No. 84. Uniform provisions concerning the approval of power-driven vehicles equipped with internal combustion engines with regard to the measurement of fuel consumption. 15 July 1990",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-84&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-85",
+          "title": "United Nations Regulation No. 85. Uniform provisions concerning the approval of internal combustion engines or electric drive trains intended for the propulsion of motor vehicles of categories M and N with regard to the measurement of the net power and the maximum 30 minutes power of electric drive trains. 15 September 1990",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-85&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-86",
+          "title": "United Nations Regulation No. 86. Uniform provisions concerning the approval of agricultural or forestry vehicles with regard to the installation of lighting and light-signalling devices. 1 August 1990",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-86&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-87",
+          "title": "United Nations Regulation No. 87. Uniform provisions concerning the approval of daytime running lamps for power-driven vehicles. Geneva, 1 November 1990",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-87&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-88",
+          "title": "United Nations Regulation No. 88. Uniform provisions concerning the approval of retroreflective tyres for two-wheeled vehicles. Geneva, 10 April 1991",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-88&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-89",
+          "title": "United Nations Regulation No. 89. Uniform provisions concerning the approval of: I. Vehicles with regard to limitation of their maximum speed or their adjustable speed limitation unction; II. Vehicles with regard to the installation of a speed limiting device (SLD) or adjustable speed limitation device (ASLD) of an approved type; III. Speed limitation devices (SLD) and adjustable speed l.... 1 October 1992",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-89&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-90",
+          "title": "United Nations Regulation No. 90. Uniform provisions concerning the approval of replacement brake lining assemblies, drum-brake linings and discs and drums for power-driven vehicles and their trailers. 1 November 1992",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-90&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-91",
+          "title": "United Nations Regulation No. 91. Uniform provisions concerning the approval of side-marker lamps for motor vehicles and their trailers. 15 October 1993",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-91&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-92",
+          "title": "United Nations Regulation No. 92. Uniform provisions concerning the approval of non-original replacement exhaust silencing systems (NORESS) for vehicles of categories L1, L2, L3 L4 and L5 with regard to sound emission. 1 November 1993",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-92&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-93",
+          "title": "United Nations Regulation No. 93. Uniform provisions concerning the approval of:I.Front underrun protective devices (FUPDs); II.Vehicles with regard to the installation of an FUPD of an approved type;III.Vehicles with regard to their front underrun protection (FUP). 27 February 1994",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-93&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-94",
+          "title": "United Nations Regulation No. 94. Uniform provisions concerning the approval of vehicles with regard to the protection of the occupants in the event of a frontal collision. Geneva, 1 October 1995",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-94&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-95",
+          "title": "United Nations Regulation No. 95. Uniform provisions concerning the approval of vehicles with regard to the protection of the occupants in the event of a lateral collision. Geneva, 6 July 1995",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-95&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-96",
+          "title": "United Nations Regulation No. 96. Uniform provisions concerning the approval of engines to be installed in agricultural and forestry tractors and in non-road mobile machinery with regard to the emissions of pollutants by the engine. 15 December 1995",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-96&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-97",
+          "title": "United Nations Regulation No. 97. Uniform provisions concerning the approval of vehicle alarm systems (VAS) and of motor vehicles with regard to their alarm systems (AS). 1 January 1996",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-97&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-98",
+          "title": "United Nations Regulation No. 98. Uniform provisions concerning the approval of motor vehicle headlamps equipped with gas-discharge light sources. Geneva, 15 April 1996",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-98&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-99",
+          "title": "United Nations Regulation No. 99. Uniform provisions concerning the approval of gas-discharge light sources for use in approved lamps of power-driven vehicles. Geneva, 15 April 1996",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-99&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-100",
+          "title": "United Nations Regulation No. 100. Uniform provisions concerning the approval of vehicles with regard to specific requirements for the electric power train. 23 August 1996",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-100&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-101",
+          "title": "United Nations Regulation No. 101. Uniform provisions concerning the approval of passenger cars powered by an internal combustion engine only, or powered by a hybrid electric power train with regard to the measurement of the emission of carbon dioxide and fuel consumption and/or the measurement of electric energy consumption and electric range, and of categories M1 and N1 vehicles powere.... 1 January 1997",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-101&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-102",
+          "title": "United Nations Regulation No. 102. Uniform provisions concerning the approval of:I.A close-coupling device (CCD);II.Vehicles with regard to the fitting of an approved type of CCD. 13 December 1996",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-102&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-103",
+          "title": "United Nations Regulation No. 103. Uniform provisions concerning the approval of replacement pollution control devices for power-driven vehicles contents. 23 February 1997",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-103&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-104",
+          "title": "United Nations Regulation No. 104. Uniform provisions concerning the approval of retro-reflective markings for vehicles of category M, N and O. 15 January 1998",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-104&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-105",
+          "title": "United Nations Regulation No. 105. Uniform provisions concerning the approval of vehicles intended for the carriage of dangerous goods with regard to their specific constructional features. 7 May 1998",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-105&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-106",
+          "title": "United Nations Regulation No. 106. Uniform provisions concerning the approval of pneumatic tyres for agricultural vehicles and their trailers. Geneva, 7 May 1998",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-106&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-107",
+          "title": "United Nations Regulation No. 107. Uniform provisions concerning the approval of category M2 or M3 vehicles with regard to their general construction. Geneva, 18 June 1998",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-107&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-108",
+          "title": "United Nations Regulation No. 108. Uniform provisions concerning the approval for the production of retreaded pneumatic tyres for motor vehicles and their trailers. Geneva, 23 June 1998",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-108&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-109",
+          "title": "United Nations Regulation No. 109. Uniform provisions concerning the approval for the production of retreaded pneumatic tyres for commercial vehicles and their trailers. Geneva, 23 June 1998",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-109&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-110",
+          "title": "United Nations Regulation No. 110. Uniform provisions concerning the approval of: I. Specific components of motor vehicles using compressed natural gas (CNG) and/or liquefied natural gas (LNG) in their propulsion system; II. Vehicles with regard to the installation of specific components of an approved type for the use of compressed natural gas (CNG) and/or liquefied natural gas (LNG) in.... Geneva, 28 December 2000",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-110&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-111",
+          "title": "United Nations Regulation No. 111. Uniform provisions concerning the approval of tank vehicles of categories N and O with regard to rollover stability. Geneva, 28 December 2000",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-111&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-112",
+          "title": "United Nations Regulation No. 112. Uniform provisions concerning the approval of motor vehicle headlamps emitting an asymmetrical passing beam or a driving beam or both and equipped with filament lamps and/or LED modules. Geneva, 21 September 2001",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-112&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-113",
+          "title": "United Nations Regulation No. 113. Uniform provisions concerning the approval of motor vehicle headlamps emitting a symmetrical passing beam or a driving beam or both and equipped with filament lamps, gas-discharge light sources or LED modules. Geneva, 21 September 2001",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-113&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-114",
+          "title": "United Nations Regulation No. 114. Uniform provisions concerning the approval of: I. An airbag module for a replacement airbag system; II. A replacement steering wheel equipped with an airbag module of an approved type; III. A replacement airbag system other than that installed in a steering wheel. Geneva, 1 February 2003",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-114&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-115",
+          "title": "United Nations Regulation No. 115. Uniform provisions concerning the approval of: I. Specific LPG (Liquefied Petroleum Gases) retrofit systems to be installed in motor vehicles for the use of LPG in their propulsion systems; II. Specific CNG (Compressed Natural Gas) retrofit systems to be installed in motor vehicles for the use of CNG in their propulsion systems. 30 October 2003",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-115&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-116",
+          "title": "United Nations Regulation No. 116. Uniform provisions concerning the protection of motor vehicles against unauthorized use. Geneva, 6 April 2005",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-116&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-117",
+          "title": "United Nations Regulation No. 117. Uniform provisions concerning the approval of tyres with regard to rolling sound emissions and/or to adhesion on wet surfaces and/or to rolling resistance. Geneva, 6 April 2005",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-117&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-118",
+          "title": "United Nations Regulation No. 118. Uniform technical prescriptions concerning the burning behaviour and/or the capability to repel fuel or lubricant of materials used in the construction of certain categories of motor vehicles. Geneva, 6 April 2005",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-118&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-119",
+          "title": "United Nations Regulation No. 119. Uniform provisions concerning the approval of cornering lamps for power-driven vehicles. Geneva, 6 April 2005",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-119&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-120",
+          "title": "United Nations Regulation No. 120. Uniform provisions concerning the approval of internal combustion engines to be installed in agricultural and forestry tractors and in non-road mobile machinery, with regard to the measurement of the net power, net torque and specific fuel consumption. Geneva, 6 April 2005",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-120&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-121",
+          "title": "United Nations Regulation No. 121. Uniform provisions concerning the approval of vehicles with regard to the location and identification of hand controls, tell-tales and indicators. Geneva, 18 January 2006",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-121&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-122",
+          "title": "United Nations Regulation No. 122. Uniform provisions concerning the approval of vehicles of categories M, N and O with regard to their heating systems. Geneva, 18 January 2006",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-122&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-123",
+          "title": "United Nations Regulation No. 123. Uniform provisions concerning the approval of adaptive front-lighting systems (AFS) for motor vehicles. Geneva, 2 February 2007",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-123&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-124",
+          "title": "United Nations Regulation No. 124. Uniform provisions concerning the approval of wheels for passenger cars and their trailers. Geneva, 2 February 2007",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-124&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-125",
+          "title": "United Nations Regulation No. 125. Uniform provisions concerning the approval of motor vehicles with regard to the forward field of vision of the driver. Geneva, 9 November 2007",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-125&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-126",
+          "title": "United Nations Regulation No. 126. Uniform provisions concerning the approval of partitioning systems to protect passengers against displaced luggage, supplied as non-original vehicle equipment. Geneva, 9 November 2007",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-126&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-127",
+          "title": "United Nations Regulation No. 127. Uniform provisions concerning the approval of motor vehicles with regard to their pedestrian safety performance. Geneva, 17 November 2012",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-127&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-128",
+          "title": "United Nations Regulation No. 128. Uniform provisions concerning the approval of Light Emitting Diode (LED) light sources for use in approved lamps on power-driven vehicles and their trailers. Geneva, 17 November 2012",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-128&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-129",
+          "title": "United Nations Regulation No. 129. Uniform provisions concerning the approval of enhanced Child Restraint Systems used on board of motor vehicles. Geneva, 13 December 2012",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-129&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-130",
+          "title": "United Nations Regulation No. 130. Uniform provisions concerning the approval of motor vehicles with regard to the Lane Departure Warning System. Geneva, 13 December 2012",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-130&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-131",
+          "title": "United Nations Regulation No. 131. Uniform provisions concerning the approval of motor vehicles with regard to the Advanced Emergency Braking Systems (AEBS) for M2, M3, N2 and N3 vehicles. Geneva, 13 December 2012",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-131&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-132",
+          "title": "United Nations Regulation No. 132. Uniform provisions concerning the approval of retrofit emission control devices (rec) for heavy duty vehicles, agricultural and forestry tractors and non-road mobile machinery equipped with compression ignition engines. Geneva, 2 December 2013",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-132&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-133",
+          "title": "United Nations Regulation No. 133. Uniform provisions concerning the approval of motor vehicles with regard to their reusability, recyclability and recoverability. Geneva, 2 December 2013",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-133&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-134",
+          "title": "United Nations Regulation No. 134. Uniform provisions concerning the approval of motor vehicles and their components with regard to the safety-related performance of hydrogen-fuelled vehicles. Geneva, 5 December 2014",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-134&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-135",
+          "title": "United Nations Regulation No. 135. Uniform provisions concerning the approval of vehicles with regard to their Pole Side Impact performance. Geneva, 5 December 2014",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-135&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-136",
+          "title": "United Nations Regulation No. 136. Uniform provisions concerning the approval of vehicles of category L with regard to specific requirements for the electric power train. Geneva, 7 July 2015",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-136&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-137",
+          "title": "United Nations Regulation No. 137. Uniform provisions concerning the approval of passenger cars in the event of a frontal collision with focus on the restraint system. Geneva, 30 November 2015",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-137&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-138",
+          "title": "United Nations Regulation No. 138. Uniform provisions concerning the approval of Quiet Road Transport Vehicles with regard to their reduced audibility. Geneva, 29 March 2016",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-138&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-139",
+          "title": "United Nations Regulation No. 139. Uniform provisions concerning the approval of passenger cars with regard to Brake Assist Systems (BAS). Geneva, 14 July 2016",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-139&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-140",
+          "title": "United Nations Regulation No. 140. Uniform provisions concerning the approval of passenger cars with regard to Electronic Stability Control (ESC) systems. Geneva, 14 July 2016",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-140&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-141",
+          "title": "United Nations Regulation No. 141. Uniform provisions concerning the approval of vehicles with regard to their Tyre Pressure Monitoring Systems (TPMS). Geneva, 14 July 2016",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-141&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-142",
+          "title": "United Nations Regulation No. 142. Uniform provisions concerning the approval of motor vehicles with regard to the installation of their tyres. Geneva, 14 July 2016",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-142&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-143",
+          "title": "United Nations Regulation No. 143. Uniform provisions concerning the approval of Heavy Duty Dual-Fuel Engine Retrofit Systems (HDDF-ERS) to be installed on heavy duty diesel engines and vehicles. Geneva, 13 December 2016",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-143&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-144",
+          "title": "United Nations Regulation No. 144. Uniform provisions concerning: Ia. Accident Emergency Call Components (AECC); Ib. Accident Emergency Call Devices(AECD) which are intended to be fitted to vehicles of categories M1 and N1; II. Vehicles with regard to their Accident Emergency Call Systems (AECS) when equipped with an AECD of an approved type; III. Vehicles with regard to their Accident E.... Geneva, 15 November 2017",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-144&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-145",
+          "title": "United Nations Regulation No. 145. Uniform provisions concerning the approval of vehicles with regard to ISOFIX anchorage systems, ISOFIX top tether anchorages and i-Size seating positions",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-145&chapter=11&clang=_en",
+          "version": "C.N.336.2025",
+          "publishedAt": "2025-06-24",
+          "contentHash": "293f060f773eb390baa4e237",
+          "summary": "United Nations, Treaty Series , vol. 3260. C.N.25.2018.TREATIES-XI.B.16 of 19 January 2018 (Draft Regulation [n° 145]) and C.N.372.2018.Reissued.13082018.TREATIES-XI.B.16.145 of 2 August 2018 (Entry into force); C.N.326.2019.TREATIES-XI.B.16.145 of 29 July 2019 (corrections); C.N.245.2022.TREATIES.XI.B.16.145 of 25 July 2022 (Amendments); C.N.500.2022.TREATIES-XI.B.16.145 of 3 February 2023 (amendments); C.N.263.2024.TREATIES-XI.B.16.145 of 8 June 2024 (Amendments); C.N.264.2024.TREATIES-XI.B.16.145 of 8 June 2024 (Amendments); C.N.336.2025.TREATIES-XI.B.16.145 of 24 June 2025 (Amendments). 3"
+        },
+        {
+          "key": "untc:XI-B-16-146",
+          "title": "United Nations Regulation No. 146. Uniform provisions concerning the approval of motor vehicles and their components with regard to the safety-related performance of hydrogen-fuelled vehicles of categories L1, L2, L3, L4 and L5. Geneva, 22 June 2018",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-146&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-147",
+          "title": "United Nations Regulation No. 147. Uniform provisions concerning the approval of mechanical coupling components of combinations of agricultural vehicles. Geneva, 22 June 2018",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-147&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-148",
+          "title": "United Nations Regulation No. 148. Uniform provisions concerning the approval of light-signalling devices (lamps) for power-driven vehicles and their trailers. Geneva, 24 April 2019",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-148&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-149",
+          "title": "United Nations Regulation No. 149. Uniform provisions concerning the approval of road illumination devices (lamps) and systems for power-driven vehicles. Geneva, 24 April 2019",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-149&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-150",
+          "title": "United Nations Regulation No. 150. Uniform provisions concerning the approval of retro-reflective devices and markings for power-driven vehicles and their trailers. Geneva, 24 April 2019",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-150&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-151",
+          "title": "United Nations Regulation No. 151. Uniform provisions concerning the approval of motor vehicles with regard to the Blind Spot Information System for the Detection of Bicycles. Geneva, 24 April 2019",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-151&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-152",
+          "title": "United Nations Regulation No. 152. Uniform provisions concerning the approval of motor vehicles with regard to the Advanced Emergency Braking System (AEBS) for M1 and N1 vehicles. Geneva, 26 June 2019",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-152&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-153",
+          "title": "United Nations Regulation No. 153. UN Regulation concerning the approval of vehicles with regard to fuel system integrity and safety of electric power train in the event of a rear-end collision. Geneva, 24 June 2020",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-153&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-154",
+          "title": "United Nations Regulation No. 154. Uniform provisions concerning the approval of light duty passenger and commercial vehicles with regards to criteria emissions, emissions of carbon dioxide and fuel consumption and/or the measurement of electric energy consumption and electric range (WLTP). Geneva, 24 June 2020",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-154&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-155",
+          "title": "United Nations Regulation No. 155. UN Regulation on uniform provisions concerning the approval of vehicles with regard to cyber security and of their cybersecurity management systems. Geneva, 24 June 2020",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-155&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-156",
+          "title": "United Nations Regulation No. 156. UN Regulation on uniform provisions concerning the approval of vehicles with regards to software update and software updates management system. Geneva, 24 June 2020",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-156&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-157",
+          "title": "United Nations Regulation No. 157. Uniform provisions concerning the approval of vehicles with regard to Automated Lane Keeping Systems. Geneva, 24 June 2020",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-157&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-158",
+          "title": "United Nations Regulation No. 158. Uniform provisions concerning the approval of devices for reversing motion and motor vehicles with regard to the driver’s awareness of vulnerable road users behind vehicles. Geneva, 12 November 2020",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-158&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-159",
+          "title": "United Nations Regulation No. 159. Uniform provisions concerning the approval of motor vehicles with regard to the Moving Off Information System for the Detection of Pedestrians and Cyclists. Geneva, 12 November 2020",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-159&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-160",
+          "title": "United Nations Regulation No. 160. Uniform provisions concerning the approval of motor vehicles with regard to the Event Data Recorder. Geneva, 10 March 2021",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-160&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-161",
+          "title": "United Nations Regulation No. 161. Uniform provisions concerning the protection of motor vehicles against unauthorized use and the approval of the device against unauthorized use (by mean of a locking system). Geneva, 10 March 2021",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-161&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-162",
+          "title": "United Nations Regulation No. 162. Uniform technical prescriptions concerning approval of immobilizers and approval of a vehicle with regard to its immobilizer. Geneva, 10 March 2021",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-162&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-163",
+          "title": "United Nations Regulation No. 163. Uniform provisions concerning the approval of vehicle alarm system and approval of a vehicle with regard to its vehicle alarm system. Geneva, 10 March 2021",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-163&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-164",
+          "title": "United Nations Regulation No. 164. Uniform provisions concerning the approval of studded tyres with regard to their snow performance. Geneva, 11 March 2022",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-164&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-165",
+          "title": "United Nations Regulation No. 165. Uniform provisions concerning the approval of audible reverse warning devices and of motor vehicles with regard to their audible reverse warning signals. Geneva, 22 June 2022",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-165&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-166",
+          "title": "United Nations Regulation No. 166. Uniform Provisions Concerning the Approval of Devices and Motor Vehicles with Regard to the Driver’s Awareness of Vulnerable Road Users in Close Proximity to the Front and Lateral Sides of Vehicles. Geneva, 15 November 2022",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-166&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-167",
+          "title": "United Nations Regulation No. 167. Uniform Provisions Concerning the Approval of Motor Vehicles with Regard to Their Direct Vision. Geneva, 15 November 2022",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-167&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-168",
+          "title": "United Nations Regulation No. 168. Uniform provisions concerning the approval of light duty passenger and commercial vehicles with regards to real driving emissions (RDE).. Geneva, 21 June 2023",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-168&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-169",
+          "title": "United Nations Regulation No. 169. Uniform Provisions Concerning the Approval of Event Data Recorders (EDR) for Heavy-Duty Vehicles.. Geneva, 15 November 2023",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-169&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-170",
+          "title": "United Nations Regulation No. 170. Uniform Provisions Concerning the Approval of Child Restraint Systems for Safer Transport of Children in Buses and Coaches.. Geneva, 15 November 2023",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-170&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-171",
+          "title": "United Nations Regulation No. 171. Uniform provisions concerning the approval of vehicles with regard to Driver Control Assistance Systems (DCAS). Geneva, 6 March 2024",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-171&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-172",
+          "title": "United Nations Regulation No. 172. Uniform provisions concerning the approval of retreaded tyres with regard to their snow performance and/or classification as traction tyre. Geneva, 28 June 2024",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-172&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-173",
+          "title": "United Nations Regulation No. 173. Uniform provisions concerning the approval of: the Installation of safety-belts, restraint systems, child restraint systems, ISOFIX child restraint systems and i-Size child restraint systems. Geneva, 13 November 2024",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-173&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-174",
+          "title": "United Nations Regulation No. 174. Uniform Provisions Concerning the Approval of a Vehicle with regard to Safety-Belt Reminders. Geneva, 13 November 2024",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-174&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-175",
+          "title": "United Nations Regulation No. 175. Uniform provisions concerning the approval of motor vehicles with regard to the Acceleration Control for Pedal Error (ACPE). Geneva, 13 November 2024",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-175&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-176",
+          "title": "United Nations Regulation No. 176. Uniform Prescriptions Concerning Approval of a Vehicle Type with regard to its Field of Vision Assistant Systems. Geneva, 13 November 2024",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-176&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-177",
+          "title": "United Nations Regulations No. 177. The determination of system power of hybrid electric vehicles and of pure electric vehicles having more than one electric machine for propulsion. Geneva, 5 March 2025",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-177&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-178",
+          "title": "United Nations Regulation No. 178. Uniform provisions concerning the approval of motor vehicles with regard to the Emergency Lane Keeping Systems (ELKS) for M1 and N1 vehicles. Geneva, 27 June 2025",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-178&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-179",
+          "title": "United Nations Regulation No. 179. Uniform provisions concerning the approval of motor vehicles with regard to laboratory measurement of brake emissions for light-duty vehicles. Geneva, 11 March 2026",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-179&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-180",
+          "title": "United Nations Regulation No. 180. Uniform provisions concerning the approval of light duty passenger and commercial vehicles with regards to On-board monitoring (OBM) systems, environmental vehicle passport (EVP) and in-vehicle display of environmental data. Geneva, 11 March 2026",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-180&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-181",
+          "title": "United Nations Regulation No. 181. Uniform technical prescriptions concerning the approval of: I. The engine fire suppression system for vehicles as a component II. Vehicles with regard to the installation of the engine fire suppression systems of approved types. Geneva, 11 March 2026",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-181&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-182",
+          "title": "United Nations Regulation No. 182. Uniform provisions concerning the approval of a vehicle type with regard to a Driver Drowsiness and Attention Warning (DDAW) system. Geneva, 11 March 2026",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-182&chapter=11&clang=_en"
+        },
+        {
+          "key": "untc:XI-B-16-183",
+          "title": "United Nations Regulation No. 183. Uniform provisions concerning the approval of a vehicle type with regard to an Advanced Driver Distraction Warning (ADDW) system. Geneva, 11 March 2026",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-183&chapter=11&clang=_en"
+        }
+      ],
+      "excerpt": "United Nations Regulation No. 14. Uniform provisions concerning the approval of vehicles with regard to safety-belt anchorages | C.N.292.2025 | 2025-06-24\nUnited Nations Regulation No. 16. Uniform provisions concerning the approval of: Safety-Belts and Restraint Systems, for Occupants of PowerDriven Vehicles | C.N.197.2026 / C.N.198.2026 / C.N.199.2026 | 2026-06-12\nUnited Nations Regulation No. 17. Uniform provisions concerning the approval of vehicles with regard to the seats, their anchorages and any head restraints | C.N.21.2026 | 2026-01-19\nUnited Nations Regulation No. 25. Uniform provisions concerning the approval of head restraints (headrests), whether or not incorporated in vehicle seats | C.N.298.2025 | 2025-06-24\nUnited Nations Regulation No. 145. Uniform provisions concerning the approval of vehicles with regard to ISOFIX anchorage systems, ISOFIX top tether anchorages and i-Size seating positions | C.N.336.2025 | 2025-06-24",
+      "warning": "UNECE 主目录无法读取（HTTP 403 Forbidden for https://unece.org/un-regulations-addenda-1958-agreement）。本轮使用联合国条约库官方备用：185 项法规登记目录，以及 R14、R16、R17、R25、R145 修订通知。最新通知：R14：C.N.292.2025（2025-06-24）；R16：C.N.197.2026 / C.N.198.2026 / C.N.199.2026（2026-06-12）；R17：C.N.21.2026（2026-01-19）；R25：C.N.298.2025（2025-06-24）；R145：C.N.336.2025（2025-06-24）。通知日期不是技术合订本版本或生效日期；此范围不包含 UNECE 全部草案、补充件及技术原文。首次成功抓取仅建立监测基线。",
+      "retrievalUrls": [
+        "https://treaties.un.org/Pages/Treaties.aspx?id=11&subid=B&lang=_en&clang=_en",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-14.en.xml",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-16.en.xml",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-17.en.xml",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-25.en.xml",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-145.en.xml"
+      ],
+      "coverage": "partial"
     }
-  }
+  },
+  "scopeSnapshots": {}
 }

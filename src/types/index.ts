@@ -92,10 +92,7 @@ export interface RegulationChange {
 }
 
 export type ComparisonChangeType =
-  | "added"
-  | "removed"
-  | "modified"
-  | "translation-only";
+  "added" | "removed" | "modified" | "translation-only";
 
 export interface ComparisonSection {
   section: string;
@@ -124,10 +121,11 @@ export interface RegulationComparison {
 
 export interface SourceHealth {
   sourceId: string;
-  status: "unchanged" | "changed" | "failed" | "skipped";
+  status: "unchanged" | "changed" | "partial" | "failed" | "skipped";
   checkedAt: string;
   lastSuccessAt?: string;
   error?: string;
+  retrievalUrls?: string[];
 }
 
 export interface MonitorMeta {

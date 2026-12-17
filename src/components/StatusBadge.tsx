@@ -1,8 +1,4 @@
-import {
-  changeTypeLabels,
-  reviewLabels,
-  severityLabels,
-} from "../lib/format";
+import { changeTypeLabels, reviewLabels, severityLabels } from "../lib/format";
 import type { ChangeType, ReviewStatus, Severity } from "../types";
 
 type KnownStatus =
@@ -16,6 +12,7 @@ type KnownStatus =
   | "unsupported"
   | "unchanged"
   | "changed"
+  | "partial"
   | "failed"
   | "skipped";
 
@@ -29,6 +26,7 @@ const labels: Partial<Record<KnownStatus, string>> = {
   unsupported: "暂不支持自动抓取",
   unchanged: "无变化",
   changed: "有变化",
+  partial: "官方备用",
   failed: "抓取失败",
   skipped: "已跳过",
 };
@@ -40,6 +38,7 @@ const warning = new Set([
   "unassessed",
   "changed",
   "catalogued",
+  "partial",
 ]);
 const positive = new Set(["approved", "unchanged", "automated", "active"]);
 

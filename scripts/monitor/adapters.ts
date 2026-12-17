@@ -23,6 +23,8 @@ export interface SourceSnapshot {
   etag?: string;
   lastModified?: string;
   warning?: string;
+  retrievalUrls?: string[];
+  coverage?: "partial";
 }
 
 export interface SourceAdapter {
@@ -56,6 +58,8 @@ export function createSnapshot(input: {
   etag?: string;
   lastModified?: string;
   warning?: string;
+  retrievalUrls?: string[];
+  coverage?: "partial";
 }): SourceSnapshot {
   return {
     sourceId: input.source.id,
@@ -68,6 +72,8 @@ export function createSnapshot(input: {
     etag: input.etag,
     lastModified: input.lastModified,
     warning: input.warning,
+    retrievalUrls: input.retrievalUrls,
+    coverage: input.coverage,
   };
 }
 

@@ -564,6 +564,7 @@
   padding: 24px;
 }
 .app-shell .hero-carousel-topline {
+  flex-wrap: wrap;
   gap: 12px;
   margin: 0 0 12px;
 }
@@ -946,6 +947,7 @@
   background: var(--green);
 }
 .health-segment-changed,
+.health-segment-partial,
 .health-dot-change {
   background: var(--amber);
 }
@@ -962,6 +964,12 @@
   flex-wrap: wrap;
   gap: 6px 12px;
   margin-bottom: 12px;
+  color: var(--steel);
+  font-size: 10px;
+}
+.health-checked-at {
+  display: block;
+  margin-top: 5px;
   color: var(--steel);
   font-size: 10px;
 }

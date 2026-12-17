@@ -16,10 +16,7 @@ import {
   writeJsonFileAtomic,
 } from "./pipeline.js";
 import { runMonitor } from "./runner.js";
-import {
-  readSnapshotState,
-  writeSnapshotState,
-} from "./state.js";
+import { readSnapshotState, writeSnapshotState } from "./state.js";
 
 async function main() {
   const sourcesPath = resolve("src/data/sources.json");
@@ -43,14 +40,30 @@ async function main() {
     throw new Error("sources.json must contain an array");
   }
 
+  const args = process.argv.slice(2);
+  if (args.length && (args.length !== 2 || args[0] !== "--source")) {
+    throw new Error(
+      "Usage: npm run monitor -- [--source <automated-source-id>]",
+    );
+  }
+  const selectedSources = args.length
+    ? sources.filter(
+        (source) =>
+          source.id === args[1] && source.monitoringMode === "automated",
+      )
+    : sources;
+  if (!selectedSources.length)
+    throw new Error(`Unknown automated source: ${args[1]}`);
+
   const analyzer = createDeepSeekAnalyzer();
   const run = await runMonitor({
-    sources,
+    sources: selectedSources,
     adapters: sourceAdapters,
     snapshots: state.snapshots,
+    scopeSnapshots: state.scopeSnapshots,
     previousHealth: existingMeta.sourceHealth,
-    analyze: async (source, snapshot, diff, now) =>
-      analyzer(source, snapshot, diff, now),
+    analyze: async (source, snapshot, diff, now, previous) =>
+      analyzer(source, snapshot, diff, now, previous),
     rateLimitMs: 500,
   });
 
@@ -100,6 +113,7 @@ async function main() {
     writeSnapshotState(snapshotsPath, {
       version: 1,
       snapshots: run.snapshots,
+      scopeSnapshots: run.scopeSnapshots,
     }),
     writeJsonFileAtomic(changesPath, changes),
     writeJsonFileAtomic(
@@ -114,15 +128,18 @@ async function main() {
       {
         checkedAt: attemptedAt,
         sources: {
-          automated: sources.filter(
+          automated: selectedSources.filter(
             (source) => source.monitoringMode === "automated",
           ).length,
           unchanged: run.health.filter((item) => item.status === "unchanged")
             .length,
           changed: run.health.filter((item) => item.status === "changed")
             .length,
+          partial: run.health.filter((item) => item.status === "partial")
+            .length,
           failed: run.health.filter((item) => item.status === "failed").length,
-          skipped: run.health.filter((item) => item.status === "skipped").length,
+          skipped: run.health.filter((item) => item.status === "skipped")
+            .length,
         },
         generated,
         deepSeekKeyConfigured: Boolean(process.env.DEEPSEEK_API_KEY),

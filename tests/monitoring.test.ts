@@ -120,6 +120,140 @@ it("uses the first successful fetch as a baseline without creating a change", as
   expect(analyses).toBe(0);
 });
 
+it("rebaselines a different official source representation without misreporting its catalog as regulatory changes", async () => {
+  const previous = snapshot([
+    { key: "r17", title: "UN R17", url: "https://unece.org/r17" },
+  ]);
+  const next = {
+    ...snapshot([
+      {
+        key: "untc:XI-B-16-17",
+        title: "UN Regulation No. 17",
+        url: "https://treaties.un.org/r17",
+      },
+    ]),
+    coverage: "partial" as const,
+    retrievalUrls: ["https://treaties.un.org/catalog"],
+    warning: "备用覆盖有限",
+  };
+  let analyses = 0;
+  const run = await runMonitor({
+    sources: [source],
+    adapters: [{ id: "unece", matches: () => true, fetch: async () => next }],
+    snapshots: { [source.id]: previous },
+    analyze: async () => {
+      analyses += 1;
+      return null;
+    },
+    rateLimitMs: 0,
+  });
+  expect(analyses).toBe(0);
+  expect(run.changes).toHaveLength(0);
+  expect(run.health[0].error).toContain("重新建立基线");
+  expect(run.health[0].error).toContain("备用覆盖有限");
+  expect(run.snapshots[source.id]).toEqual(next);
+});
+
+it("still analyzes changes within the same backup and preserves coverage notes when analysis fails", async () => {
+  const previous = {
+    ...snapshot([
+      {
+        key: "r17",
+        title: "UN R17",
+        url: "https://treaties.un.org/r17",
+        version: "notice-1",
+      },
+    ]),
+    retrievalUrls: ["https://treaties.un.org/catalog"],
+  };
+  const next = {
+    ...previous,
+    items: [{ ...previous.items[0], version: "notice-2" }],
+    coverage: "partial" as const,
+    warning: "UNECE HTTP 403；官方备用覆盖有限",
+  };
+  let analyses = 0;
+  const run = await runMonitor({
+    sources: [source],
+    adapters: [{ id: "unece", matches: () => true, fetch: async () => next }],
+    snapshots: { [source.id]: previous },
+    analyze: async () => {
+      analyses += 1;
+      throw new Error("analysis unavailable");
+    },
+    rateLimitMs: 0,
+  });
+  expect(analyses).toBe(1);
+  expect(run.health[0].status).toBe("partial");
+  expect(run.health[0].error).toContain("analysis unavailable");
+  expect(run.health[0].error).toContain("官方备用覆盖有限");
+});
+
+it("keeps each official entrance baseline across a persisted backup-primary-backup cycle", async () => {
+  const backup = {
+    ...snapshot([
+      {
+        key: "untc:r17",
+        title: "UN R17",
+        url: "https://treaties.un.org/r17",
+        version: "notice-1",
+      },
+    ]),
+    retrievalUrls: ["https://treaties.un.org/catalog"],
+    coverage: "partial" as const,
+  };
+  const primary = snapshot([
+    {
+      key: "unece:r17",
+      title: "UN R17",
+      url: "https://unece.org/r17",
+      version: "Rev.8",
+    },
+  ]);
+  let next = primary;
+  let analyses = 0;
+  let comparedVersion: string | undefined;
+  const options = {
+    sources: [source],
+    adapters: [{ id: "unece", matches: () => true, fetch: async () => next }],
+    analyze: async (
+      _source: SourceRecord,
+      _snapshot: SourceSnapshot,
+      _diff: unknown,
+      _now: string,
+      previous?: SourceSnapshot,
+    ) => {
+      analyses += 1;
+      comparedVersion = previous?.items[0].version;
+      return null;
+    },
+    rateLimitMs: 0,
+  };
+  const first = await runMonitor({
+    ...options,
+    snapshots: { [source.id]: backup },
+  });
+  expect(analyses).toBe(0);
+  const persisted = JSON.parse(
+    JSON.stringify({
+      snapshots: first.snapshots,
+      scopeSnapshots: first.scopeSnapshots,
+    }),
+  );
+  next = { ...backup, items: [{ ...backup.items[0], version: "notice-2" }] };
+  const second = await runMonitor({ ...options, ...persisted });
+  expect(analyses).toBe(1);
+  expect(comparedVersion).toBe("notice-1");
+  expect(second.health[0].error ?? "").not.toContain("重新建立基线");
+  next = primary;
+  await runMonitor({
+    ...options,
+    snapshots: second.snapshots,
+    scopeSnapshots: second.scopeSnapshots,
+  });
+  expect(analyses).toBe(1);
+});
+
 it("parses UNECE listing links and eCFR versioner XML fixtures", () => {
   const unece = parseUneceHtml({
     sourceId: source.id,

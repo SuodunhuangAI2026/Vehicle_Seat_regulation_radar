@@ -7,10 +7,7 @@ import type {
   RegulationComparison,
   SourceRecord,
 } from "../../src/types/index.js";
-import type {
-  SourceItem,
-  SourceSnapshot,
-} from "./adapters.js";
+import type { SourceItem, SourceSnapshot } from "./adapters.js";
 import type { SnapshotDiff } from "./diff.js";
 import { summarizeDiff } from "./diff.js";
 import {
@@ -39,12 +36,7 @@ const comparisonSectionSchema = z
   .object({
     section: z.string().min(1).max(240),
     clause: z.string().max(120).optional(),
-    changeType: z.enum([
-      "added",
-      "removed",
-      "modified",
-      "translation-only",
-    ]),
+    changeType: z.enum(["added", "removed", "modified", "translation-only"]),
     oldText: z.string().max(1800),
     newText: z.string().max(1800),
     impactZh: z.string().min(1).max(800),
@@ -119,9 +111,7 @@ export class DeepSeekValidationError extends Error {
 
 function decodeHttpUrl(value: string): string {
   const base = value.replace(/\/+$/, "");
-  return /\/chat\/completions$/.test(base)
-    ? base
-    : `${base}/chat/completions`;
+  return /\/chat\/completions$/.test(base) ? base : `${base}/chat/completions`;
 }
 
 export function validateDeepSeekResponse(input: unknown): DeepSeekChange {
@@ -129,7 +119,10 @@ export function validateDeepSeekResponse(input: unknown): DeepSeekChange {
 }
 
 function rootDomain(hostname: string): string {
-  const labels = hostname.toLowerCase().replace(/^www\./, "").split(".");
+  const labels = hostname
+    .toLowerCase()
+    .replace(/^www\./, "")
+    .split(".");
   return labels.slice(-2).join(".");
 }
 
@@ -165,7 +158,8 @@ function assertComparisonQuotes(
   for (const section of result.comparison.sections) {
     if (
       section.oldText &&
-      (!normalizedOld || !normalizedOld.includes(normalizeQuote(section.oldText)))
+      (!normalizedOld ||
+        !normalizedOld.includes(normalizeQuote(section.oldText)))
     ) {
       throw new DeepSeekValidationError(
         `Comparison oldText is not an exact excerpt: ${section.section}`,
@@ -173,7 +167,8 @@ function assertComparisonQuotes(
     }
     if (
       section.newText &&
-      (!normalizedNew || !normalizedNew.includes(normalizeQuote(section.newText)))
+      (!normalizedNew ||
+        !normalizedNew.includes(normalizeQuote(section.newText)))
     ) {
       throw new DeepSeekValidationError(
         `Comparison newText is not an exact excerpt: ${section.section}`,
@@ -249,7 +244,8 @@ export async function analyzeChange(input: {
     return null;
   }
 
-  const baseUrl = input.baseUrl ?? process.env.DEEPSEEK_BASE_URL ?? DEFAULT_BASE_URL;
+  const baseUrl =
+    input.baseUrl ?? process.env.DEEPSEEK_BASE_URL ?? DEFAULT_BASE_URL;
   const model = input.model ?? process.env.DEEPSEEK_MODEL ?? DEFAULT_MODEL;
   const response = await (input.fetchImpl ?? fetch)(decodeHttpUrl(baseUrl), {
     method: "POST",
@@ -293,7 +289,9 @@ export async function analyzeChange(input: {
   }
   let parsed: unknown;
   try {
-    parsed = JSON.parse(content.replace(/^```(?:json)?\s*|\s*```$/g, "").trim());
+    parsed = JSON.parse(
+      content.replace(/^```(?:json)?\s*|\s*```$/g, "").trim(),
+    );
   } catch (error) {
     throw new DeepSeekValidationError("DeepSeek returned invalid JSON", {
       cause: error,
@@ -303,9 +301,12 @@ export async function analyzeChange(input: {
   try {
     result = validateDeepSeekResponse(parsed);
   } catch (error) {
-    throw new DeepSeekValidationError("DeepSeek response failed schema validation", {
-      cause: error,
-    });
+    throw new DeepSeekValidationError(
+      "DeepSeek response failed schema validation",
+      {
+        cause: error,
+      },
+    );
   }
   assertOfficialEvidence(result, input.officialUrl);
   assertComparisonQuotes(result, input.oldText ?? "", input.newText ?? "");
@@ -343,9 +344,16 @@ function inferIssuer(source: SourceRecord): string {
 function standardNumbersFromItems(items: SourceItem[]): string[] {
   const numbers = new Set<string>();
   for (const item of items) {
+    const treatyRegulation = item.key.match(/^untc:XI-B-16-(\d{1,3}H?)$/)?.[1];
+    if (treatyRegulation) {
+      numbers.add(`UN R${treatyRegulation}`);
+      continue;
+    }
     const fmvss = item.title.match(/Standard\s+No\.?\s*(\d{3})/i)?.[1];
     if (fmvss) numbers.add(`FMVSS ${fmvss}`);
-    const un = item.title.match(/UN\s+Regulation\s+No\.?\s*(\d{2,3})/i)?.[1];
+    const un = item.title.match(
+      /(?:UN|United Nations)\s+Regulations?\s+No\.?\s*(\d{1,3})\b/i,
+    )?.[1];
     if (un) numbers.add(`UN R${un}`);
     const rNumber = item.title.match(/\bR(\d{2,3})\b/i)?.[1];
     if (rNumber && sourceIsUnece(items)) numbers.add(`UN R${rNumber}`);
@@ -362,11 +370,7 @@ function sourceIsUnece(items: SourceItem[]): boolean {
 }
 
 function changedItems(diff: SnapshotDiff): SourceItem[] {
-  return [
-    ...diff.added,
-    ...diff.removed,
-    ...diff.changedItems,
-  ].slice(0, 40);
+  return [...diff.added, ...diff.removed, ...diff.changedItems].slice(0, 40);
 }
 
 function changeId(
@@ -519,6 +523,59 @@ export function buildRegulationChange(input: {
   };
 }
 
+function buildPartialSourceChange(input: {
+  source: SourceRecord;
+  snapshot: SourceSnapshot;
+  diff: SnapshotDiff;
+  now: string;
+}): RegulationChange {
+  const reason =
+    "本轮仅检测到官方登记目录或修订通知变化，尚未取得可验证的新旧技术原文，需人工核对。";
+  const change = buildFallbackChange({
+    ...input,
+    reason,
+    comparison: {
+      status: "partial",
+      sections: [],
+      limitations: [
+        reason,
+        "缓存登记记录只用于核对文号、日期和目录变化，不能作为历史技术条文。",
+      ],
+    },
+  });
+  const evidence = (item: SourceItem, label: string) => ({
+    label,
+    url: item.url,
+    quote: [item.title, item.version, item.publishedAt, item.summary]
+      .filter(Boolean)
+      .join(" | ")
+      .slice(0, 1000),
+  });
+  const records = [
+    ...(input.diff.changedPairs ?? []).flatMap((pair) => [
+      evidence(pair.previous, "上次抓取的官方登记记录（非历史技术原文）"),
+      evidence(pair.next, "本次抓取的官方登记记录"),
+    ]),
+    ...input.diff.added.map((item) => evidence(item, "本次新增的官方登记记录")),
+    ...input.diff.removed.map((item) =>
+      evidence(item, "上次抓取的官方登记记录（本轮未见）"),
+    ),
+  ].slice(0, 12);
+  return {
+    ...change,
+    title: `${input.source.name}：登记目录或修订通知变化，待核对技术原文`,
+    evidence: records.length
+      ? records
+      : [
+          {
+            label: "官方备用目录",
+            url: input.snapshot.retrievalUrls?.[0] ?? input.source.url,
+            quote: input.snapshot.excerpt.slice(0, 700),
+          },
+        ],
+  };
+}
+
 export function createDeepSeekAnalyzer(options?: {
   apiKey?: string;
   fetchImpl?: typeof fetch;
@@ -535,6 +592,9 @@ export function createDeepSeekAnalyzer(options?: {
     if (!apiKey) {
       console.log("DEEPSEEK_SKIPPED: no report will be generated");
       return null;
+    }
+    if (snapshot.coverage === "partial") {
+      return buildPartialSourceChange({ source, snapshot, diff, now });
     }
     let bundle: ComparisonBundle | undefined;
     try {
@@ -556,11 +616,13 @@ export function createDeepSeekAnalyzer(options?: {
       }
       const result = await analyzeChange({
         sourceTitle: source.name,
-        evidenceText: evidenceTextForDiff(snapshot, diff),
+        evidenceText: [snapshot.warning, evidenceTextForDiff(snapshot, diff)]
+          .filter(Boolean)
+          .join("\n"),
         comparisonText: comparisonToMarkdown(bundle),
         oldText: bundle.oldText,
         newText: bundle.newText,
-        officialUrl: source.url,
+        officialUrl: snapshot.retrievalUrls?.[0] ?? source.url,
         apiKey,
         fetchImpl: options?.fetchImpl,
       });

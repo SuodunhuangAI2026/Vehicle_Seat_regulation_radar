@@ -1,13 +1,7 @@
 {
-  "lastSuccessfulRun": "2026-11-11T05:05:56.469Z",
-  "lastAttemptedRun": "2026-11-11T05:05:56.469Z",
+  "lastSuccessfulRun": "2026-12-17T08:28:17.098Z",
+  "lastAttemptedRun": "2026-12-17T08:28:17.098Z",
   "sourceHealth": [
-    {
-      "sourceId": "src-d74762a20471",
-      "status": "failed",
-      "checkedAt": "2026-11-11T05:05:56.479Z",
-      "error": "HTTP 403 Forbidden for https://unece.org/un-regulations-addenda-1958-agreement"
-    },
     {
       "sourceId": "src-04c50911ee83",
       "status": "unchanged",
@@ -34,6 +28,21 @@
       "status": "unchanged",
       "checkedAt": "2026-11-11T05:06:02.307Z",
       "lastSuccessAt": "2026-11-11T05:06:02.307Z"
+    },
+    {
+      "sourceId": "src-d74762a20471",
+      "status": "partial",
+      "checkedAt": "2026-12-17T08:28:17.183Z",
+      "lastSuccessAt": "2026-12-17T08:28:17.183Z",
+      "error": "UNECE 主目录无法读取（HTTP 403 Forbidden for https://unece.org/un-regulations-addenda-1958-agreement）。本轮使用联合国条约库官方备用：185 项法规登记目录，以及 R14、R16、R17、R25、R145 修订通知。最新通知：R14：C.N.292.2025（2025-06-24）；R16：C.N.197.2026 / C.N.198.2026 / C.N.199.2026（2026-06-12）；R17：C.N.21.2026（2026-01-19）；R25：C.N.298.2025（2025-06-24）；R145：C.N.336.2025（2025-06-24）。通知日期不是技术合订本版本或生效日期；此范围不包含 UNECE 全部草案、补充件及技术原文。首次成功抓取仅建立监测基线。",
+      "retrievalUrls": [
+        "https://treaties.un.org/Pages/Treaties.aspx?id=11&subid=B&lang=_en&clang=_en",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-14.en.xml",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-16.en.xml",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-17.en.xml",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-25.en.xml",
+        "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-145.en.xml"
+      ]
     }
   ],
   "promptVersion": "seats-v2",

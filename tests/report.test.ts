@@ -5,10 +5,12 @@ import type { RegulationChange } from "../src/types";
 import {
   analyzeChange,
   buildFallbackChange,
+  createDeepSeekAnalyzer,
   DeepSeekValidationError,
   validateDeepSeekResponse,
 } from "../scripts/monitor/deepseek";
 import { createSnapshot } from "../scripts/monitor/adapters";
+import { diffSnapshot } from "../scripts/monitor/diff";
 import {
   escapeHtml,
   renderReportHtml,
@@ -17,9 +19,7 @@ import {
 import type { RegulationDiff } from "../scripts/monitor/text-diff";
 
 async function fixture(name: string): Promise<unknown> {
-  return JSON.parse(
-    await readFile(resolve("tests/fixtures", name), "utf8"),
-  );
+  return JSON.parse(await readFile(resolve("tests/fixtures", name), "utf8"));
 }
 
 const validChange: RegulationChange = {
@@ -58,13 +58,14 @@ it("rejects a malformed model response", async () => {
 it("accepts the strict fixture and rejects evidence from another domain", async () => {
   const valid = await fixture("deepseek-valid.json");
   expect(validateDeepSeekResponse(valid).titleZh).toContain("UN R17");
-  const fetchImpl = vi.fn(async () =>
-    new Response(
-      JSON.stringify({
-        choices: [{ message: { content: JSON.stringify(valid) } }],
-      }),
-      { status: 200, headers: { "Content-Type": "application/json" } },
-    ),
+  const fetchImpl = vi.fn(
+    async () =>
+      new Response(
+        JSON.stringify({
+          choices: [{ message: { content: JSON.stringify(valid) } }],
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      ),
   );
   await expect(
     analyzeChange({
@@ -87,13 +88,14 @@ it("accepts the strict fixture and rejects evidence from another domain", async 
       },
     ],
   };
-  const hostileFetch = vi.fn(async () =>
-    new Response(
-      JSON.stringify({
-        choices: [{ message: { content: JSON.stringify(hostile) } }],
-      }),
-      { status: 200, headers: { "Content-Type": "application/json" } },
-    ),
+  const hostileFetch = vi.fn(
+    async () =>
+      new Response(
+        JSON.stringify({
+          choices: [{ message: { content: JSON.stringify(hostile) } }],
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      ),
   );
   await expect(
     analyzeChange({
@@ -110,13 +112,14 @@ it("accepts the strict fixture and rejects evidence from another domain", async 
 
 it("rejects comparison text that is not an exact source excerpt", async () => {
   const valid = await fixture("deepseek-valid.json");
-  const fetchImpl = vi.fn(async () =>
-    new Response(
-      JSON.stringify({
-        choices: [{ message: { content: JSON.stringify(valid) } }],
-      }),
-      { status: 200, headers: { "Content-Type": "application/json" } },
-    ),
+  const fetchImpl = vi.fn(
+    async () =>
+      new Response(
+        JSON.stringify({
+          choices: [{ message: { content: JSON.stringify(valid) } }],
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      ),
   );
   await expect(
     analyzeChange({
@@ -129,6 +132,109 @@ it("rejects comparison text that is not an exact source excerpt", async () => {
       fetchImpl,
     }),
   ).rejects.toThrow("not an exact excerpt");
+});
+
+it("keeps partial backup notice changes as human-review evidence without pretending to compare historical technical text", async () => {
+  const recordUrl =
+    "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16-17&chapter=11&clang=_en";
+  const result = {
+    ...((await fixture("deepseek-valid.json")) as object),
+    evidence: [{ label: "UN Treaty Collection", url: recordUrl }],
+    comparison: {
+      status: "partial",
+      sections: [],
+      limitations: ["仅取得登记通知，技术原文待核对。"],
+    },
+  };
+  const source = {
+    id: "unece",
+    name: "UNECE",
+    url: "https://unece.org/un-regulations-addenda-1958-agreement",
+    category: "UNECE",
+    monitoringMode: "automated" as const,
+    adapterId: "unece",
+  };
+  const item = {
+    key: "untc:XI-B-16-17",
+    title: "United Nations Regulation No. 17. Seats and head restraints",
+    url: recordUrl,
+    version: "C.N.21.2026",
+    publishedAt: "2026-01-19",
+    summary: "C.N.21.2026 of 19 January 2026 (Amendments).",
+  };
+  const snapshot = createSnapshot({
+    source,
+    fetchedAt: "2026-12-17T00:00:00.000Z",
+    items: [
+      item,
+      {
+        key: "untc:XI-B-16-13H",
+        title: "United Nations Regulation No. 13-H. Braking of passenger cars",
+        url: recordUrl.replace("16-17", "16-13H"),
+      },
+    ],
+    excerpt: "R17 notice",
+    retrievalUrls: [recordUrl],
+    coverage: "partial",
+  });
+  const modelFetch = vi.fn(
+    async () =>
+      new Response(
+        JSON.stringify({
+          choices: [{ message: { content: JSON.stringify(result) } }],
+        }),
+      ),
+  );
+  const documentFetch = vi.fn(
+    async () =>
+      new Response(
+        "<html><title>UN R17</title><main>Official depositary notice. This is an official registration record. Technical text requires separate verification against the published regulation.</main></html>",
+        { headers: { "content-type": "text/html" } },
+      ),
+  );
+  const analyzer = createDeepSeekAnalyzer({
+    apiKey: "test-key",
+    fetchImpl: modelFetch,
+    documentFetchImpl: documentFetch,
+  });
+  const previous = {
+    ...snapshot,
+    items: [
+      {
+        ...item,
+        version: "C.N.295.2025",
+        publishedAt: "2025-06-24",
+        summary: "C.N.295.2025 of 24 June 2025 (Amendments).",
+      },
+    ],
+  };
+  const change = await analyzer(
+    source,
+    snapshot,
+    diffSnapshot(previous, snapshot),
+    "2026-12-17T00:00:00.000Z",
+    previous,
+  );
+  expect(modelFetch).not.toHaveBeenCalled();
+  expect(documentFetch).not.toHaveBeenCalled();
+  expect(change?.reviewStatus).toBe("draft");
+  expect(change?.standardNumbers).toContain("UN R17");
+  expect(change?.standardNumbers).toContain("UN R13H");
+  expect(change?.standardNumbers).not.toContain("UN R13");
+  expect(change?.comparison).toMatchObject({ status: "partial", sections: [] });
+  expect(change?.evidence).toEqual(
+    expect.arrayContaining([
+      expect.objectContaining({
+        url: recordUrl,
+        quote: expect.stringContaining("C.N.295.2025"),
+      }),
+      expect.objectContaining({
+        url: recordUrl,
+        quote: expect.stringContaining("C.N.21.2026"),
+      }),
+    ]),
+  );
+  expect(change?.evidence[0].url).toBe(recordUrl);
 });
 
 it("does not call DeepSeek or create a report when no API key is configured", async () => {
@@ -152,9 +258,7 @@ it("escapes model and source text in standalone report HTML", () => {
   expect(html).not.toContain('<script>alert("x")</script>');
   expect(html).toContain("&lt;script&gt;");
   expect(html).toContain('rel="icon"');
-  expect(escapeHtml(`<a href="'">`)).toBe(
-    "&lt;a href=&quot;&#39;&quot;&gt;",
-  );
+  expect(escapeHtml(`<a href="'">`)).toBe("&lt;a href=&quot;&#39;&quot;&gt;");
 });
 
 it("renders aligned old/new source text with inline change highlights", () => {
@@ -206,7 +310,8 @@ it("renders a regenerated report with generated time and side-by-side regulation
         sectionTitle: "Notice of Defect",
         changeType: "modified",
         oldContent: "A company shall provide a notice in writing.",
-        newContent: "A company shall provide a notice in writing and publish it.",
+        newContent:
+          "A company shall provide a notice in writing and publish it.",
         diffHtml: "<del>in writing</del><ins>in writing and publish it</ins>",
       },
     ],

@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "engines": {
-    "node": ">=24"
+    "node": ">=24.5"
   },
   "scripts": {
     "dev": "vite",
@@ -12,7 +12,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc -b --pretty false",
-    "monitor": "tsx scripts/monitor/index.ts",
+    "monitor": "node --use-env-proxy --use-system-ca --import tsx scripts/monitor/index.ts",
     "review": "tsx scripts/review.ts",
     "import:inputs": "tsx scripts/import/import-inputs.ts",
     "generate:gb-15083": "tsx scripts/generate-gb-15083-report.ts",

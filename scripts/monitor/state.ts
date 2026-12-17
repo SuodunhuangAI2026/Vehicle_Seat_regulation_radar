@@ -5,6 +5,7 @@ import type { SourceSnapshot } from "./adapters.js";
 export interface SnapshotState {
   version: 1;
   snapshots: Record<string, SourceSnapshot>;
+  scopeSnapshots?: Record<string, SourceSnapshot>;
 }
 
 export async function readSnapshotState(path: string): Promise<SnapshotState> {
