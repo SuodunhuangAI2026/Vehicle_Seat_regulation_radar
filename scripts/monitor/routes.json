@@ -131,10 +131,16 @@
     "url": "https://www.tatc.com.cn/",
     "note": "中汽研天津检验中心官网，非原栏目"
   },
-  "src-d7b79d783cf8": {
-    "url": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/vehicle-safety-and-automatedconnected-vehicles_en",
-    "note": "欧盟车辆安全专题，含 2019/2144 引用，非完整检索结果"
-  },
+  "src-d7b79d783cf8": [
+    {
+      "url": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/vehicle-safety-and-automatedconnected-vehicles_en",
+      "note": "欧盟车辆安全专题，含 2019/2144 引用，非完整检索结果"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/eur/2019/2144/contents/adopted",
+      "note": "英国国家档案馆所载欧盟 2019/2144 通过时文本目录，不含后续修订"
+    }
+  ],
   "src-5e33e3d84e53": {
     "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=national-highway-traffic-safety-administration&conditions%5Bterm%5D=guidance&per_page=20&order=newest",
     "note": "联邦公报 NHTSA guidance 相关公告，非完整指导文件库"
@@ -187,10 +193,20 @@
     "url": "https://www.vda.de/en/association/organization/departments/standardization--and-technical-standards",
     "note": "VDA 标准化部门新址"
   },
-  "src-b363ce3d26ef": {
-    "url": "https://webstore.spc.net.cn/",
-    "note": "中国标网目录，未取得原书籍页面"
-  },
+  "src-b363ce3d26ef": [
+    {
+      "url": "https://webstore.spc.net.cn/",
+      "note": "中国标网目录，未取得原书籍页面"
+    },
+    {
+      "url": "https://www.spc.org.cn/",
+      "note": "中国标准出版社主办的中国标准在线服务网，仅跟踪目录和公告"
+    },
+    {
+      "url": "https://www.spc.net.cn/",
+      "note": "中国标准出版社官网，未取得原书籍页面"
+    }
+  ],
   "src-7dd4393c19de": {
     "url": "https://www.catarc-cert.cn/",
     "note": "中汽研华诚官网 CATARC 标志认证栏目"
@@ -206,5 +222,21 @@
   "src-144d608a9c70": {
     "url": "https://www.kncap.org/ncs/common/forward?pageUrl=mobile",
     "note": "韩国 KNCAP 官方移动版评价结果与公告首页"
-  }
+  },
+  "src-9b088441480b": [
+    {
+      "url": "https://www.atic-zh.com/%e3%80%90%e6%b3%b0%e6%b5%8b%ef%bd%9c%e6%b3%95%e8%a7%84%e8%bf%bd%e8%b8%aa%e3%80%91%e5%a2%a8%e8%a5%bf%e5%93%a5%e8%bd%bb%e5%9e%8b%e8%bd%a6%e5%ae%89%e5%85%a8%e6%a1%86%e6%9e%b6%e6%b3%95%e8%a7%84nom-194-se",
+      "note": "泰测关于同一 NOM-194-SE-2021 发布的报道，非原报道"
+    }
+  ],
+  "src-e01e9e75574e": [
+    {
+      "url": "https://ciasi.org.cn/",
+      "note": "C-IASI 官网另一域名"
+    },
+    {
+      "url": "https://www.ciasi.org.cn/products/list-492.html",
+      "note": "C-IASI 官方评价结果目录"
+    }
+  ]
 }

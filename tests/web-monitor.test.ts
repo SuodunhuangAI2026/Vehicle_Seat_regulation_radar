@@ -77,6 +77,28 @@ describe("public monitoring", () => {
     expect(result.warning).toContain("403");
     expect(result.retrievalUrls?.[0]).toContain("autoindex.org.cn");
   });
+  it("tries the next verified publication after a rate limit", async () => {
+    const s = catalog.find((s) => s.id === "src-d7b79d783cf8")!;
+    const url = "https://www.legislation.gov.uk/eur/2019/2144/contents/adopted";
+    const fetch = vi
+      .fn()
+      .mockResolvedValueOnce(new Response("", { status: 202 }))
+      .mockResolvedValueOnce(new Response("", { status: 429 }))
+      .mockResolvedValueOnce(
+        Object.defineProperty(
+          new Response(
+            html("a.pdf").replace("Updates", "Regulation 2019/2144"),
+          ),
+          "url",
+          { value: url },
+        ),
+      );
+    vi.stubGlobal("fetch", fetch);
+    const result = await monitorPage(s);
+    expect(result.coverage).toBe("partial");
+    expect(result.warning).toContain("429");
+    expect(result.retrievalUrls).toEqual([url]);
+  });
   it("flags a changed web page without generating a regulation report", async () => {
     const source = { ...catalog[0], url, id: "test-source", adapterId: "web" };
     const analyze = vi.fn();

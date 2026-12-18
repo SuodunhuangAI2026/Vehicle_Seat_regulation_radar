@@ -10,7 +10,8 @@ import {
 import routes from "../routes.json" with { type: "json" };
 import { parseUneceTreatyListing } from "./unece.js";
 
-const alternatives: Record<string, { url: string; note: string }> = routes;
+type Route = { url: string; note: string };
+const alternatives: Record<string, Route | Route[]> = routes;
 const clean = (s: string) => s.replace(/\s+/g, " ").trim();
 const hash = (s: string | Uint8Array) =>
   createHash("sha256").update(s).digest("hex");
@@ -181,6 +182,17 @@ export async function inspectPage(bytes: Buffer, url: string): Promise<Page> {
     throw Error("JIS 标准不符");
   if (host === "autoindex.org.cn" && !/健康指数/.test(body))
     throw Error("缺少健康指数记录");
+  if (host === "www.legislation.gov.uk" && !title.includes("2019/2144"))
+    throw Error("欧盟法规编号不符");
+  if (host === "www.atic-zh.com" && !/NOM-194-SE-2021/i.test(title + body))
+    throw Error("墨西哥法规编号不符");
+  if (host.endsWith("ciasi.org.cn") && !/C-IASI/i.test(title + body))
+    throw Error("未发现 C-IASI 内容");
+  if (
+    ["www.spc.net.cn", "www.spc.org.cn"].includes(host) &&
+    !body.includes("中国标准出版社")
+  )
+    throw Error("未发现出版社信息");
   if (body.length < 75) throw Error("未取得有效正文");
   const main = $("main,article,[role=main]").first();
   const root = clean(main.text()).length >= 75 ? main : $("body");
@@ -352,7 +364,7 @@ export async function monitorPage(
     ...(failure
       ? []
       : [{ url: source.url.replace(/^http:/, "https:"), note: "" }]),
-    ...(backup ? [backup] : []),
+    ...(Array.isArray(backup) ? backup : backup ? [backup] : []),
   ]) {
     try {
       const page = await shared(entry.url);
