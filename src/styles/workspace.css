@@ -1529,3 +1529,45 @@
     transition: none !important;
   }
 }
+
+.source-tools {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.source-tools input,
+.source-tools select {
+  min-width: 0;
+  font: inherit;
+  font-size: 12px;
+  padding: 7px 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+  background: white;
+}
+.source-tools input {
+  flex: 1;
+}
+.source-tools select {
+  width: 88px;
+}
+.health-source-list,
+.coverage-list {
+  max-height: 480px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding-right: 4px;
+}
+.health-source-line > a {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.health-source-detail a {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--orange);
+}

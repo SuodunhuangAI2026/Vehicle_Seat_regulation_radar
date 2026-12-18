@@ -1,12 +1,22 @@
 {
-  "lastSuccessfulRun": "2026-12-17T08:42:35.720Z",
-  "lastAttemptedRun": "2026-12-17T08:42:35.720Z",
+  "lastSuccessfulRun": "2026-12-18T02:06:45.362Z",
+  "lastAttemptedRun": "2026-12-18T02:06:45.362Z",
   "sourceHealth": [
+    {
+      "sourceId": "src-4aed42c8513b",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:51.339Z",
+      "lastSuccessAt": "2026-12-18T01:59:51.339Z",
+      "error": "原入口 HTTP 403。备用范围为 联合国数字图书馆 WP.29 馆藏，含历史文件。30 条馆藏摘要 · [E/]ECE/TRANS/WP.29/1086/Corr.1 E/ECE/TRANS/WP.29/ 152 EECETRANSWP291086CORR1 EE",
+      "retrievalUrls": [
+        "https://digitallibrary.un.org/search?ln=en&p=ECE%2FTRANS%2FWP.29&of=xm&rg=30&sf=year&so=d"
+      ]
+    },
     {
       "sourceId": "src-d74762a20471",
       "status": "partial",
-      "checkedAt": "2026-12-17T08:42:35.731Z",
-      "lastSuccessAt": "2026-12-17T08:42:35.731Z",
+      "checkedAt": "2026-12-18T01:59:54.332Z",
+      "lastSuccessAt": "2026-12-18T01:59:54.332Z",
       "error": "UNECE 主目录无法读取（HTTP 403 Forbidden for https://unece.org/un-regulations-addenda-1958-agreement）。本轮使用联合国条约库官方备用：185 项法规登记目录，以及 R14、R16、R17、R25、R145 修订通知。最新通知：R14：C.N.292.2025（2025-06-24）；R16：C.N.197.2026 / C.N.198.2026 / C.N.199.2026（2026-06-12）；R17：C.N.21.2026（2026-01-19）；R25：C.N.298.2025（2025-06-24）；R145：C.N.336.2025（2025-06-24）。通知日期不是技术合订本版本或生效日期；此范围不包含 UNECE 全部草案、补充件及技术原文。首次成功抓取仅建立监测基线。",
       "retrievalUrls": [
         "https://treaties.un.org/Pages/Treaties.aspx?id=11&subid=B&lang=_en&clang=_en",
@@ -18,32 +28,840 @@
       ]
     },
     {
+      "sourceId": "src-8f6f1dc71f21",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:13.832Z",
+      "lastSuccessAt": "2026-12-18T02:00:13.832Z",
+      "error": "原入口 HTTP 403。备用范围为 1998 年全球技术法规框架协定登记，未覆盖全部 GTR。UNTC · 7761 字符，4 个附件链接",
+      "retrievalUrls": [
+        "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-32&chapter=11&clang=_en"
+      ]
+    },
+    {
+      "sourceId": "src-40eef0bb1d31",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:16.058Z",
+      "lastSuccessAt": "2026-12-18T02:00:16.058Z",
+      "error": "原入口 HTTP 403。备用范围为 联合国 R.E.3 第七修订版。112 页 PDF · GE.23-09157(E) Economic Commission for Europe Inland Transport Committee World Forum for Harmon",
+      "retrievalUrls": [
+        "https://documents.un.org/api/symbol/access?s=ECE/TRANS/WP.29/78/Rev.7&l=en&t=pdf"
+      ]
+    },
+    {
+      "sourceId": "src-8940a4e1490b",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:27.748Z",
+      "lastSuccessAt": "2026-12-18T02:00:27.748Z",
+      "error": "原入口 HTTP 403。备用范围为 联合国条约库 R0 至 R20 登记目录。22 项登记",
+      "retrievalUrls": [
+        "https://treaties.un.org/Pages/Treaties.aspx?id=11&subid=B&lang=_en&clang=_en"
+      ]
+    },
+    {
+      "sourceId": "src-e1afb8b66f27",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:39.843Z",
+      "lastSuccessAt": "2026-12-18T02:00:39.843Z",
+      "error": "原入口 HTTP 403。备用范围为 联合国数字图书馆内陆运输委员会相关馆藏。15 条馆藏摘要 · E/2017/SR.50 E/ 2017-S C88 E2017SR50 E2017S (DHLAUTH)877103 Summary record of th",
+      "retrievalUrls": [
+        "https://digitallibrary.un.org/search?ln=en&p=Inland+Transport+Committee&of=xm&rg=15"
+      ]
+    },
+    {
+      "sourceId": "src-9aa62dafe0ce",
+      "status": "changed",
+      "checkedAt": "2026-12-18T01:59:51.360Z",
+      "lastSuccessAt": "2026-12-18T01:59:51.360Z",
+      "error": "检测到来源内容变化，请核对原文。\nECE RE3-2000 汽车结构的强化标准 - 道客巴巴 · 981 字符，19 个附件链接",
+      "retrievalUrls": [
+        "https://www.doc88.com/p-14160514356.html"
+      ],
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-c1198e9fbf00",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:42.102Z",
+      "lastSuccessAt": "2026-12-18T02:00:42.102Z",
+      "error": "原入口 HTTP 403。备用范围为 1958 年协定登记和通知。UNTC · 22157 字符，20 个附件链接",
+      "retrievalUrls": [
+        "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16&chapter=11&clang=_en"
+      ]
+    },
+    {
+      "sourceId": "src-c08e64268cbe",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:56.290Z",
+      "lastSuccessAt": "2026-12-18T02:00:56.290Z",
+      "error": "原入口 HTTP 403。备用范围为 GRSP 第65次会议报告，非原工作文件 65-31。28 页 PDF · GE.19-09981(E)  Economic Commission for Europe Inland Transport Committee World Forum",
+      "retrievalUrls": [
+        "https://documents.un.org/api/symbol/access?s=ECE/TRANS/WP.29/GRSP/65&l=en&t=pdf"
+      ]
+    },
+    {
+      "sourceId": "src-d7b79d783cf8",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:51.363Z",
+      "lastSuccessAt": "2026-12-18T01:59:51.363Z",
+      "error": "原入口 HTTP 202。备用范围为 欧盟车辆安全专题，含 2019/2144 引用，非完整检索结果。Vehicle safety and automated/connected vehicles - Internal Market, Industry, Entrepreneurship and SMEs · 3473 字符，1 个附件链接",
+      "retrievalUrls": [
+        "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/vehicle-safety-and-automatedconnected-vehicles_en"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-aede829598d8",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:51.364Z",
+      "lastSuccessAt": "2026-12-18T01:59:51.364Z",
+      "error": "原入口 HTTP 403。备用范围为 欧盟官方 ECHA 机构简介，仅限机构信息。European Chemicals Agency – ECHA | European Union · 1880 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-chemicals-agency-echa_en"
+      ]
+    },
+    {
+      "sourceId": "src-dcd84560cd0c",
+      "status": "changed",
+      "checkedAt": "2026-12-18T01:59:51.366Z",
+      "lastSuccessAt": "2026-12-18T01:59:51.366Z",
+      "error": "检测到来源内容变化，请核对原文。\nYour gateway to the EU, News, Highlights | European Union · 2328 字符，0 个附件链接",
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-db36202abed8",
+      "status": "changed",
+      "checkedAt": "2026-12-18T01:59:51.370Z",
+      "lastSuccessAt": "2026-12-18T01:59:51.370Z",
+      "error": "检测到来源内容变化，请核对原文。\nHarmonised Standards - Internal Market, Industry, Entrepreneurship and SMEs · 3657 字符，0 个附件链接",
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-f32a1a2997bc",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:52.601Z",
+      "lastSuccessAt": "2026-12-18T01:59:52.601Z",
+      "error": "原入口 HTTP 404。备用范围为 欧盟报废车辆专题。End-of-Life Vehicles - Environment - European Commission · 8357 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles_en"
+      ]
+    },
+    {
+      "sourceId": "src-a50f0bc5aea4",
+      "status": "changed",
+      "checkedAt": "2026-12-18T01:59:52.408Z",
+      "lastSuccessAt": "2026-12-18T01:59:52.408Z",
+      "error": "检测到来源内容变化，请核对原文。\nGB 228.1-2021 金属材料 拉伸试验 第1部分：室温试验方法 - 道客巴巴 · 1010 字符，19 个附件链接",
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-742c39553750",
+      "status": "changed",
+      "checkedAt": "2026-12-18T01:59:52.898Z",
+      "lastSuccessAt": "2026-12-18T01:59:52.898Z",
+      "error": "检测到来源内容变化，请核对原文。\n首页 - 全国标准信息公共服务平台 · 2447 字符，0 个附件链接",
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-31727a534539",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T01:59:53.182Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.182Z",
+      "error": "市场监管总局关于调整强制性产品认证目录内部分产品认证模式的公告 · 810 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-0762b0b30cee",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:53.205Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.205Z",
+      "error": "原入口 ERR_TLS_CERT_ALTNAME_INVALID。备用范围为 GB 14167-2024 国家标准信息页，未获取全文。国家标准|GB 14167-2024 · 711 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=21DD8BFD6059935369C02BB322D0C21D"
+      ]
+    },
+    {
+      "sourceId": "src-3e2b21e00644",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T01:59:53.415Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.415Z",
+      "error": "国家标准|GB/T 10000-2023 · 636 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-e6dda6627c8f",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T01:59:54.566Z",
+      "lastSuccessAt": "2026-12-18T01:59:54.566Z",
+      "error": "强制性国家标准 · 2259 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-ed7fd1278778",
+      "status": "changed",
+      "checkedAt": "2026-12-18T01:59:53.481Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.481Z",
+      "error": "检测到来源内容变化，请核对原文。\n国家认证认可监督管理委员会 · 2400 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.cnca.gov.cn"
+      ],
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-ba524ce04999",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T01:59:53.625Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.625Z",
+      "error": "标准网 - 免费国家标准查询、下载网站 - 标准网_www.biaozhun.org · 2004 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-dd8089153d79",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T01:59:53.697Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.697Z",
+      "error": "工业和信息化部公告《汽车有害物质和可回收利用率管理要求》 · 1017 字符，1 个附件链接"
+    },
+    {
+      "sourceId": "src-f62c28ddaab6",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:53.845Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.845Z",
+      "error": "原入口 ENOTFOUND。备用范围为 国家标准全文公开系统强制性标准清单。强制性国家标准 · 2259 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://openstd.samr.gov.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc"
+      ]
+    },
+    {
+      "sourceId": "src-7e8df03c7f27",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:53.856Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.856Z",
+      "error": "原入口 ENOTFOUND。备用范围为 国标平台 GB 13057 检索结果，含不同版本。国家标准全文阅读|标准检索 · 1066 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=13057&p.p90=circulation_date&p.p91=desc"
+      ]
+    },
+    {
       "sourceId": "src-04c50911ee83",
       "status": "unchanged",
-      "checkedAt": "2026-12-17T08:42:45.629Z",
-      "lastSuccessAt": "2026-12-17T08:42:45.629Z",
+      "checkedAt": "2026-12-18T01:59:53.937Z",
+      "lastSuccessAt": "2026-12-18T01:59:53.937Z",
       "error": "eCFR 当前可用发布日期为 2026-12-15，未使用未来日期。"
+    },
+    {
+      "sourceId": "src-abeec1296dc2",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T01:59:55.078Z",
+      "lastSuccessAt": "2026-12-18T01:59:55.078Z",
+      "error": "GovInfo | U.S. Government Publishing Office · 2379 字符，3 个附件链接"
     },
     {
       "sourceId": "src-92f69b114c87",
       "status": "unchanged",
-      "checkedAt": "2026-12-17T08:42:47.737Z",
-      "lastSuccessAt": "2026-12-17T08:42:47.737Z",
+      "checkedAt": "2026-12-18T02:00:02.454Z",
+      "lastSuccessAt": "2026-12-18T02:00:02.454Z",
       "error": "eCFR 当前可用发布日期为 2026-12-15，未使用未来日期。"
     },
     {
+      "sourceId": "src-5e33e3d84e53",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:55.079Z",
+      "lastSuccessAt": "2026-12-18T01:59:55.079Z",
+      "error": "原入口 HTTP 403。备用范围为 联邦公报 NHTSA guidance 相关公告，非完整指导文件库。20 条公告 · Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehi",
+      "retrievalUrls": [
+        "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=national-highway-traffic-safety-administration&conditions%5Bterm%5D=guidance&per_page=20&order=newest"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-3d61b2450384",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:55.180Z",
+      "lastSuccessAt": "2026-12-18T01:59:55.180Z",
+      "error": "原入口 HTTP 403。备用范围为 Regulations.gov 原文件元数据。NHTSA-2006-26555-0114 · Consumer Information; New Car Assessment Program",
+      "retrievalUrls": [
+        "https://api.regulations.gov/v4/documents/NHTSA-2006-26555-0114?api_key=DEMO_KEY"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-a938110b7b9a",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:55.929Z",
+      "lastSuccessAt": "2026-12-18T01:59:55.929Z",
+      "error": "原入口 访问验证或登录页。备用范围为 美国政府公报 2018-05136。Federal Register, Volume 83 Issue 50 (Wednesday, March 14, 2018) · 25854 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.govinfo.gov/content/pkg/FR-2018-03-14/html/2018-05136.htm"
+      ]
+    },
+    {
       "sourceId": "src-998c7255b8ff",
-      "status": "unchanged",
-      "checkedAt": "2026-12-17T08:42:50.296Z",
-      "lastSuccessAt": "2026-12-17T08:42:50.296Z",
-      "error": "NHTSA 页面无法自动读取（HTTP 403 Forbidden for https://www.nhtsa.gov/laws-regulations/fmvss），本轮使用美国 GPO 2025 版 49 CFR Part 571 XML 作官方备份。"
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:57.408Z",
+      "lastSuccessAt": "2026-12-18T01:59:57.408Z",
+      "error": "NHTSA 页面无法自动读取（HTTP 403 Forbidden for https://www.nhtsa.gov/laws-regulations/fmvss），本轮使用美国 GPO 2025 版 49 CFR Part 571 XML 作官方备份。",
+      "retrievalUrls": [
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/xml/CFR-2025-title49-vol6-part571.xml"
+      ]
+    },
+    {
+      "sourceId": "src-156880a821e2",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:56.820Z",
+      "lastSuccessAt": "2026-12-18T01:59:56.820Z",
+      "error": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ]
+    },
+    {
+      "sourceId": "src-71e08ef4fbc5",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:59.669Z",
+      "lastSuccessAt": "2026-12-18T01:59:59.669Z",
+      "error": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ]
     },
     {
       "sourceId": "src-555fab194e45",
-      "status": "failed",
-      "checkedAt": "2026-12-17T08:42:50.937Z",
-      "lastSuccessAt": "2026-12-08T23:29:29.739Z",
-      "error": "HTTP 403 Forbidden for https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/motor-vehicle-safety-regulations-crc-c-1038-regulatory-change"
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:01.393Z",
+      "lastSuccessAt": "2026-12-18T02:00:01.393Z",
+      "error": "原入口 Error: HTTP 403 Forbidden for https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/motor-vehicle-safety-regulations-crc-c-1038-regulatory-change。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ]
+    },
+    {
+      "sourceId": "src-5235afbf8862",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:58.003Z",
+      "lastSuccessAt": "2026-12-18T01:59:58.003Z",
+      "error": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ]
+    },
+    {
+      "sourceId": "src-11c47c3b10eb",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:00.240Z",
+      "lastSuccessAt": "2026-12-18T02:00:00.240Z",
+      "error": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ]
+    },
+    {
+      "sourceId": "src-ff0bc2db8802",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:03.928Z",
+      "lastSuccessAt": "2026-12-18T02:00:03.928Z",
+      "error": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ]
+    },
+    {
+      "sourceId": "src-2a33f2232847",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:58.593Z",
+      "lastSuccessAt": "2026-12-18T01:59:58.593Z",
+      "error": "检测到来源内容变化，请核对原文。\n原入口 The operation was aborted due to timeout。备用范围为 澳大利亚联邦立法库 ADR 检索结果。Search results - Federal Register of Legislation · 20832 字符，100 个附件链接",
+      "retrievalUrls": [
+        "https://www.legislation.gov.au/search?query=Australian%20Design%20Rule"
+      ],
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-732cd39a4d82",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:01.661Z",
+      "lastSuccessAt": "2026-12-18T02:00:01.661Z",
+      "error": "Vehicle Standard (Australian Design Rule 34/03 – Child Restraint Anchorages and Child Restraint Anchor Fittings) 2017 - Federal Register of Legislation · 1409 字符，1 个附件链接"
+    },
+    {
+      "sourceId": "src-5fcfdb203107",
+      "status": "changed",
+      "checkedAt": "2026-12-18T02:00:05.753Z",
+      "lastSuccessAt": "2026-12-18T02:00:05.753Z",
+      "error": "检测到来源内容变化，请核对原文。\n국가법령정보센터 · 4765 字符，0 个附件链接",
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-bc91515b49eb",
+      "status": "changed",
+      "checkedAt": "2026-12-18T02:00:08.185Z",
+      "lastSuccessAt": "2026-12-18T02:00:08.185Z",
+      "error": "检测到来源内容变化，请核对原文。\n국가법령정보센터 · 4765 字符，0 个附件链接",
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-0a6fc576b9f5",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:06.235Z",
+      "lastSuccessAt": "2026-12-18T02:00:06.235Z",
+      "error": "原入口 HTTP 403。备用范围为 日本规格协会 JIS D 4701:1988 书目信息。JIS D 4701:1988 バス用シートの形状及び寸法 | 日本規格協会 · 4093 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20D%204701:1988"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-cd643aadb79a",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:06.459Z",
+      "lastSuccessAt": "2026-12-18T02:00:06.459Z",
+      "error": "原入口 UNABLE_TO_VERIFY_LEAF_SIGNATURE。备用范围为 iCAT 国内法规与 AIS 清单。Regulations « iCAT · 51162 字符，337 个附件链接",
+      "retrievalUrls": [
+        "https://icat.in/regulations/"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-36c1034c300d",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:09.346Z",
+      "lastSuccessAt": "2026-12-18T02:00:09.346Z",
+      "error": "原入口 HTTP 502。备用范围为 日本规格协会标准目录，非 JISC 公告。規格・書籍・物品 | 日本規格協会 · 12726 字符，7 个附件链接",
+      "retrievalUrls": [
+        "https://webdesk.jsa.or.jp/books/W11M0010/index/"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-0b5e233ee3e5",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:10.222Z",
+      "lastSuccessAt": "2026-12-18T02:00:10.222Z",
+      "error": "原入口 HTTP 404。备用范围为 iCAT 法规与 AIS 清单。Regulations « iCAT · 51162 字符，337 个附件链接",
+      "retrievalUrls": [
+        "https://icat.in/regulations/"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-bbd557e72685",
+      "status": "changed",
+      "checkedAt": "2026-12-18T02:00:15.915Z",
+      "lastSuccessAt": "2026-12-18T02:00:15.915Z",
+      "error": "检测到来源内容变化，请核对原文。\nQuy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô · 49367 字符，0 个附件链接",
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-b37190f3d87d",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:10.910Z",
+      "lastSuccessAt": "2026-12-18T02:00:10.910Z",
+      "error": "原入口 UNABLE_TO_VERIFY_LEAF_SIGNATURE。备用范围为 iCAT 法规及 AIS 下载目录，非 ARAI 全站。Regulations « iCAT · 51162 字符，337 个附件链接",
+      "retrievalUrls": [
+        "https://icat.in/regulations/"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-fb10ceadcc5f",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:15.917Z",
+      "lastSuccessAt": "2026-12-18T02:00:15.917Z",
+      "error": "原入口 HTTP 404。备用范围为 iCAT 发布的 AIS-145 及第 1 至 7 号修正案。49 页 PDF · 1 / 3 AMENDMENT NO. 7* (05/ 2025) to AIS-145: 2018 Additional Safety features for Category M an",
+      "retrievalUrls": [
+        "https://icat.in/wp-content/uploads/2026/04/1771996128_7_AIS_145-and-Amd_7.pdf"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-8fd8b0697641",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:17.179Z",
+      "lastSuccessAt": "2026-12-18T02:00:17.179Z",
+      "error": "检测到来源内容变化，请核对原文。\n原入口 UNABLE_TO_VERIFY_LEAF_SIGNATURE。备用范围为 越南 QCVN 09:2011 法规转载，非原签署 PDF。Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô · 49367 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-09-2011-bgtvt-chat-luong-an-toan-ky-thuat-bvmt-voi-o-to-161274-d3.html"
+      ],
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-9b088441480b",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:19.053Z",
+      "lastSuccessAt": "2026-12-18T02:00:19.053Z",
+      "error": "墨西哥汽车安全框架性法规NOM-194-SE-2021发布_汽车检测行业资讯__汽车测试网 · 2460 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-3153b5cd675b",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:19.990Z",
+      "lastSuccessAt": "2026-12-18T02:00:19.990Z",
+      "error": "墨西哥轻型车安全框架法规NOM-194-SE-2021发布 · 2225 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-8cd97eb51c50",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:22.073Z",
+      "lastSuccessAt": "2026-12-18T02:00:22.073Z",
+      "error": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association · 1948 字符，3 个附件链接"
+    },
+    {
+      "sourceId": "src-7e1c68e89540",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:24.207Z",
+      "lastSuccessAt": "2026-12-18T02:00:24.207Z",
+      "error": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association · 2314 字符，2 个附件链接"
+    },
+    {
+      "sourceId": "src-7d81ae99db48",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:24.786Z",
+      "lastSuccessAt": "2026-12-18T02:00:24.786Z",
+      "error": "检测到来源内容变化，请核对原文。\n原入口 ENOTFOUND。备用范围为 GSO 标准检索目录，非原 2007 清单。البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.gso.org.sa/store/standards"
+      ],
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-a9755270960d",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:31.265Z",
+      "lastSuccessAt": "2026-12-18T02:00:31.265Z",
+      "error": "检测到来源内容变化，请核对原文。\n原入口 ENOTFOUND。备用范围为 GSO 标准检索目录，不含原通报。البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.gso.org.sa/store/standards"
+      ],
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-719b37eb882e",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:36.976Z",
+      "lastSuccessAt": "2026-12-18T02:00:36.976Z",
+      "error": "Our tests | Latin NCAP · 5861 字符，86 个附件链接"
+    },
+    {
+      "sourceId": "src-40dda9b63936",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:38.572Z",
+      "lastSuccessAt": "2026-12-18T02:00:38.572Z",
+      "error": "Crash Test Assessment & Rating Protocols | ANCAP Testing Policies · 5793 字符，86 个附件链接"
+    },
+    {
+      "sourceId": "src-8e547acf4788",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:39.946Z",
+      "lastSuccessAt": "2026-12-18T02:00:39.946Z",
+      "error": "中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.c-ncap.org.cn"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-e01e9e75574e",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:41.750Z",
+      "lastSuccessAt": "2026-12-18T02:00:41.750Z",
+      "error": "C-IASI汽车安全指数 · 518 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.ciasi.org.cn"
+      ]
+    },
+    {
+      "sourceId": "src-1ae66054c509",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:43.921Z",
+      "lastSuccessAt": "2026-12-18T02:00:43.921Z",
+      "error": "原入口 HTTP 404。备用范围为 Euro NCAP 新首页。Euro NCAP | Helping you choose the safest cars since 1997 · 3179 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.euroncap.com/en"
+      ]
+    },
+    {
+      "sourceId": "src-4c404891a7be",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:39.703Z",
+      "lastSuccessAt": "2026-12-18T02:00:39.703Z",
+      "error": "Car Safety Ratings | Vehicle Safety Testing | ANCAP · 1971 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-8478fe7aa9b2",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:57.553Z",
+      "lastSuccessAt": "2026-12-18T02:00:57.553Z",
+      "error": "Protect｜National agency for Automotive Safety & Victims' Aid · 3133 字符，2 个附件链接"
+    },
+    {
+      "sourceId": "src-3a95d73ae12b",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:01:00.952Z",
+      "lastSuccessAt": "2026-12-18T02:01:00.952Z",
+      "error": "Test Procedures and Evaluation Methods for usability evaluation test · 11868 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-161b56563ab3",
+      "status": "partial",
+      "checkedAt": "2026-12-18T01:59:58.997Z",
+      "lastSuccessAt": "2026-12-18T01:59:58.997Z",
+      "error": "原入口 HTTP 403。备用范围为 NHTSA 安全评级 API 可查车型年份。可查车型年份 1990–2027",
+      "retrievalUrls": [
+        "https://api.nhtsa.gov/SafetyRatings"
+      ]
+    },
+    {
+      "sourceId": "src-75bb1fa32393",
+      "status": "changed",
+      "checkedAt": "2026-12-18T02:00:57.783Z",
+      "lastSuccessAt": "2026-12-18T02:00:57.783Z",
+      "error": "检测到来源内容变化，请核对原文。\nASEAN NCAP · 5050 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.aseancap.org"
+      ],
+      "contentChanged": true
+    },
+    {
+      "sourceId": "src-4e2310ed3077",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:58.043Z",
+      "lastSuccessAt": "2026-12-18T02:00:58.043Z",
+      "error": "Passenger vehicle test protocols and technical information · 11474 字符，179 个附件链接"
+    },
+    {
+      "sourceId": "src-9c34d31ce188",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:58.532Z",
+      "lastSuccessAt": "2026-12-18T02:00:58.532Z",
+      "error": "原入口 HTTP 404。备用范围为 Global NCAP 新首页。Global NCAP · 9041 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.globalncap.org/"
+      ]
+    },
+    {
+      "sourceId": "src-f2dbb901f4f9",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:01:01.951Z",
+      "lastSuccessAt": "2026-12-18T02:01:01.951Z",
+      "error": "Test Procedures and Evaluation Methods for Collision Safety Performance Tests (Front, Side and Rear) · 20682 字符，1 个附件链接"
+    },
+    {
+      "sourceId": "src-ca6d1f940847",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:59.635Z",
+      "lastSuccessAt": "2026-12-18T02:00:59.635Z",
+      "error": "13 页 PDF · Vehicle LATCH Hardware Evaluation Protocol (Version III) June 2016 © 2016 Insurance Institute f"
+    },
+    {
+      "sourceId": "src-319965c4b8da",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:02.455Z",
+      "lastSuccessAt": "2026-12-18T02:00:02.455Z",
+      "error": "原入口 HTTP 403。备用范围为 NHTSA 安全评级 API 可查车型年份，不含规程。可查车型年份 1990–2027",
+      "retrievalUrls": [
+        "https://api.nhtsa.gov/SafetyRatings"
+      ]
+    },
+    {
+      "sourceId": "src-dc586460da5c",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:51.027Z",
+      "lastSuccessAt": "2026-12-18T02:00:51.027Z",
+      "error": "Euro NCAP | Protocols | Safety standards, methods & guidelines · 439 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-427c06ecad1a",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:00:41.208Z",
+      "lastSuccessAt": "2026-12-18T02:00:41.208Z",
+      "error": "原入口 HTTP 404。备用范围为 C-NCAP 技术规程新目录。C-NCAP技术规程 | 中汽测评 · 156 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.c-ncap.org.cn/cncap/rules?columnId=cb6014a591dd4b2fb7192367fec9012b&childindex=2"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-ae4af2d5c834",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:01:02.907Z",
+      "lastSuccessAt": "2026-12-18T02:01:02.907Z",
+      "error": "Download / National agency for Automotive Safety & Victims' Aid · 3439 字符，34 个附件链接"
+    },
+    {
+      "sourceId": "src-e5cc0e508bd1",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:01:03.864Z",
+      "lastSuccessAt": "2026-12-18T02:01:03.864Z",
+      "error": "47 页 PDF · VEHICLE SAFETY PERFORMANCE EVALUATION PROCEDURES 0000 FOR NEW CAR ASSESSMENT INFORMATION PROVIS"
+    },
+    {
+      "sourceId": "src-3c45dbc3fac2",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:01:00.345Z",
+      "lastSuccessAt": "2026-12-18T02:01:00.345Z",
+      "error": "首頁 - TNCAP · 209 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-02339cf87211",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:00.786Z",
+      "lastSuccessAt": "2026-12-18T02:01:00.786Z",
+      "error": "原入口 ENOTFOUND。备用范围为 C-NCAP 新官网。中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.c-ncap.org.cn"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-c9091138ddfe",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:00:54.297Z",
+      "lastSuccessAt": "2026-12-18T02:00:54.297Z",
+      "error": "Euro NCAP | Helping you choose the safest cars since 1997 · 3179 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-b2b823f8d57b",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:03.863Z",
+      "lastSuccessAt": "2026-12-18T02:01:03.863Z",
+      "error": "原入口 HTTP 404。备用范围为 RCAR 组织简介。About RCAR | RCAR · 2195 字符，2 个附件链接",
+      "retrievalUrls": [
+        "https://www.rcar.org/about"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-56e345224d6d",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:03.888Z",
+      "lastSuccessAt": "2026-12-18T02:01:03.888Z",
+      "error": "原入口 HTTP 404。备用范围为 Thatcham 鞭打伤相关文章，非原规程。You searched for whiplash - Thatcham Research · 110 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.thatcham.org/?s=whiplash"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-6c395f27fd6d",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:02.873Z",
+      "lastSuccessAt": "2026-12-18T02:01:02.873Z",
+      "error": "原入口 ENOTFOUND。备用范围为 C-NCAP 新官网，不含原碰撞结果页。中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.c-ncap.org.cn"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-db4e3741f7ef",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:05.407Z",
+      "lastSuccessAt": "2026-12-18T02:01:05.407Z",
+      "error": "原入口 HTTP 403。备用范围为 DIN Media 的 ISO 1798:2008 标准目录。Produkte · 1444 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.dinmedia.de/en/search-results/62730!search?query=ISO+1798"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-512c239eca25",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:06.956Z",
+      "lastSuccessAt": "2026-12-18T02:01:06.956Z",
+      "error": "原入口 未取得有效正文。备用范围为 SAE 公开网址索引，不含标准正文。306 个标准链接",
+      "retrievalUrls": [
+        "https://www.sae.org/sitemap.xml"
+      ]
+    },
+    {
+      "sourceId": "src-54f4f9507153",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:08.084Z",
+      "lastSuccessAt": "2026-12-18T02:01:08.084Z",
+      "error": "原入口 HTTP 404。备用范围为 VDA 标准化部门新址。Standardization & Technical Standards | VDA · 5373 字符，1 个附件链接",
+      "retrievalUrls": [
+        "https://www.vda.de/en/association/organization/departments/standardization--and-technical-standards"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-b363ce3d26ef",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:08.674Z",
+      "lastSuccessAt": "2026-12-18T02:01:08.674Z",
+      "error": "原入口 HTTP 404。备用范围为 中国标网目录，未取得原书籍页面。首页-中国标网 · 2524 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://webstore.spc.net.cn/"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-7dd4393c19de",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:09.849Z",
+      "lastSuccessAt": "2026-12-18T02:01:09.849Z",
+      "error": "原入口 未取得有效正文。备用范围为 中汽研华诚官网 CATARC 标志认证栏目。CATARC标志",
+      "retrievalUrls": [
+        "https://www.catarc-cert.cn/"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-c9d03cba8545",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:01:11.241Z",
+      "lastSuccessAt": "2026-12-18T02:01:11.241Z",
+      "error": "原入口 HTTP 404。备用范围为 中汽研天津检验中心官网，非原栏目。中汽研汽车检验中心（天津）有限公司 · 1694 字符，2 个附件链接",
+      "retrievalUrls": [
+        "https://www.tatc.com.cn/"
+      ]
+    },
+    {
+      "sourceId": "src-1873d386811a",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:06:45.376Z",
+      "lastSuccessAt": "2026-12-18T02:06:45.376Z",
+      "error": "- Bureau of Indian Standards · 15081 字符，42 个附件链接",
+      "baseline": true
+    },
+    {
+      "sourceId": "src-6605743440c6",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:06:45.407Z",
+      "lastSuccessAt": "2026-12-18T02:06:45.407Z",
+      "error": "原入口 未取得有效正文。备用范围为 香港大学 HKLII 第 374F 章版本信息，未取得条文。CAP 374F Latest Version Version Count",
+      "retrievalUrls": [
+        "https://www.hklii.hk/en/legis/reg/374F"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-144d608a9c70",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:06:45.410Z",
+      "lastSuccessAt": "2026-12-18T02:06:45.410Z",
+      "error": "原入口 未取得有效正文。备用范围为 韩国 KNCAP 官方移动版评价结果与公告首页。KNCAP 메뉴 자동차안전도평가소개 안전도 평가결과 안전도 평가방법 알림/홍보 고시 및 기술규정 print 2026년 자동차안전도평가 결과 공개 토요타 RAV4 PHEV 2026년 자동차안전도평가 ",
+      "retrievalUrls": [
+        "https://www.kncap.org/ncs/common/forward?pageUrl=mobile"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-393043c8755e",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:06:45.413Z",
+      "lastSuccessAt": "2026-12-18T02:06:45.413Z",
+      "error": "原入口 UND_ERR_CONNECT_TIMEOUT。备用范围为 中国汽研汽车指数官网 C-AHI 健康指数专栏，未核实旧站全部附件。中国汽研汽车指数官网 · 630 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://autoindex.org.cn/indexmarkjk/indexmark.html"
+      ],
+      "baseline": true
+    },
+    {
+      "sourceId": "src-f2b8382ea3aa",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:06:45.415Z",
+      "lastSuccessAt": "2026-12-18T02:06:45.415Z",
+      "error": "原入口 UND_ERR_SOCKET。备用范围为 工信部汽车工业公告，仅供跟踪行业政策，未取得原机构专题。汽车工业 智能制造 装备工业科普宣传 首页 > 工业和信息化部 > 机关司局 > 装备工业一司 > 汽车工业 装备工业一司 机构职责 办事指南 工作动态 文件发布 机械工业 汽车工业 智能制造 汽车工业 一图读懂强制性国",
+      "retrievalUrls": [
+        "https://www.miit.gov.cn/jgsj/zbys/qcgy/index.html"
+      ],
+      "baseline": true
     }
   ],
   "promptVersion": "seats-v2",
@@ -55,7 +873,7 @@
   "sourceExtractedUrls": 92,
   "sourceDocumentReportedItems": 117,
   "knownGaps": [
-    "首版仅自动监控 eCFR、UNECE WP.29、NHTSA FMVSS 与 Transport Canada，其余信源为人工浏览。",
+    "全部信源按记录自动检测。网页、目录、元数据与备用资料的变化需要人工核实，不能直接认定为法规修订。",
     "部分官方站点可能对自动访问、PDF 下载、扫描件文本提取或登录设置限制；失败时只标记待人工提取。",
     "AI 左右对比只基于成功提取的公开原文，不能替代法规原文、试验验证或认证结论。"
   ]

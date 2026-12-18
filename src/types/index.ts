@@ -120,6 +120,8 @@ export interface RegulationComparison {
 }
 
 export interface SourceHealth {
+  baseline?: boolean;
+  contentChanged?: boolean;
   sourceId: string;
   status: "unchanged" | "changed" | "partial" | "failed" | "skipped";
   checkedAt: string;

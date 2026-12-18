@@ -1,3 +1,4 @@
+import { resetPageCache } from "./adapters/web.js";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import type {
@@ -41,20 +42,27 @@ async function main() {
   }
 
   const args = process.argv.slice(2);
-  if (args.length && (args.length !== 2 || args[0] !== "--source")) {
+  const retry = args.length === 1 && args[0] === "--retry-failed";
+  if (!retry && args.length && (args.length !== 2 || args[0] !== "--source")) {
     throw new Error(
-      "Usage: npm run monitor -- [--source <automated-source-id>]",
+      "Usage: npm run monitor -- [--source <automated-source-id> | --retry-failed]",
     );
   }
   const selectedSources = args.length
     ? sources.filter(
         (source) =>
-          source.id === args[1] && source.monitoringMode === "automated",
+          (retry
+            ? existingMeta.sourceHealth?.some(
+                (h) => h.sourceId === source.id && h.status === "failed",
+              )
+            : source.id === args[1]) && source.monitoringMode === "automated",
       )
     : sources;
+  if (retry && !selectedSources.length) return;
   if (!selectedSources.length)
     throw new Error(`Unknown automated source: ${args[1]}`);
 
+  resetPageCache();
   const analyzer = createDeepSeekAnalyzer();
   const run = await runMonitor({
     sources: selectedSources,
@@ -65,6 +73,7 @@ async function main() {
     analyze: async (source, snapshot, diff, now, previous) =>
       analyzer(source, snapshot, diff, now, previous),
     rateLimitMs: 500,
+    concurrency: 6,
   });
 
   let changes = existingChanges;

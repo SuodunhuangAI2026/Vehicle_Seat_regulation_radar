@@ -188,7 +188,7 @@ export function normalizeSourceLinks(
     }
 
     const url = new URL(normalizedUrl);
-    const adapterId = adapterFor(url);
+    const adapterId = adapterFor(url) ?? "web";
     const category = link.category?.trim() || classifySourceUrl(normalizedUrl);
     result.set(normalizedUrl, {
       id: stableId(normalizedUrl),
@@ -196,7 +196,7 @@ export function normalizeSourceLinks(
       url: normalizedUrl,
       category,
       bookmarkLocation: link.bookmarkLocation?.trim() || undefined,
-      monitoringMode: adapterId ? "automated" : "catalogued",
+      monitoringMode: "automated",
       adapterId,
     });
   }

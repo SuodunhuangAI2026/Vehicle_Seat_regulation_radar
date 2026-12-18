@@ -11,8 +11,8 @@ export const nhtsaAdapter: SourceAdapter = {
   async fetch(source, previous) {
     try {
       const response = await fetchSource(source.url, {
-        etag: previous?.etag,
-        lastModified: previous?.lastModified,
+        etag: previous?.coverage ? undefined : previous?.etag,
+        lastModified: previous?.coverage ? undefined : previous?.lastModified,
       });
       if (response.notModified && previous) {
         return { ...previous, fetchedAt: new Date().toISOString() };
@@ -41,10 +41,8 @@ export const nhtsaAdapter: SourceAdapter = {
       const fallbackUrl =
         "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/xml/CFR-2025-title49-vol6-part571.xml";
       const fallback = await fetchSource(fallbackUrl, {
-        etag: previous?.items.length ? previous.etag : undefined,
-        lastModified: previous?.items.length
-          ? previous.lastModified
-          : undefined,
+        etag: previous?.coverage ? previous.etag : undefined,
+        lastModified: previous?.coverage ? previous.lastModified : undefined,
       });
       if (fallback.notModified && previous?.items.length) {
         return { ...previous, fetchedAt: new Date().toISOString() };
@@ -58,10 +56,15 @@ export const nhtsaAdapter: SourceAdapter = {
         etag: fallback.etag,
         lastModified: fallback.lastModified,
       });
+      if (!snapshot.items.length) throw Error("GPO 目录为空");
       return {
         ...snapshot,
+        coverage: "partial",
+        retrievalUrls: [fallbackUrl],
         warning: `NHTSA 页面无法自动读取（${
-          primaryError instanceof Error ? primaryError.message : String(primaryError)
+          primaryError instanceof Error
+            ? primaryError.message
+            : String(primaryError)
         }），本轮使用美国 GPO 2025 版 49 CFR Part 571 XML 作官方备份。`,
       };
     }

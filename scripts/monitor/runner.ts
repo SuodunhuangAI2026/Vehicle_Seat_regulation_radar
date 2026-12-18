@@ -21,6 +21,7 @@ export interface MonitorOptions {
     previous?: SourceSnapshot,
   ) => Promise<RegulationChange | null>;
   now?: () => Date;
+  concurrency?: number;
   rateLimitMs?: number;
 }
 
@@ -56,8 +57,7 @@ export async function runMonitor(options: MonitorOptions): Promise<MonitorRun> {
     (source) => source.monitoringMode === "automated",
   );
 
-  for (let index = 0; index < automated.length; index += 1) {
-    const source = automated[index];
+  async function check(source: SourceRecord) {
     const checkedAt = now().toISOString();
     const previousHealthEntry = previousHealth.get(source.id);
     const adapter = options.adapters.find(
@@ -71,9 +71,9 @@ export async function runMonitor(options: MonitorOptions): Promise<MonitorRun> {
         status: "skipped",
         checkedAt,
         lastSuccessAt: previousHealthEntry?.lastSuccessAt,
-        error: "没有匹配该信源的首版适配器",
+        error: "没有匹配该信源的适配器",
       });
-      continue;
+      return;
     }
 
     try {
@@ -87,7 +87,11 @@ export async function runMonitor(options: MonitorOptions): Promise<MonitorRun> {
       const diff = diffSnapshot(comparisonPrevious, next);
       let analysisError: string | undefined;
 
-      if (diff.changed) {
+      if (
+        diff.changed &&
+        source.adapterId !== "web" &&
+        !(source.adapterId !== "unece" && next.coverage)
+      ) {
         try {
           const change = await options.analyze(
             source,
@@ -122,12 +126,15 @@ export async function runMonitor(options: MonitorOptions): Promise<MonitorRun> {
             scopeChanged && !comparisonPrevious
               ? "监测入口或覆盖范围已切换，本轮重新建立基线，不判定法规有无变化。"
               : undefined,
+            diff.changed ? "检测到来源内容变化，请核对原文。" : undefined,
             analysisError,
             next.warning,
           ]
             .filter(Boolean)
             .join("\n") || undefined,
         retrievalUrls: next.retrievalUrls,
+        baseline: !comparisonPrevious || undefined,
+        contentChanged: diff.changed || undefined,
       });
     } catch (error) {
       health.push({
@@ -138,11 +145,24 @@ export async function runMonitor(options: MonitorOptions): Promise<MonitorRun> {
         error: error instanceof Error ? error.message : String(error),
       });
     }
-
-    if (index < automated.length - 1) {
-      await sleep(options.rateLimitMs ?? 400);
+  }
+  const hosts = new Map<string, SourceRecord[]>();
+  for (const source of automated) {
+    const host = new URL(source.url).hostname.replace(/^www\./, "");
+    hosts.set(host, [...(hosts.get(host) ?? []), source]);
+  }
+  const groups = [...hosts.values()];
+  async function worker() {
+    for (let group = groups.shift(); group; group = groups.shift()) {
+      for (const [index, source] of group.entries()) {
+        if (index) await sleep(options.rateLimitMs ?? 400);
+        await check(source);
+      }
     }
   }
+  await Promise.all(Array.from({ length: options.concurrency ?? 1 }, worker));
+  const order = automated.map((s) => s.id);
+  health.sort((a, b) => order.indexOf(a.sourceId) - order.indexOf(b.sourceId));
 
   return { health, changes, snapshots, scopeSnapshots };
 }

@@ -94,6 +94,35 @@ export function OverviewPage({
     ["critical", "high"].includes(change.severity),
   );
   const health = meta.sourceHealth ?? [];
+  const [query, setQuery] = useState("");
+  const [filter, setFilter] = useState("");
+  const distinctEntrances = new Set(
+    health
+      .filter((h) => h.status !== "failed" && h.status !== "skipped")
+      .map(
+        (h) =>
+          h.retrievalUrls?.[0] ?? sources.find((s) => s.id === h.sourceId)?.url,
+      )
+      .filter(Boolean),
+  ).size;
+  const visibleHealth = health.filter((item) => {
+    const source = sources.find((s) => s.id === item.sourceId);
+    return (
+      (!filter ||
+        (filter === "changed"
+          ? item.contentChanged || item.status === "changed"
+          : item.status === filter)) &&
+      [
+        source?.name,
+        source?.category,
+        source?.url,
+        ...(item.retrievalUrls ?? []),
+      ]
+        .join(" ")
+        .toLowerCase()
+        .includes(query.trim().toLowerCase())
+    );
+  });
   const healthCounts = sourceStatusCounts(health);
   const checkedSources =
     healthCounts.unchanged + healthCounts.changed + healthCounts.partial;
@@ -530,7 +559,9 @@ export function OverviewPage({
                       {checkedSources}
                       <small> / {health.length}</small>
                     </strong>
-                    <span>信源取得数据</span>
+                    <span>
+                      条取得资料 · 主入口去重后 {distinctEntrances} 个
+                    </span>
                   </div>
                   <Icon
                     name={
@@ -563,12 +594,9 @@ export function OverviewPage({
                 <div className="health-legend">
                   <span>
                     <i className="health-dot-success" />
-                    无变化 {healthCounts.unchanged}
+                    直连 {healthCounts.unchanged + healthCounts.changed}
                   </span>
-                  <span>
-                    <i className="health-dot-change" />
-                    有变化 {healthCounts.changed}
-                  </span>
+
                   {healthCounts.partial > 0 && (
                     <span>
                       <i className="health-dot-change" />
@@ -584,8 +612,40 @@ export function OverviewPage({
                     跳过 {healthCounts.skipped}
                   </span>
                 </div>
-                <ul className="health-source-list">
-                  {health.map((item) => {
+                <p className="quiet-note">
+                  其中{" "}
+                  {
+                    health.filter(
+                      (h) => h.status === "changed" || h.contentChanged,
+                    ).length
+                  }{" "}
+                  条内容有变化。备用资料可能仅含相关目录，页面变化需核对原文。
+                </p>
+                <div className="source-tools">
+                  <input
+                    aria-label="搜索信源"
+                    type="search"
+                    placeholder="名称、地区或网址"
+                    value={query}
+                    onChange={(e) => setQuery(e.target.value)}
+                  />
+                  <select
+                    aria-label="筛选信源"
+                    value={filter}
+                    onChange={(e) => setFilter(e.target.value)}
+                  >
+                    <option value="">全部 {health.length}</option>
+                    <option value="failed">失败</option>
+                    <option value="partial">备用</option>
+                    <option value="changed">有变化</option>
+                    <option value="unchanged">直连未变或初次</option>
+                  </select>
+                </div>
+                {!visibleHealth.length && (
+                  <p className="quiet-note">没有匹配的信源</p>
+                )}
+                <ul key={filter + query} className="health-source-list">
+                  {visibleHealth.map((item) => {
                     const source = sources.find(
                       (entry) => entry.id === item.sourceId,
                     );
@@ -603,7 +663,19 @@ export function OverviewPage({
                           ) : (
                             <span>{item.sourceId}</span>
                           )}
-                          <StatusBadge value={item.status} />
+                          <StatusBadge
+                            value={item.status}
+                            label={
+                              item.status === "partial" && item.contentChanged
+                                ? "备用有变化"
+                                : item.status === "partial" &&
+                                    source?.adapterId === "web"
+                                  ? "备用资料"
+                                  : item.baseline && item.status === "unchanged"
+                                    ? "已建基线"
+                                    : undefined
+                            }
+                          />
                         </div>
                         <time
                           className="health-checked-at"
@@ -619,13 +691,22 @@ export function OverviewPage({
                                 : "来源说明"}
                             </summary>
                             <p>{item.error}</p>
+                            {item.status === "failed" && item.lastSuccessAt && (
+                              <p>
+                                上次取得数据{" "}
+                                {formatDateTime(item.lastSuccessAt)}
+                              </p>
+                            )}
                             {item.retrievalUrls?.[0] && (
                               <a
                                 href={item.retrievalUrls[0]}
                                 target="_blank"
                                 rel="noreferrer noopener"
                               >
-                                打开官方备用目录{" "}
+                                {source?.adapterId === "web" ||
+                                source?.adapterId === "transport-canada"
+                                  ? "打开实际来源"
+                                  : "打开官方备用目录"}{" "}
                                 <Icon name="external" size={12} />
                               </a>
                             )}

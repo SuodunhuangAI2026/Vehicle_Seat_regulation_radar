@@ -77,19 +77,18 @@ export function AboutPage({
             {automated.map((source) => (
               <div key={source.id}>
                 <StatusBadge value="automated" />
-                <a
-                  href={source.url}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                >
+                <a href={source.url} target="_blank" rel="noreferrer noopener">
                   {source.name} ↗
                 </a>
-                <small>{source.adapterId}</small>
+                <small>
+                  {source.adapterId === "web" ? "网页或文件" : "专项监测"}
+                </small>
               </div>
             ))}
           </div>
           <p className="quiet-note">
-            其余 {sources.length - automated.length} 个信源为人工浏览目录。
+            共 {automated.length}{" "}
+            条自动检查记录。网页、文件与目录分别比对内容，备用资料可能只覆盖部分范围。
             适配器失败不会阻断其他来源，也不会被记作成功。
           </p>
         </section>
@@ -125,9 +124,12 @@ export function AboutPage({
             </div>
           ))}
           <div>
-            <span>{String((meta.knownGaps?.length ?? 0) + 1).padStart(2, "0")}</span>
+            <span>
+              {String((meta.knownGaps?.length ?? 0) + 1).padStart(2, "0")}
+            </span>
             <p>
-              扫描版 PDF、登录保护页面和反爬限制可能无法提取文本，页面会保留来源链接并标记失败或待人工复核。
+              扫描版
+              PDF、登录保护页面和反爬限制可能无法提取文本，页面会保留来源链接并标记失败或待人工复核。
             </p>
           </div>
         </div>
@@ -136,13 +138,15 @@ export function AboutPage({
       <section className="disclaimer">
         <span>免责声明</span>
         <p>
-          AI 辅助整理的版本差异、影响面和行动建议可能存在遗漏或误判。任何设计变更、
+          AI
+          辅助整理的版本差异、影响面和行动建议可能存在遗漏或误判。任何设计变更、
           试验计划、认证申报或生产放行决定，必须由具备权限的法规、工程和质量人员
           对照官方原文确认。
         </p>
         <p>
-          飞书流程仅提供摘要复制，不包含自动发送能力。DeepSeek API Key 只配置在本地
-          `.env.local` 或 GitHub Actions Secrets，不进入公开前端资源。
+          飞书流程仅提供摘要复制，不包含自动发送能力。DeepSeek API Key
+          只配置在本地 `.env.local` 或 GitHub Actions
+          Secrets，不进入公开前端资源。
         </p>
       </section>
     </div>

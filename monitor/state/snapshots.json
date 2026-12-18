@@ -4,7 +4,7 @@
     "src-04c50911ee83": {
       "sourceId": "src-04c50911ee83",
       "sourceUrl": "https://www.ecfr.gov/current/title-49/subtitle-B",
-      "fetchedAt": "2026-12-17T08:42:47.171Z",
+      "fetchedAt": "2026-12-18T02:00:01.869Z",
       "hash": "2599a4a1893ac07ddef535c7cd8c1f7bf5451332ad4207480ee48ff061cf9938",
       "title": "eCFR :: 49 CFR Subtitle B -- Other Regulations Relating to Transportation",
       "items": [
@@ -624,7 +624,7 @@
     "src-92f69b114c87": {
       "sourceId": "src-92f69b114c87",
       "sourceUrl": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-572?toc=1",
-      "fetchedAt": "2026-12-17T08:42:49.789Z",
+      "fetchedAt": "2026-12-18T02:00:06.219Z",
       "hash": "b042a1eb7d4780eb24d1cb452fb2c1bc3b452c950517e2ecc916d93a9356a30f",
       "title": "eCFR :: 49 CFR Part 572 -- Anthropomorphic Test Devices",
       "items": [
@@ -1587,7 +1587,7 @@
     "src-998c7255b8ff": {
       "sourceId": "src-998c7255b8ff",
       "sourceUrl": "https://www.nhtsa.gov/laws-regulations/fmvss",
-      "fetchedAt": "2026-12-17T08:42:50.437Z",
+      "fetchedAt": "2026-12-18T01:59:58.493Z",
       "hash": "65328bb91bdbdf47a7178c90b6ee6cf92d465c36e69352a3047e7ed0beffa77e",
       "title": "Regulations | NHTSA",
       "items": [
@@ -2217,76 +2217,37 @@
       ],
       "excerpt": "571.1 Scope. | 571.3 Definitions. | 571.4 Explanation of usage. | 571.5 Matter incorporated by reference. | 571.7 Applicability. | 571.8 Effective date. | 571.9 Separability. | 571.10 Designation of seating positions. | 571.101 Standard No. 101; Controls and displays. | 571.102 Standard No. 102; Transmission shift position sequence, starter interlock, and transmission braking effect. | 571.103 Standard No. 103; Windshield defrosting and defogging systems. | 571.104 Standard No. 104; Windshield wiping and washing systems. | 571.105 Standard No. 105; Hydraulic and electric brake systems. | 571.106 Standard No. 106; Brake hoses. | 571.107",
       "lastModified": "Sun, 08 Nov 2026 01:42:29 GMT",
-      "warning": "NHTSA 页面无法自动读取（HTTP 403 Forbidden for https://www.nhtsa.gov/laws-regulations/fmvss），本轮使用美国 GPO 2025 版 49 CFR Part 571 XML 作官方备份。"
+      "warning": "NHTSA 页面无法自动读取（HTTP 403 Forbidden for https://www.nhtsa.gov/laws-regulations/fmvss），本轮使用美国 GPO 2025 版 49 CFR Part 571 XML 作官方备份。",
+      "retrievalUrls": [
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/xml/CFR-2025-title49-vol6-part571.xml"
+      ],
+      "coverage": "partial"
     },
     "src-555fab194e45": {
       "sourceId": "src-555fab194e45",
       "sourceUrl": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/motor-vehicle-safety-regulations-crc-c-1038-regulatory-change",
-      "fetchedAt": "2026-12-08T23:29:30.484Z",
-      "hash": "f58a3dfb78ffbf032b9697dc5a5c0e49b177064573ea30db25e73583a5dedd86",
+      "fetchedAt": "2026-12-18T02:00:03.419Z",
+      "hash": "e99a1002267d90ad6b390d15102dc5ea0281db77aff109c3c40c25d243c3a51e",
       "title": "Motor Vehicle Safety Regulations (C.R.C., c. 1038): Regulatory change",
       "items": [
         {
-          "key": "tc.canada.ca/en/corporate-services/acts-regulations",
-          "title": "Acts and regulations",
-          "url": "https://tc.canada.ca/en/corporate-services/acts-regulations",
-          "contentHash": "9c6d47f832b835317ae3935b",
-          "summary": "Acts and regulations"
-        },
-        {
-          "key": "tc.canada.ca/en/corporate-services/acts-regulations/list-regulations",
-          "title": "List of regulations",
-          "url": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations",
-          "contentHash": "1cb251face3f62c0eb732def",
-          "summary": "List of regulations"
-        },
-        {
-          "key": "tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038",
-          "title": "Motor Vehicle Safety Regulations (C.R.C., c. 1038)",
-          "url": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038",
-          "contentHash": "9470e6a06b69fd9aac79ee9d",
-          "summary": "Motor Vehicle Safety Regulations (C.R.C., c. 1038)"
-        },
-        {
-          "key": "tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/about-regulations",
-          "title": "About the regulations",
-          "url": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/about-regulations",
-          "contentHash": "00b1cd3ae96f13fb7bc5e979",
-          "summary": "About the regulations"
-        },
-        {
-          "key": "tc.canada.ca/en/corporate-services/consultations/updating-regulations-modernize-strengthen-motor-vehicle-safety-canadians",
-          "title": "October 21, 2020",
-          "url": "https://tc.canada.ca/en/corporate-services/consultations/updating-regulations-modernize-strengthen-motor-vehicle-safety-canadians",
-          "publishedAt": "2025-01-01",
-          "contentHash": "44f57586aeff2c8ea1f6e1a2",
-          "summary": "Updating regulations to modernize and strengthen motor vehicles safety for CanadiansOctober 21, 2020June 17, 2023SOR/2024-274 - January 01, 2025"
-        },
-        {
-          "key": "tc.canada.ca/en/corporate-services/consultations/various-changes-motor-vehicle-safety-regulations-mvsr-2025",
-          "title": "July 23, 2025",
-          "url": "https://tc.canada.ca/en/corporate-services/consultations/various-changes-motor-vehicle-safety-regulations-mvsr-2025",
-          "publishedAt": "2025-07-23",
-          "contentHash": "2fa45c5a229de73d163a3de4",
-          "summary": "Various changes to the regulations under the Motor Vehicle Safety Act (MVSA)July 23, 2025 & January 30, 2026"
-        },
-        {
-          "key": "tc.canada.ca/en/corporate-services/consultations/various-changes-regulations-under-motor-vehicle-safety-act-mvsa-2026",
-          "title": "January 30, 2026",
-          "url": "https://tc.canada.ca/en/corporate-services/consultations/various-changes-regulations-under-motor-vehicle-safety-act-mvsa-2026",
-          "publishedAt": "2025-07-23",
-          "contentHash": "2fa45c5a229de73d163a3de4",
-          "summary": "Various changes to the regulations under the Motor Vehicle Safety Act (MVSA)July 23, 2025 & January 30, 2026"
+          "key": "src-555fab194e45",
+          "title": "Motor Vehicle Safety Regulations",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml",
+          "contentHash": "1ddaf058bd2bf8e98f4fe20db402b064dfa4ed1513e95c12e2753a15842e8056"
         }
       ],
-      "excerpt": "Acts and regulations | List of regulations | Motor Vehicle Safety Regulations (C.R.C., c. 1038) | About the regulations | October 21, 2020 | July 23, 2025 | January 30, 2026",
-      "etag": "W/\"1796767724\"",
-      "lastModified": "Tue, 08 Dec 2026 22:08:44 GMT"
+      "excerpt": "司法部文件标注截至 2025-07-24",
+      "warning": "原入口 Error: HTTP 403 Forbidden for https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/motor-vehicle-safety-regulations-crc-c-1038-regulatory-change。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ],
+      "coverage": "partial"
     },
     "src-d74762a20471": {
       "sourceId": "src-d74762a20471",
       "sourceUrl": "https://unece.org/un-regulations-addenda-1958-agreement",
-      "fetchedAt": "2026-12-17T08:42:45.122Z",
+      "fetchedAt": "2026-12-18T02:00:13.316Z",
       "hash": "bff3182ede12569686dd666636cf2cc6e6d4ae9a2d9072e75b61d7b9000de640",
       "title": "最新目录UN Regulations (Addenda to the 1958 Agreement) | UNECE",
       "items": [
@@ -3247,7 +3208,2401 @@
         "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-145.en.xml"
       ],
       "coverage": "partial"
+    },
+    "src-9aa62dafe0ce": {
+      "sourceId": "src-9aa62dafe0ce",
+      "sourceUrl": "http://www.doc88.com/p-14160514356.html",
+      "fetchedAt": "2026-12-18T01:59:51.900Z",
+      "hash": "3712a19c1eb10895784cc7488fa43647696a88e03229987001cda9b652ffa924",
+      "title": "ECE R.E.3 汽车结构强化标准（Consolidated Resolution R.E.3）",
+      "items": [
+        {
+          "key": "src-9aa62dafe0ce",
+          "title": "ECE RE3-2000 汽车结构的强化标准 - 道客巴巴",
+          "url": "https://www.doc88.com/p-14160514356.html",
+          "contentHash": "7fd44434975329b6d0f1b72f6fa0b02f0abf2923981270a475931e3b9a9063cb"
+        }
+      ],
+      "excerpt": "ECE RE3-2000 汽车结构的强化标准 - 道客巴巴 · 981 字符，19 个附件链接",
+      "warning": "ECE RE3-2000 汽车结构的强化标准 - 道客巴巴 · 981 字符，19 个附件链接",
+      "retrievalUrls": [
+        "https://www.doc88.com/p-14160514356.html"
+      ]
+    },
+    "src-dcd84560cd0c": {
+      "sourceId": "src-dcd84560cd0c",
+      "sourceUrl": "https://europa.eu/european-union/index_en",
+      "fetchedAt": "2026-12-18T01:59:52.898Z",
+      "hash": "d9ab43d4816d6c09f0f165685f496888d795ba4703cf0d4d3ed4fb137bca7520",
+      "title": "欧盟委员会Official website of the European Union | European Union",
+      "items": [
+        {
+          "key": "src-dcd84560cd0c",
+          "title": "Your gateway to the EU, News, Highlights | European Union",
+          "url": "https://europa.eu/european-union/index_en",
+          "contentHash": "2c35304590dbbb48f89c70c0cc3a8c5018d08f6052b0628c94242a44b123c1b0"
+        }
+      ],
+      "excerpt": "Your gateway to the EU, News, Highlights | European Union · 2328 字符，0 个附件链接",
+      "warning": "Your gateway to the EU, News, Highlights | European Union · 2328 字符，0 个附件链接"
+    },
+    "src-aede829598d8": {
+      "sourceId": "src-aede829598d8",
+      "sourceUrl": "https://echa.europa.eu",
+      "fetchedAt": "2026-12-18T01:59:53.625Z",
+      "hash": "37e06e1922f8343c8b22345308d84e1eba25b1b3269e9f40568552e670c2f8ff",
+      "title": "Homepage - ECHA",
+      "items": [
+        {
+          "key": "src-aede829598d8",
+          "title": "European Chemicals Agency – ECHA | European Union",
+          "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-chemicals-agency-echa_en",
+          "contentHash": "091a764f7d4ddc7cb99e021770a9a077c84c306bfacf8d7b3f67ce96b9bc0628"
+        }
+      ],
+      "excerpt": "European Chemicals Agency – ECHA | European Union · 1880 字符，0 个附件链接",
+      "warning": "原入口 HTTP 403。备用范围为 欧盟官方 ECHA 机构简介，仅限机构信息。European Chemicals Agency – ECHA | European Union · 1880 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-chemicals-agency-echa_en"
+      ],
+      "coverage": "partial"
+    },
+    "src-db36202abed8": {
+      "sourceId": "src-db36202abed8",
+      "sourceUrl": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+      "fetchedAt": "2026-12-18T01:59:53.205Z",
+      "hash": "0f4a2b754f916404d0397ebff2937ff52db4f3380018a631783aa60635bce95a",
+      "title": "EC Harmonised Standards",
+      "items": [
+        {
+          "key": "src-db36202abed8",
+          "title": "Harmonised Standards - Internal Market, Industry, Entrepreneurship and SMEs",
+          "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
+          "contentHash": "97b34497b73943b56c0d52d841eea98b84363aec2ee084c90fd3e3ff0816a63f"
+        }
+      ],
+      "excerpt": "Harmonised Standards - Internal Market, Industry, Entrepreneurship and SMEs · 3657 字符，0 个附件链接",
+      "warning": "Harmonised Standards - Internal Market, Industry, Entrepreneurship and SMEs · 3657 字符，0 个附件链接"
+    },
+    "src-4aed42c8513b": {
+      "sourceId": "src-4aed42c8513b",
+      "sourceUrl": "https://unece.org/transport/vehicle-regulations/world-forum-harmonization-vehicle-regulations-wp29",
+      "fetchedAt": "2026-12-18T01:59:53.825Z",
+      "hash": "c6702bcacb1972a6f5e581c318682b26e33dc961951a6645f9162c11d39f98bf",
+      "title": "（非正式ECE法规查询）World Forum for Harmonization of Vehicle Regulations (WP.29) | UNECE",
+      "items": [
+        {
+          "key": "src-4aed42c8513b",
+          "title": "联合国数字图书馆",
+          "url": "https://digitallibrary.un.org/search?ln=en&p=ECE%2FTRANS%2FWP.29&of=xm&rg=30&sf=year&so=d",
+          "contentHash": "0a4a0990f6e9f964186507cf9b6dbf05b7f2c0360c8d844767c9f8e8cb060a94"
+        }
+      ],
+      "excerpt": "30 条馆藏摘要 · [E/]ECE/TRANS/WP.29/1086/Corr.1 E/ECE/TRANS/WP.29/ 152 EECETRANSWP291086CORR1 EE",
+      "warning": "原入口 HTTP 403。备用范围为 联合国数字图书馆 WP.29 馆藏，含历史文件。30 条馆藏摘要 · [E/]ECE/TRANS/WP.29/1086/Corr.1 E/ECE/TRANS/WP.29/ 152 EECETRANSWP291086CORR1 EE",
+      "retrievalUrls": [
+        "https://digitallibrary.un.org/search?ln=en&p=ECE%2FTRANS%2FWP.29&of=xm&rg=30&sf=year&so=d"
+      ],
+      "coverage": "partial"
+    },
+    "src-742c39553750": {
+      "sourceId": "src-742c39553750",
+      "sourceUrl": "https://std.samr.gov.cn",
+      "fetchedAt": "2026-12-18T01:59:53.181Z",
+      "hash": "39c1ffb7ce3985d5a5b2617cc5b9e51a09ffe3d646e34b5850debcd429e666f6",
+      "title": "首页 - 全国标准信息公共服务平台",
+      "items": [
+        {
+          "key": "src-742c39553750",
+          "title": "首页 - 全国标准信息公共服务平台",
+          "url": "https://std.samr.gov.cn",
+          "contentHash": "bc1c08596b3f4eb049e55737c329cb3be2c82e8e4d6c5574b4ea5ac2c9a94307"
+        }
+      ],
+      "excerpt": "首页 - 全国标准信息公共服务平台 · 2447 字符，0 个附件链接",
+      "warning": "首页 - 全国标准信息公共服务平台 · 2447 字符，0 个附件链接"
+    },
+    "src-a50f0bc5aea4": {
+      "sourceId": "src-a50f0bc5aea4",
+      "sourceUrl": "https://www.doc88.com/p-28547615059922.html",
+      "fetchedAt": "2026-12-18T01:59:52.601Z",
+      "hash": "f76ba17a764e783964c6d9b6c689ed7a7175df1d7931b4d49ca8385ddc5ae823",
+      "title": "GB/T 228.1-2021 金属材料 拉伸试验 第1部分：室温试验方法",
+      "items": [
+        {
+          "key": "src-a50f0bc5aea4",
+          "title": "GB 228.1-2021 金属材料 拉伸试验 第1部分：室温试验方法 - 道客巴巴",
+          "url": "https://www.doc88.com/p-28547615059922.html",
+          "contentHash": "9e116ab7105d17c97d17d1387b7efc4885dd1e181db3eba5c92708949cf0f11c"
+        }
+      ],
+      "excerpt": "GB 228.1-2021 金属材料 拉伸试验 第1部分：室温试验方法 - 道客巴巴 · 1010 字符，19 个附件链接",
+      "warning": "GB 228.1-2021 金属材料 拉伸试验 第1部分：室温试验方法 - 道客巴巴 · 1010 字符，19 个附件链接"
+    },
+    "src-f32a1a2997bc": {
+      "sourceId": "src-f32a1a2997bc",
+      "sourceUrl": "http://ec.europa.eu/geninfo/query/index.do?queryText=end-of+life+vehicle&query_source=europa_default&page=&filter=&swlang=en&filterSource=europa_default&more_options_date=*&more_options_language=en&more_options_f_formats=pdf",
+      "fetchedAt": "2026-12-18T01:59:55.180Z",
+      "hash": "a9085373086b678d2d1ddf8916d7c3909e19f80995a13eff5c5b147bc1f6069f",
+      "title": "European Commission  Search",
+      "items": [
+        {
+          "key": "src-f32a1a2997bc",
+          "title": "End-of-Life Vehicles - Environment - European Commission",
+          "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles_en",
+          "contentHash": "c398086b7f605ca2893bb12db9b895cc9ad4e68da460be02943f7bcaf5188ec6"
+        }
+      ],
+      "excerpt": "End-of-Life Vehicles - Environment - European Commission · 8357 字符，0 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 欧盟报废车辆专题。End-of-Life Vehicles - Environment - European Commission · 8357 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://environment.ec.europa.eu/topics/waste-and-recycling/end-life-vehicles_en"
+      ],
+      "coverage": "partial"
+    },
+    "src-31727a534539": {
+      "sourceId": "src-31727a534539",
+      "sourceUrl": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_28ba93dcb0414369863a9ac8e85ec6a6.html",
+      "fetchedAt": "2026-12-18T01:59:53.415Z",
+      "hash": "9c16b086859b00dce6cb6e0fa743a621ba936880b979fab339dbbb0febe5d422",
+      "title": "市场监管总局关于调整强制性产品认证目录内部分产品认证模式的公告",
+      "items": [
+        {
+          "key": "src-31727a534539",
+          "title": "市场监管总局关于调整强制性产品认证目录内部分产品认证模式的公告",
+          "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_28ba93dcb0414369863a9ac8e85ec6a6.html",
+          "contentHash": "e9ef18d63bec2fefe3f05de169f1a97541079ff05a84afa1755370a0e91c13c5"
+        }
+      ],
+      "excerpt": "市场监管总局关于调整强制性产品认证目录内部分产品认证模式的公告 · 810 字符，0 个附件链接",
+      "warning": "市场监管总局关于调整强制性产品认证目录内部分产品认证模式的公告 · 810 字符，0 个附件链接"
+    },
+    "src-ba524ce04999": {
+      "sourceId": "src-ba524ce04999",
+      "sourceUrl": "https://www.biaozhun.org",
+      "fetchedAt": "2026-12-18T01:59:53.845Z",
+      "hash": "3470c5256c4473dfe55072cbb90547955248f35a5744d87d0f9ac744c957716a",
+      "title": "标准网 - 免费国家标准查询、下载网站 - 标准网_www.biaozhun.org",
+      "items": [
+        {
+          "key": "src-ba524ce04999",
+          "title": "标准网 - 免费国家标准查询、下载网站 - 标准网_www.biaozhun.org",
+          "url": "https://www.biaozhun.org",
+          "contentHash": "5abdc65984c0813c78c4e368b8194fd91aa72b95db78eae708612bf49219dc5f"
+        }
+      ],
+      "excerpt": "标准网 - 免费国家标准查询、下载网站 - 标准网_www.biaozhun.org · 2004 字符，0 个附件链接",
+      "warning": "标准网 - 免费国家标准查询、下载网站 - 标准网_www.biaozhun.org · 2004 字符，0 个附件链接"
+    },
+    "src-ed7fd1278778": {
+      "sourceId": "src-ed7fd1278778",
+      "sourceUrl": "http://www.cnca.gov.cn",
+      "fetchedAt": "2026-12-18T01:59:53.697Z",
+      "hash": "c5783538bd9d853fe7ffde391cdf8f7eb23430fcf9cf76fc2b588e0c5e1a63ad",
+      "title": "中国国家认证认可监督管理委员会",
+      "items": [
+        {
+          "key": "src-ed7fd1278778",
+          "title": "国家认证认可监督管理委员会",
+          "url": "https://www.cnca.gov.cn",
+          "contentHash": "9934565cc77b7f5ea74786d4f7def54848f843d9ebe4c65ec50a555f6b891174"
+        }
+      ],
+      "excerpt": "国家认证认可监督管理委员会 · 2400 字符，0 个附件链接",
+      "warning": "国家认证认可监督管理委员会 · 2400 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.cnca.gov.cn"
+      ]
+    },
+    "src-dd8089153d79": {
+      "sourceId": "src-dd8089153d79",
+      "sourceUrl": "https://www.miit.gov.cn/jgsj/jns/gzdt/art/2020/art_6154448a8d3a4081893ddbd46cab4c2c.html?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiIxOTYzZjViMWNkMjczN2EyLWQ3MTdiODhhZDEzN2UzMjIifQ%3D%3D",
+      "fetchedAt": "2026-12-18T01:59:53.937Z",
+      "hash": "72bd315ffa415ecd9678e94a29f2622fcdf2a4611ba80067b0d41bf8c07d7c76",
+      "title": "工业和信息化部公告《汽车有害物质和可回收利用率管理要求》",
+      "items": [
+        {
+          "key": "src-dd8089153d79",
+          "title": "工业和信息化部公告《汽车有害物质和可回收利用率管理要求》",
+          "url": "https://www.miit.gov.cn/jgsj/jns/gzdt/art/2020/art_6154448a8d3a4081893ddbd46cab4c2c.html?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiIxOTYzZjViMWNkMjczN2EyLWQ3MTdiODhhZDEzN2UzMjIifQ%3D%3D",
+          "contentHash": "cf99a86113a4d8805fad8a361e00b60acd69886212dd1b747813f9f3dc1d31d2"
+        }
+      ],
+      "excerpt": "工业和信息化部公告《汽车有害物质和可回收利用率管理要求》 · 1017 字符，1 个附件链接",
+      "warning": "工业和信息化部公告《汽车有害物质和可回收利用率管理要求》 · 1017 字符，1 个附件链接"
+    },
+    "src-0762b0b30cee": {
+      "sourceId": "src-0762b0b30cee",
+      "sourceUrl": "http://c.gb688.cn/bzgk/gb/showGb?type=online&hcno=21DD8BFD6059935369C02BB322D0C21D",
+      "fetchedAt": "2026-12-18T01:59:53.856Z",
+      "hash": "6231b6812cd4d3746d2568da25e4239882847a143c310ab2767c7d32caa070ee",
+      "title": "GB 14167-2024 在线预览（国家标准全文公开系统）",
+      "items": [
+        {
+          "key": "src-0762b0b30cee",
+          "title": "国家标准|GB 14167-2024",
+          "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=21DD8BFD6059935369C02BB322D0C21D",
+          "contentHash": "0e719a4997f41906c515cb56e2435320b67cfcc938d4a2ae3d5a70c85db4c508"
+        }
+      ],
+      "excerpt": "国家标准|GB 14167-2024 · 711 字符，0 个附件链接",
+      "warning": "原入口 ERR_TLS_CERT_ALTNAME_INVALID。备用范围为 GB 14167-2024 国家标准信息页，未获取全文。国家标准|GB 14167-2024 · 711 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=21DD8BFD6059935369C02BB322D0C21D"
+      ],
+      "coverage": "partial"
+    },
+    "src-3e2b21e00644": {
+      "sourceId": "src-3e2b21e00644",
+      "sourceUrl": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B19DCCA575D9406856ABF87A511EE11F",
+      "fetchedAt": "2026-12-18T01:59:54.061Z",
+      "hash": "191fe917395df3c85accf5bbe4bb7c521a9f2f4dbddefbe9d72814e5aa4890d8",
+      "title": "国家标准|GB/T 10000-2023",
+      "items": [
+        {
+          "key": "src-3e2b21e00644",
+          "title": "国家标准|GB/T 10000-2023",
+          "url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B19DCCA575D9406856ABF87A511EE11F",
+          "contentHash": "5f6b6d9f1c877519019d7e07d876cd30b129da42c94c371a51fb2003209ae178"
+        }
+      ],
+      "excerpt": "国家标准|GB/T 10000-2023 · 636 字符，0 个附件链接",
+      "warning": "国家标准|GB/T 10000-2023 · 636 字符，0 个附件链接"
+    },
+    "src-abeec1296dc2": {
+      "sourceId": "src-abeec1296dc2",
+      "sourceUrl": "https://www.govinfo.gov",
+      "fetchedAt": "2026-12-18T01:59:55.929Z",
+      "hash": "35717449f94cbd4f6af004066c165519708bc150da6d542dfcc718da07e542fa",
+      "title": "FMVSS查询",
+      "items": [
+        {
+          "key": "src-abeec1296dc2",
+          "title": "GovInfo | U.S. Government Publishing Office",
+          "url": "https://www.govinfo.gov",
+          "contentHash": "ef2e5a65a77e0cfe2e0723ea1d0f787936aea5c652e2bb0ec4829133ee4f375c"
+        }
+      ],
+      "excerpt": "GovInfo | U.S. Government Publishing Office · 2379 字符，3 个附件链接",
+      "warning": "GovInfo | U.S. Government Publishing Office · 2379 字符，3 个附件链接"
+    },
+    "src-f62c28ddaab6": {
+      "sourceId": "src-f62c28ddaab6",
+      "sourceUrl": "http://www.gb688.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
+      "fetchedAt": "2026-12-18T01:59:55.078Z",
+      "hash": "9c05c3e94b77daecc21d011a0d7450e02cb652c97a89586a0107da3eded6bc98",
+      "title": "强制性国家标准全文公开系统（GB 688）",
+      "items": [
+        {
+          "key": "src-f62c28ddaab6",
+          "title": "强制性国家标准",
+          "url": "https://openstd.samr.gov.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
+          "contentHash": "f38227c7cdc053fe40d39a522df90bbf29fbdd5acd4789ecad5397b82323f588"
+        }
+      ],
+      "excerpt": "强制性国家标准 · 2259 字符，0 个附件链接",
+      "warning": "原入口 ENOTFOUND。备用范围为 国家标准全文公开系统强制性标准清单。强制性国家标准 · 2259 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://openstd.samr.gov.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc"
+      ],
+      "coverage": "partial"
+    },
+    "src-e6dda6627c8f": {
+      "sourceId": "src-e6dda6627c8f",
+      "sourceUrl": "https://openstd.samr.gov.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
+      "fetchedAt": "2026-12-18T01:59:55.078Z",
+      "hash": "d5be33d0229278a1ff089eb772457295afa876b2f3cf70bf941287adb7c3d5eb",
+      "title": "GB强制性国家标准",
+      "items": [
+        {
+          "key": "src-e6dda6627c8f",
+          "title": "强制性国家标准",
+          "url": "https://openstd.samr.gov.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
+          "contentHash": "f38227c7cdc053fe40d39a522df90bbf29fbdd5acd4789ecad5397b82323f588"
+        }
+      ],
+      "excerpt": "强制性国家标准 · 2259 字符，0 个附件链接",
+      "warning": "强制性国家标准 · 2259 字符，0 个附件链接"
+    },
+    "src-7e8df03c7f27": {
+      "sourceId": "src-7e8df03c7f27",
+      "sourceUrl": "http://www.autoinfo.gov.cn/autoinfo_cn/hybz/gb/lsan/webinfo/2003/01/1177670442482527.htm",
+      "fetchedAt": "2026-12-18T01:59:56.820Z",
+      "hash": "071f41537258ee8ccf7d8ab7131104cebf2eeda4e17ff37f6400f486af0ca496",
+      "title": "GB 13057—2003　客车座椅及其车辆固定件的强度",
+      "items": [
+        {
+          "key": "src-7e8df03c7f27",
+          "title": "国家标准全文阅读|标准检索",
+          "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=13057&p.p90=circulation_date&p.p91=desc",
+          "contentHash": "61e2bfcc251a39555d838ca343ac5774749e104f1ad8f447ec013b2147f46c3a"
+        }
+      ],
+      "excerpt": "国家标准全文阅读|标准检索 · 1066 字符，0 个附件链接",
+      "warning": "原入口 ENOTFOUND。备用范围为 国标平台 GB 13057 检索结果，含不同版本。国家标准全文阅读|标准检索 · 1066 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=13057&p.p90=circulation_date&p.p91=desc"
+      ],
+      "coverage": "partial"
+    },
+    "src-a938110b7b9a": {
+      "sourceId": "src-a938110b7b9a",
+      "sourceUrl": "https://www.federalregister.gov/documents/2018/03/14/2018-05136/toyota-motor-engineering-and-manufacturing-north-america-inc-grant-of-petition-for-decision-of",
+      "fetchedAt": "2026-12-18T01:59:58.003Z",
+      "hash": "a6adafa35e51b2f318658068edde913c512cccd609b408c84a0c042f20548676",
+      "title": "Federal Register  Toyota Motor Engineering &amp; Manufacturing North America, Inc., Grant of Petition for Decision of Inconse",
+      "items": [
+        {
+          "key": "src-a938110b7b9a",
+          "title": "Federal Register, Volume 83 Issue 50 (Wednesday, March 14, 2018)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2018-03-14/html/2018-05136.htm",
+          "contentHash": "bc86ca33ca26d76d8c0bc9b891adfbebdcf9b7b222eb13aca7150869046afc8e"
+        }
+      ],
+      "excerpt": "Federal Register, Volume 83 Issue 50 (Wednesday, March 14, 2018) · 25854 字符，0 个附件链接",
+      "warning": "原入口 访问验证或登录页。备用范围为 美国政府公报 2018-05136。Federal Register, Volume 83 Issue 50 (Wednesday, March 14, 2018) · 25854 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.govinfo.gov/content/pkg/FR-2018-03-14/html/2018-05136.htm"
+      ],
+      "coverage": "partial"
+    },
+    "src-156880a821e2": {
+      "sourceId": "src-156880a821e2",
+      "sourceUrl": "https://tc.canada.ca/en/road-transportation/safety-standards-vehicles-tires-child-car-seats",
+      "fetchedAt": "2026-12-18T01:59:59.168Z",
+      "hash": "05269d50f9344e40b1db998ce72270221bd5320cd8e573fb7940c5281704d52b",
+      "title": "车辆、轮胎和儿童汽车安全座椅的安全标准",
+      "items": [
+        {
+          "key": "src-156880a821e2",
+          "title": "Motor Vehicle Safety Regulations",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml",
+          "contentHash": "1ddaf058bd2bf8e98f4fe20db402b064dfa4ed1513e95c12e2753a15842e8056"
+        }
+      ],
+      "excerpt": "司法部文件标注截至 2025-07-24",
+      "warning": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ],
+      "coverage": "partial"
+    },
+    "src-5235afbf8862": {
+      "sourceId": "src-5235afbf8862",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1038/FULLText.html",
+      "fetchedAt": "2026-12-18T01:59:59.738Z",
+      "hash": "beb1efaac53f6b0edc82525dfbdf46c5e4fac886be3e88b14819d5276afcc635",
+      "title": "CMVSS - Motor Vehicle Safety Regulations",
+      "items": [
+        {
+          "key": "src-5235afbf8862",
+          "title": "Motor Vehicle Safety Regulations",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml",
+          "contentHash": "1ddaf058bd2bf8e98f4fe20db402b064dfa4ed1513e95c12e2753a15842e8056"
+        }
+      ],
+      "excerpt": "司法部文件标注截至 2025-07-24",
+      "warning": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ],
+      "coverage": "partial"
+    },
+    "src-732cd39a4d82": {
+      "sourceId": "src-732cd39a4d82",
+      "sourceUrl": "https://www.legislation.gov.au/Details/F2017L01351",
+      "fetchedAt": "2026-12-18T02:00:05.753Z",
+      "hash": "715923ec8768e343223ec1c54f14c61bfdb318019fed020c3188f4271f047e83",
+      "title": "Vehicle Standard (Australian Design Rule 34-03 – Child Restraint Anchorages and Child Restraint Anchor Fittings) 2017",
+      "items": [
+        {
+          "key": "src-732cd39a4d82",
+          "title": "Vehicle Standard (Australian Design Rule 34/03 – Child Restraint Anchorages and Child Restraint Anchor Fittings) 2017 - Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/Details/F2017L01351",
+          "contentHash": "3b5e9cd07bf8ff4d1160a7a137f6e642b52ec2a824df48803769dafe1228bc92"
+        }
+      ],
+      "excerpt": "Vehicle Standard (Australian Design Rule 34/03 – Child Restraint Anchorages and Child Restraint Anchor Fittings) 2017 - Federal Register of Legislation · 1409 字符，1 个附件链接",
+      "warning": "Vehicle Standard (Australian Design Rule 34/03 – Child Restraint Anchorages and Child Restraint Anchor Fittings) 2017 - Federal Register of Legislation · 1409 字符，1 个附件链接"
+    },
+    "src-71e08ef4fbc5": {
+      "sourceId": "src-71e08ef4fbc5",
+      "sourceUrl": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038",
+      "fetchedAt": "2026-12-18T02:00:00.884Z",
+      "hash": "dd9d7a613807467a846d9f8be2958480188318bc4e38e328901fb23bb0476772",
+      "title": "Motor Vehicle Safety Regulations (C.R.C., c. 1038)",
+      "items": [
+        {
+          "key": "src-71e08ef4fbc5",
+          "title": "Motor Vehicle Safety Regulations",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml",
+          "contentHash": "1ddaf058bd2bf8e98f4fe20db402b064dfa4ed1513e95c12e2753a15842e8056"
+        }
+      ],
+      "excerpt": "司法部文件标注截至 2025-07-24",
+      "warning": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ],
+      "coverage": "partial"
+    },
+    "src-11c47c3b10eb": {
+      "sourceId": "src-11c47c3b10eb",
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.%2C_c._1038/page-11.html",
+      "fetchedAt": "2026-12-18T02:00:01.661Z",
+      "hash": "0e45008a77a176ffe81ed91728dcb8bd4f6bd33b5c9c941bee92a29e3657324a",
+      "title": "Motor Vehicle Safety Regulations",
+      "items": [
+        {
+          "key": "src-11c47c3b10eb",
+          "title": "Motor Vehicle Safety Regulations",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml",
+          "contentHash": "1ddaf058bd2bf8e98f4fe20db402b064dfa4ed1513e95c12e2753a15842e8056"
+        }
+      ],
+      "excerpt": "司法部文件标注截至 2025-07-24",
+      "warning": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ],
+      "coverage": "partial"
+    },
+    "src-161b56563ab3": {
+      "sourceId": "src-161b56563ab3",
+      "sourceUrl": "https://www.nhtsa.gov",
+      "fetchedAt": "2026-12-18T02:00:01.951Z",
+      "hash": "a9ed085843f60f2bcbf40e5464cfdb8ecb5dacb169c11e74483b59d78627fa5e",
+      "title": "NHTSA 美国国家公路交通安全管理局（US NCAP）官网",
+      "items": [
+        {
+          "key": "src-161b56563ab3",
+          "title": "NHTSA",
+          "url": "https://api.nhtsa.gov/SafetyRatings",
+          "contentHash": "510d4074aacad988e281ec0b708cfc0997fef24cce258446674a45532bbd3646"
+        }
+      ],
+      "excerpt": "可查车型年份 1990–2027",
+      "warning": "原入口 HTTP 403。备用范围为 NHTSA 安全评级 API 可查车型年份。可查车型年份 1990–2027",
+      "retrievalUrls": [
+        "https://api.nhtsa.gov/SafetyRatings"
+      ],
+      "coverage": "partial"
+    },
+    "src-5fcfdb203107": {
+      "sourceId": "src-5fcfdb203107",
+      "sourceUrl": "https://law.go.kr/lsSc.do?menuId=1&subMenuId=15&tabMenuId=81&query=",
+      "fetchedAt": "2026-12-18T02:00:07.680Z",
+      "hash": "405ee2591d1f9d9d74af92275c0b6b61d9eb097f62a4b0a9a0580b0706ca5e4e",
+      "title": "现行法律 > 法令案文 > 자동차 및 자동차부품의 성능과 기준에 관한 규칙 | 국가법령정보센터",
+      "items": [
+        {
+          "key": "src-5fcfdb203107",
+          "title": "국가법령정보센터",
+          "url": "https://law.go.kr/lsSc.do?menuId=1&subMenuId=15&tabMenuId=81&query=",
+          "contentHash": "e6c4bdd896641196069722516ec4eb58986e2695a10c7a760785730671d764d6"
+        }
+      ],
+      "excerpt": "국가법령정보센터 · 4765 字符，0 个附件链接",
+      "warning": "국가법령정보센터 · 4765 字符，0 个附件链接"
+    },
+    "src-319965c4b8da": {
+      "sourceId": "src-319965c4b8da",
+      "sourceUrl": "https://www.nhtsa.gov/ratings",
+      "fetchedAt": "2026-12-18T02:00:03.837Z",
+      "hash": "9db394ae4cf5ade3624365c651bb411d2be9ab2defe2806b0faa84f6e61b4689",
+      "title": "U-NCAP 美国 NHTSA 新车评价规程",
+      "items": [
+        {
+          "key": "src-319965c4b8da",
+          "title": "NHTSA",
+          "url": "https://api.nhtsa.gov/SafetyRatings",
+          "contentHash": "510d4074aacad988e281ec0b708cfc0997fef24cce258446674a45532bbd3646"
+        }
+      ],
+      "excerpt": "可查车型年份 1990–2027",
+      "warning": "原入口 HTTP 403。备用范围为 NHTSA 安全评级 API 可查车型年份，不含规程。可查车型年份 1990–2027",
+      "retrievalUrls": [
+        "https://api.nhtsa.gov/SafetyRatings"
+      ],
+      "coverage": "partial"
+    },
+    "src-ff0bc2db8802": {
+      "sourceId": "src-ff0bc2db8802",
+      "sourceUrl": "https://tc.canada.ca/en/road-transportation/safety-standards-vehicles-tires-child-car-seats/safety-standards-vehicles",
+      "fetchedAt": "2026-12-18T02:00:06.459Z",
+      "hash": "eafb747c4fe9c0d5521dd9e292a02b8036dfb30253d7b3650c25cfb2206e3413",
+      "title": "Safety standards for vehicles",
+      "items": [
+        {
+          "key": "src-ff0bc2db8802",
+          "title": "Motor Vehicle Safety Regulations",
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml",
+          "contentHash": "1ddaf058bd2bf8e98f4fe20db402b064dfa4ed1513e95c12e2753a15842e8056"
+        }
+      ],
+      "excerpt": "司法部文件标注截至 2025-07-24",
+      "warning": "原入口 HTTP 403。备用范围为 加拿大司法部 C.R.C. c.1038 合订本，仅限该法规，不含交通部变更公告。司法部文件标注截至 2025-07-24",
+      "retrievalUrls": [
+        "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/C.R.C.,_c._1038.xml"
+      ],
+      "coverage": "partial"
+    },
+    "src-bc91515b49eb": {
+      "sourceId": "src-bc91515b49eb",
+      "sourceUrl": "https://www.law.go.kr/lsSc.do?menuId=1&subMenuId=15&tabMenuId=81&query=",
+      "fetchedAt": "2026-12-18T02:00:10.221Z",
+      "hash": "e316ad5411bf8cafbc224a3ce0315b2a5137f1e5eda4625434b39b30dcd04aa9",
+      "title": "法律>现行法律>法律法规 |国家法律法规信息中心",
+      "items": [
+        {
+          "key": "src-bc91515b49eb",
+          "title": "국가법령정보센터",
+          "url": "https://www.law.go.kr/lsSc.do?menuId=1&subMenuId=15&tabMenuId=81&query=",
+          "contentHash": "e6c4bdd896641196069722516ec4eb58986e2695a10c7a760785730671d764d6"
+        }
+      ],
+      "excerpt": "국가법령정보센터 · 4765 字符，0 个附件链接",
+      "warning": "국가법령정보센터 · 4765 字符，0 个附件链接"
+    },
+    "src-bbd557e72685": {
+      "sourceId": "src-bbd557e72685",
+      "sourceUrl": "https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-09-2011-bgtvt-chat-luong-an-toan-ky-thuat-bvmt-voi-o-to-161274-d3.html",
+      "fetchedAt": "2026-12-18T02:00:17.178Z",
+      "hash": "58b7f5111c255e3c7c909f552615bfd64f3544a0e23a66e16a1428def4511cbc",
+      "title": "越南标准Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô",
+      "items": [
+        {
+          "key": "src-bbd557e72685",
+          "title": "Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô",
+          "url": "https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-09-2011-bgtvt-chat-luong-an-toan-ky-thuat-bvmt-voi-o-to-161274-d3.html",
+          "contentHash": "f12d24bce66936fda962d3182f96de144c70c418d74eeafa35b7f6a5500ac767"
+        }
+      ],
+      "excerpt": "Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô · 49367 字符，0 个附件链接",
+      "warning": "Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô · 49367 字符，0 个附件链接"
+    },
+    "src-8f6f1dc71f21": {
+      "sourceId": "src-8f6f1dc71f21",
+      "sourceUrl": "https://unece.org/transport/standards/transport/vehicle-regulations-wp29/global-technical-regulations-gtrs",
+      "fetchedAt": "2026-12-18T02:00:15.546Z",
+      "hash": "5da345cb6d462d2560cb3bc84da4765e7f035825e739bec823d4055d4e32ac91",
+      "title": "GTR标准查询",
+      "items": [
+        {
+          "key": "src-8f6f1dc71f21",
+          "title": "UNTC",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-32&chapter=11&clang=_en",
+          "contentHash": "21bfeec83a2caa72351a2a60920f84918fa7434db6adfeb84807cadef02c2a84"
+        }
+      ],
+      "excerpt": "UNTC · 7761 字符，4 个附件链接",
+      "warning": "原入口 HTTP 403。备用范围为 1998 年全球技术法规框架协定登记，未覆盖全部 GTR。UNTC · 7761 字符，4 个附件链接",
+      "retrievalUrls": [
+        "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-32&chapter=11&clang=_en"
+      ],
+      "coverage": "partial"
+    },
+    "src-9b088441480b": {
+      "sourceId": "src-9b088441480b",
+      "sourceUrl": "https://www.auto-testing.net/news/show-112252.html",
+      "fetchedAt": "2026-12-18T02:00:19.990Z",
+      "hash": "d4d33a002a0957ced34170e19f1790e65ae06030959551446c367c4d66068b64",
+      "title": "墨西哥汽车安全框架性法规NOM-194-SE-2021发布_汽车检测行业资讯__汽车测试网",
+      "items": [
+        {
+          "key": "src-9b088441480b",
+          "title": "墨西哥汽车安全框架性法规NOM-194-SE-2021发布_汽车检测行业资讯__汽车测试网",
+          "url": "https://www.auto-testing.net/news/show-112252.html",
+          "contentHash": "a0e3712be6ad67a52fbb7721845c85d175555937d7347ec6f76051e4799ae077"
+        }
+      ],
+      "excerpt": "墨西哥汽车安全框架性法规NOM-194-SE-2021发布_汽车检测行业资讯__汽车测试网 · 2460 字符，0 个附件链接",
+      "warning": "墨西哥汽车安全框架性法规NOM-194-SE-2021发布_汽车检测行业资讯__汽车测试网 · 2460 字符，0 个附件链接"
+    },
+    "src-3153b5cd675b": {
+      "sourceId": "src-3153b5cd675b",
+      "sourceUrl": "https://www.atic-zh.com/%e3%80%90%e6%b3%b0%e6%b5%8b%ef%bd%9c%e6%b3%95%e8%a7%84%e8%bf%bd%e8%b8%aa%e3%80%91%e5%a2%a8%e8%a5%bf%e5%93%a5%e8%bd%bb%e5%9e%8b%e8%bd%a6%e5%ae%89%e5%85%a8%e6%a1%86%e6%9e%b6%e6%b3%95%e8%a7%84nom-194-se",
+      "fetchedAt": "2026-12-18T02:00:22.073Z",
+      "hash": "ad5a10b22d3ace7ad8d739e2439ad01b6d2ce1bdb660b82cbed27acbdad2163d",
+      "title": "墨西哥轻型车安全框架法规NOM-194-SE-2021发布",
+      "items": [
+        {
+          "key": "src-3153b5cd675b",
+          "title": "墨西哥轻型车安全框架法规NOM-194-SE-2021发布",
+          "url": "https://www.atic-zh.com/%e3%80%90%e6%b3%b0%e6%b5%8b%ef%bd%9c%e6%b3%95%e8%a7%84%e8%bf%bd%e8%b8%aa%e3%80%91%e5%a2%a8%e8%a5%bf%e5%93%a5%e8%bd%bb%e5%9e%8b%e8%bd%a6%e5%ae%89%e5%85%a8%e6%a1%86%e6%9e%b6%e6%b3%95%e8%a7%84nom-194-se",
+          "contentHash": "c053727f76d5c4d3486e0ccc3fe314c00077583f1cf737c6800edb87f6637367"
+        }
+      ],
+      "excerpt": "墨西哥轻型车安全框架法规NOM-194-SE-2021发布 · 2225 字符，0 个附件链接",
+      "warning": "墨西哥轻型车安全框架法规NOM-194-SE-2021发布 · 2225 字符，0 个附件链接"
+    },
+    "src-8fd8b0697641": {
+      "sourceId": "src-8fd8b0697641",
+      "sourceUrl": "http://www.mt.gov.vn/Images/FileVanBan/_QCVN09.signed.pdf",
+      "fetchedAt": "2026-12-18T02:00:19.053Z",
+      "hash": "568e5f052d4f9b6bb1aa9c46e7e05da887a0cabbe8195b4dc93b7d4c4536958f",
+      "title": "http--www.mt.gov.vn-Images-FileVanBan-_QCVN09.signed.pdf",
+      "items": [
+        {
+          "key": "src-8fd8b0697641",
+          "title": "Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô",
+          "url": "https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-09-2011-bgtvt-chat-luong-an-toan-ky-thuat-bvmt-voi-o-to-161274-d3.html",
+          "contentHash": "f12d24bce66936fda962d3182f96de144c70c418d74eeafa35b7f6a5500ac767"
+        }
+      ],
+      "excerpt": "Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô · 49367 字符，0 个附件链接",
+      "warning": "原入口 UNABLE_TO_VERIFY_LEAF_SIGNATURE。备用范围为 越南 QCVN 09:2011 法规转载，非原签署 PDF。Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô · 49367 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-09-2011-bgtvt-chat-luong-an-toan-ky-thuat-bvmt-voi-o-to-161274-d3.html"
+      ],
+      "coverage": "partial"
+    },
+    "src-8cd97eb51c50": {
+      "sourceId": "src-8cd97eb51c50",
+      "sourceUrl": "https://www.acea.auto/publication/automotive-regulatory-guide-2022",
+      "fetchedAt": "2026-12-18T02:00:23.701Z",
+      "hash": "800f87f978956cb46a76e1cbcc317a4c5e86aa41b14cbd75b471fc7d10f401ee",
+      "title": "世界各地汽车法规目录Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association",
+      "items": [
+        {
+          "key": "src-8cd97eb51c50",
+          "title": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association",
+          "url": "https://www.acea.auto/publication/automotive-regulatory-guide-2022",
+          "contentHash": "142ee91a4da195830acd1a705faf250c844a7d4914981eb9ec5bdfd11d7ee318"
+        }
+      ],
+      "excerpt": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association · 1948 字符，3 个附件链接",
+      "warning": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association · 1948 字符，3 个附件链接"
+    },
+    "src-7e1c68e89540": {
+      "sourceId": "src-7e1c68e89540",
+      "sourceUrl": "https://www.acea.auto/publication/automotive-regulatory-guide-2023",
+      "fetchedAt": "2026-12-18T02:00:24.786Z",
+      "hash": "e1a1c61278b6549bead40ddf64c15241e0aa01fe4d1cf9c05b0957ad5d4352e9",
+      "title": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association",
+      "items": [
+        {
+          "key": "src-7e1c68e89540",
+          "title": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association",
+          "url": "https://www.acea.auto/publication/automotive-regulatory-guide-2023",
+          "contentHash": "93ba03818c501c0f4c1a8f52e1cec6cb44b943c5af0476f18e9f14d9b66542f1"
+        }
+      ],
+      "excerpt": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association · 2314 字符，2 个附件链接",
+      "warning": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association · 2314 字符，2 个附件链接"
+    },
+    "src-7d81ae99db48": {
+      "sourceId": "src-7d81ae99db48",
+      "sourceUrl": "http://www.ceaode.com/www/hylb/jdc/gcc/html/148.html",
+      "fetchedAt": "2026-12-18T02:00:31.265Z",
+      "hash": "15aa55d477635d9a5a44c2614e8f618cc21865fbab695668a43ec4d0c7bd0872",
+      "title": "GCC认证检测标准清单2007GSO 海湾车车辆认证GCC 澳德检测技术开发",
+      "items": [
+        {
+          "key": "src-7d81ae99db48",
+          "title": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization",
+          "url": "https://www.gso.org.sa/store/standards",
+          "contentHash": "2e2ea7f06091c7c2ff1bf3c0090ca4ab30ef686aea37601c92858aebc7338fed"
+        }
+      ],
+      "excerpt": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
+      "warning": "原入口 ENOTFOUND。备用范围为 GSO 标准检索目录，非原 2007 清单。البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.gso.org.sa/store/standards"
+      ],
+      "coverage": "partial"
+    },
+    "src-a9755270960d": {
+      "sourceId": "src-a9755270960d",
+      "sourceUrl": "http://www.tbtmap.cn/portal/tbt/detail.jsf?id=7619364",
+      "fetchedAt": "2026-12-18T02:00:35.550Z",
+      "hash": "986da492595ecb5cb186185f7e7c7073c302e73d638fcebe423d6a85e3b4be26",
+      "title": "基于海湾标准化组织（GSO）海湾标准的技术法规。所有通报的文件均为英语的。机动车辆：冲击强度测试方法第2部分：移动障碍物后部碰撞 - 技术壁垒资源网",
+      "items": [
+        {
+          "key": "src-a9755270960d",
+          "title": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization",
+          "url": "https://www.gso.org.sa/store/standards",
+          "contentHash": "2e2ea7f06091c7c2ff1bf3c0090ca4ab30ef686aea37601c92858aebc7338fed"
+        }
+      ],
+      "excerpt": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
+      "warning": "原入口 ENOTFOUND。备用范围为 GSO 标准检索目录，不含原通报。البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.gso.org.sa/store/standards"
+      ],
+      "coverage": "partial"
+    },
+    "src-719b37eb882e": {
+      "sourceId": "src-719b37eb882e",
+      "sourceUrl": "https://www.latinncap.com/en/our-tests",
+      "fetchedAt": "2026-12-18T02:00:38.572Z",
+      "hash": "61a5a1e8a8ba663bbbc5161d9401c58960e69934cda3108c230e38c5ebff3dc6",
+      "title": "LATIN NCAP - Our tests",
+      "items": [
+        {
+          "key": "src-719b37eb882e",
+          "title": "Our tests | Latin NCAP",
+          "url": "https://www.latinncap.com/en/our-tests",
+          "contentHash": "e9a46468b9be30aa470c70d8df365515ad493677f8bf6e9b0f49e43cae8029bb"
+        }
+      ],
+      "excerpt": "Our tests | Latin NCAP · 5861 字符，86 个附件链接",
+      "warning": "Our tests | Latin NCAP · 5861 字符，86 个附件链接"
+    },
+    "src-40dda9b63936": {
+      "sourceId": "src-40dda9b63936",
+      "sourceUrl": "https://www.ancap.com.au/protocols-and-policies",
+      "fetchedAt": "2026-12-18T02:00:39.203Z",
+      "hash": "547397866663d68d2b5a4368b86fe8ac293904179b03d06c7d434bf90273a3c2",
+      "title": "Crash Test Assessment & Rating Protocols | ANCAP Testing Policies",
+      "items": [
+        {
+          "key": "src-40dda9b63936",
+          "title": "Crash Test Assessment & Rating Protocols | ANCAP Testing Policies",
+          "url": "https://www.ancap.com.au/protocols-and-policies",
+          "contentHash": "a4f324804a42e617163849f64df88bc4a9bed7757749307c15377c7baf74f53e"
+        }
+      ],
+      "excerpt": "Crash Test Assessment & Rating Protocols | ANCAP Testing Policies · 5793 字符，86 个附件链接",
+      "warning": "Crash Test Assessment & Rating Protocols | ANCAP Testing Policies · 5793 字符，86 个附件链接"
+    },
+    "src-4c404891a7be": {
+      "sourceId": "src-4c404891a7be",
+      "sourceUrl": "https://www.ancap.com.au",
+      "fetchedAt": "2026-12-18T02:00:39.946Z",
+      "hash": "304fb8181d40ab6bbd45a60d821e39a8a68f148f9c71e0d46298eb49cc2ec645",
+      "title": "ANCAP官网",
+      "items": [
+        {
+          "key": "src-4c404891a7be",
+          "title": "Car Safety Ratings | Vehicle Safety Testing | ANCAP",
+          "url": "https://www.ancap.com.au",
+          "contentHash": "377b746fbf1e67d409741222df4bf156d5d1a7168d38c3c92a6d08b894e9a9eb"
+        }
+      ],
+      "excerpt": "Car Safety Ratings | Vehicle Safety Testing | ANCAP · 1971 字符，0 个附件链接",
+      "warning": "Car Safety Ratings | Vehicle Safety Testing | ANCAP · 1971 字符，0 个附件链接"
+    },
+    "src-e01e9e75574e": {
+      "sourceId": "src-e01e9e75574e",
+      "sourceUrl": "http://www.ciasi.org.cn",
+      "fetchedAt": "2026-12-18T02:00:43.921Z",
+      "hash": "4eb211419e3bc6db64b6ef79973edea2999b1fa79e2d8d44b26dfcd29aa1bb86",
+      "title": "中国保险汽车安全指数",
+      "items": [
+        {
+          "key": "src-e01e9e75574e",
+          "title": "C-IASI汽车安全指数",
+          "url": "https://www.ciasi.org.cn",
+          "contentHash": "ad8a9fea2fa7add0704c2abd8167b8a305b7c4382d2a25e8add5ff812be0d7fb"
+        }
+      ],
+      "excerpt": "C-IASI汽车安全指数 · 518 字符，0 个附件链接",
+      "warning": "C-IASI汽车安全指数 · 518 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.ciasi.org.cn"
+      ]
+    },
+    "src-75bb1fa32393": {
+      "sourceId": "src-75bb1fa32393",
+      "sourceUrl": "http://www.aseancap.org",
+      "fetchedAt": "2026-12-18T02:01:00.345Z",
+      "hash": "db8bc9457dfe5dfb31f7178d3d18a51b5486b1f5b9fb98c4bf1ad9119b585bed",
+      "title": "东南亚The Ratings Explained – Aseancap",
+      "items": [
+        {
+          "key": "src-75bb1fa32393",
+          "title": "ASEAN NCAP",
+          "url": "https://www.aseancap.org",
+          "contentHash": "a853e36782a871756ef5a1909b2f10103251bb12bf5dcf6d198667c089c2d17a"
+        }
+      ],
+      "excerpt": "ASEAN NCAP · 5050 字符，0 个附件链接",
+      "warning": "ASEAN NCAP · 5050 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.aseancap.org"
+      ]
+    },
+    "src-4e2310ed3077": {
+      "sourceId": "src-4e2310ed3077",
+      "sourceUrl": "https://www.iihs.org/ratings/about-our-tests/test-protocols-and-technical-information",
+      "fetchedAt": "2026-12-18T02:00:59.131Z",
+      "hash": "c32f98c9c6f49691d7e7fb01bcdf39980bc6f1bb72ffa3adb36222ddc6764dd6",
+      "title": "IIHS官网协议_IIHS Test protocols and technical information",
+      "items": [
+        {
+          "key": "src-4e2310ed3077",
+          "title": "Passenger vehicle test protocols and technical information",
+          "url": "https://www.iihs.org/ratings/about-our-tests/test-protocols-and-technical-information",
+          "contentHash": "9ddb9210c45ead2a56ea4cd49b2086697de9a9de4334927e94641d816e38602b"
+        }
+      ],
+      "excerpt": "Passenger vehicle test protocols and technical information · 11474 字符，179 个附件链接",
+      "warning": "Passenger vehicle test protocols and technical information · 11474 字符，179 个附件链接"
+    },
+    "src-1ae66054c509": {
+      "sourceId": "src-1ae66054c509",
+      "sourceUrl": "http://www.euroncap.com/home.aspx",
+      "fetchedAt": "2026-12-18T02:00:50.520Z",
+      "hash": "8cd9764140fe4b7c396ddfd939ac8f3bea68e82f1c247690264d3979b71a19ec",
+      "title": "Euro NCAP官网",
+      "items": [
+        {
+          "key": "src-1ae66054c509",
+          "title": "Euro NCAP | Helping you choose the safest cars since 1997",
+          "url": "https://www.euroncap.com/en",
+          "contentHash": "331e5e3ef36451f8ce039527fe90a4fb3e5c4f6d1955f1e6a63141bb4bd2a344"
+        }
+      ],
+      "excerpt": "Euro NCAP | Helping you choose the safest cars since 1997 · 3179 字符，0 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 Euro NCAP 新首页。Euro NCAP | Helping you choose the safest cars since 1997 · 3179 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.euroncap.com/en"
+      ],
+      "coverage": "partial"
+    },
+    "src-8478fe7aa9b2": {
+      "sourceId": "src-8478fe7aa9b2",
+      "sourceUrl": "https://www.nasva.go.jp/mamoru/en",
+      "fetchedAt": "2026-12-18T02:01:00.441Z",
+      "hash": "5e12526fc7861c5c2916b913a18ca94006d0a9baf9aeb1982072f05befd9eddc",
+      "title": "JNCAP_Protect｜National agency for Automotive Safety & Victim's Aid",
+      "items": [
+        {
+          "key": "src-8478fe7aa9b2",
+          "title": "Protect｜National agency for Automotive Safety & Victims' Aid",
+          "url": "https://www.nasva.go.jp/mamoru/en",
+          "contentHash": "0fd9bdc298323cd34e187c2a3aff5ee5e0e9b91db493663ec152be64e0d82375"
+        }
+      ],
+      "excerpt": "Protect｜National agency for Automotive Safety & Victims' Aid · 3133 字符，2 个附件链接",
+      "warning": "Protect｜National agency for Automotive Safety & Victims' Aid · 3133 字符，2 个附件链接"
+    },
+    "src-dc586460da5c": {
+      "sourceId": "src-dc586460da5c",
+      "sourceUrl": "https://www.euroncap.com/en/for-engineers",
+      "fetchedAt": "2026-12-18T02:00:53.795Z",
+      "hash": "ed4e55bdfad23e8e28e75061fb9b04ccb8df2b8dfe725d2f22b0f7ecc1ed702d",
+      "title": "Euro NCAP | What's New?",
+      "items": [
+        {
+          "key": "src-dc586460da5c",
+          "title": "Euro NCAP | Protocols | Safety standards, methods & guidelines",
+          "url": "https://www.euroncap.com/en/for-engineers",
+          "contentHash": "2cc6af16a798604766266c5867cff3206e4aa9e0d513b5b7158fe3c4e1fddc39"
+        }
+      ],
+      "excerpt": "Euro NCAP | Protocols | Safety standards, methods & guidelines · 439 字符，0 个附件链接",
+      "warning": "Euro NCAP | Protocols | Safety standards, methods & guidelines · 439 字符，0 个附件链接"
+    },
+    "src-ca6d1f940847": {
+      "sourceId": "src-ca6d1f940847",
+      "sourceUrl": "https://www.iihs.org/media/836d8002-3dd0-489a-8d0e-57790db3b3d7/iw0pnw/Ratings/Protocols/current/LATCH_protocol.pdf",
+      "fetchedAt": "2026-12-18T02:01:03.863Z",
+      "hash": "1d577a323d905c84370f3285a0d6036651518381b591b82b6c072887bd29be18",
+      "title": "IIHS LATCH 儿童座椅固定装置试验规程（PDF）",
+      "items": [
+        {
+          "key": "src-ca6d1f940847",
+          "title": "PDF",
+          "url": "https://www.iihs.org/media/836d8002-3dd0-489a-8d0e-57790db3b3d7/iw0pnw/Ratings/Protocols/current/LATCH_protocol.pdf",
+          "contentHash": "1605613e3fec3f6c3f74115fa2b86a0bb9fe290bb83dd29dd37771534e242551"
+        }
+      ],
+      "excerpt": "13 页 PDF · Vehicle LATCH Hardware Evaluation Protocol (Version III) June 2016 © 2016 Insurance Institute f",
+      "warning": "13 页 PDF · Vehicle LATCH Hardware Evaluation Protocol (Version III) June 2016 © 2016 Insurance Institute f"
+    },
+    "src-3a95d73ae12b": {
+      "sourceId": "src-3a95d73ae12b",
+      "sourceUrl": "https://www.nasva.go.jp/mamoru/en/assessment_child/use_test.html",
+      "fetchedAt": "2026-12-18T02:01:01.450Z",
+      "hash": "d1ae73a0e0d609b945f31cb8611c587e439497d3ca7f68384c191fdf575b803a",
+      "title": "J-NCAP儿童座椅安装",
+      "items": [
+        {
+          "key": "src-3a95d73ae12b",
+          "title": "Test Procedures and Evaluation Methods for usability evaluation test",
+          "url": "https://www.nasva.go.jp/mamoru/en/assessment_child/use_test.html",
+          "contentHash": "4dd2da54f42dd42e00a3aed2804772cd79cb1bd899a645e4cf262801558fcfef"
+        }
+      ],
+      "excerpt": "Test Procedures and Evaluation Methods for usability evaluation test · 11868 字符，0 个附件链接",
+      "warning": "Test Procedures and Evaluation Methods for usability evaluation test · 11868 字符，0 个附件链接"
+    },
+    "src-40eef0bb1d31": {
+      "sourceId": "src-40eef0bb1d31",
+      "sourceUrl": "https://unece.org/resolutions",
+      "fetchedAt": "2026-12-18T02:00:27.246Z",
+      "hash": "d7a846e58dcf4bddc7c5e177323c209ede9f4cdad57c586643fe02da521bcfc5",
+      "title": "Resolutions | UNECE假人定义",
+      "items": [
+        {
+          "key": "src-40eef0bb1d31",
+          "title": "PDF",
+          "url": "https://documents.un.org/api/symbol/access?s=ECE/TRANS/WP.29/78/Rev.7&l=en&t=pdf",
+          "contentHash": "04b7fee701c303606e2a7b2ad56e75cf4cdd8edd96c4c378454948ddc3c1e386"
+        }
+      ],
+      "excerpt": "112 页 PDF · GE.23-09157(E) Economic Commission for Europe Inland Transport Committee World Forum for Harmon",
+      "warning": "原入口 HTTP 403。备用范围为 联合国 R.E.3 第七修订版。112 页 PDF · GE.23-09157(E) Economic Commission for Europe Inland Transport Committee World Forum for Harmon",
+      "retrievalUrls": [
+        "https://documents.un.org/api/symbol/access?s=ECE/TRANS/WP.29/78/Rev.7&l=en&t=pdf"
+      ],
+      "coverage": "partial"
+    },
+    "src-f2dbb901f4f9": {
+      "sourceId": "src-f2dbb901f4f9",
+      "sourceUrl": "https://www.nasva.go.jp/mamoru/en/assessment_car/crackup_test.html",
+      "fetchedAt": "2026-12-18T02:01:02.405Z",
+      "hash": "e6aaf30779d27fd4331b6a501d1e5577e08962edaf90162026c3a3f1aa953575",
+      "title": "Collision Safety Performance Tests / National agency for Automotive Safety & Victim's Aid",
+      "items": [
+        {
+          "key": "src-f2dbb901f4f9",
+          "title": "Test Procedures and Evaluation Methods for Collision Safety Performance Tests (Front, Side and Rear)",
+          "url": "https://www.nasva.go.jp/mamoru/en/assessment_car/crackup_test.html",
+          "contentHash": "0364fef3a030dcf3302e1626d52375952a1e70c59b2a58ec3a124d9cc6bc7f8c"
+        }
+      ],
+      "excerpt": "Test Procedures and Evaluation Methods for Collision Safety Performance Tests (Front, Side and Rear) · 20682 字符，1 个附件链接",
+      "warning": "Test Procedures and Evaluation Methods for Collision Safety Performance Tests (Front, Side and Rear) · 20682 字符，1 个附件链接"
+    },
+    "src-c9091138ddfe": {
+      "sourceId": "src-c9091138ddfe",
+      "sourceUrl": "https://www.euroncap.com/en",
+      "fetchedAt": "2026-12-18T02:00:57.782Z",
+      "hash": "8434999d789a2a57fed86d1ac4a816342191c1b7c784ff044dffbac94bee9f07",
+      "title": "Euro NCAP  The European New Car Assessment Programme",
+      "items": [
+        {
+          "key": "src-c9091138ddfe",
+          "title": "Euro NCAP | Helping you choose the safest cars since 1997",
+          "url": "https://www.euroncap.com/en",
+          "contentHash": "331e5e3ef36451f8ce039527fe90a4fb3e5c4f6d1955f1e6a63141bb4bd2a344"
+        }
+      ],
+      "excerpt": "Euro NCAP | Helping you choose the safest cars since 1997 · 3179 字符，0 个附件链接",
+      "warning": "Euro NCAP | Helping you choose the safest cars since 1997 · 3179 字符，0 个附件链接"
+    },
+    "src-9c34d31ce188": {
+      "sourceId": "src-9c34d31ce188",
+      "sourceUrl": "https://www.globalncap.org/car-ratings",
+      "fetchedAt": "2026-12-18T02:01:00.786Z",
+      "hash": "89af996c50d5b66e52fc78e6c2bf908314df5686d7805e92664a64b566a2e61c",
+      "title": "Global NCAP官网",
+      "items": [
+        {
+          "key": "src-9c34d31ce188",
+          "title": "Global NCAP",
+          "url": "https://www.globalncap.org/",
+          "contentHash": "111ad5a1fd0abd2dbcd7d55dea07feb414d84b773fa7bae479bd52f44b67f2b2"
+        }
+      ],
+      "excerpt": "Global NCAP · 9041 字符，0 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 Global NCAP 新首页。Global NCAP · 9041 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.globalncap.org/"
+      ],
+      "coverage": "partial"
+    },
+    "src-ae4af2d5c834": {
+      "sourceId": "src-ae4af2d5c834",
+      "sourceUrl": "https://www.nasva.go.jp/mamoru/en/download/car_download.html",
+      "fetchedAt": "2026-12-18T02:01:03.361Z",
+      "hash": "d5082773db3a14c0d760731addfd5cdd0d5b81acbd6289a7c657d23509f2357b",
+      "title": "J-NCAP Download / National agency for Automotive Safety & Victims' Aid",
+      "items": [
+        {
+          "key": "src-ae4af2d5c834",
+          "title": "Download / National agency for Automotive Safety & Victims' Aid",
+          "url": "https://www.nasva.go.jp/mamoru/en/download/car_download.html",
+          "contentHash": "c7712a862b44599b4ecfa37858972d941467e05785c8c957c43092557decee7f"
+        }
+      ],
+      "excerpt": "Download / National agency for Automotive Safety & Victims' Aid · 3439 字符，34 个附件链接",
+      "warning": "Download / National agency for Automotive Safety & Victims' Aid · 3439 字符，34 个附件链接"
+    },
+    "src-3c45dbc3fac2": {
+      "sourceId": "src-3c45dbc3fac2",
+      "sourceUrl": "https://www.tncap.org.tw",
+      "fetchedAt": "2026-12-18T02:01:08.084Z",
+      "hash": "af14bbc8703ab75a15c3af133756c9b8a82e6f9c66fbcc2a4f8b9aadf7cbbc49",
+      "title": "首頁 - TNCAP",
+      "items": [
+        {
+          "key": "src-3c45dbc3fac2",
+          "title": "首頁 - TNCAP",
+          "url": "https://www.tncap.org.tw",
+          "contentHash": "f1732cc257b8edbe3fd8c99a04799663a1597ff116b4fe0b1e9a6832d580b757"
+        }
+      ],
+      "excerpt": "首頁 - TNCAP · 209 字符，0 个附件链接",
+      "warning": "首頁 - TNCAP · 209 字符，0 个附件链接"
+    },
+    "src-e5cc0e508bd1": {
+      "sourceId": "src-e5cc0e508bd1",
+      "sourceUrl": "https://www.nasva.go.jp/mamoru/en/download/2023_en.pdf",
+      "fetchedAt": "2026-12-18T02:01:08.674Z",
+      "hash": "37fa6f67c0cfedb4268e59b1c4238e6cc9a27bde4c836a72fb177ab892cfe9bc",
+      "title": "JNCAP 2023 评价结果与试验方法说明（PDF）",
+      "items": [
+        {
+          "key": "src-e5cc0e508bd1",
+          "title": "PDF",
+          "url": "https://www.nasva.go.jp/mamoru/en/download/2023_en.pdf",
+          "contentHash": "9ba3aa8763c52912b8248bdd0e715c83c81ff333d374fe0823414751fd0ba1e0"
+        }
+      ],
+      "excerpt": "47 页 PDF · VEHICLE SAFETY PERFORMANCE EVALUATION PROCEDURES 0000 FOR NEW CAR ASSESSMENT INFORMATION PROVIS",
+      "warning": "47 页 PDF · VEHICLE SAFETY PERFORMANCE EVALUATION PROCEDURES 0000 FOR NEW CAR ASSESSMENT INFORMATION PROVIS"
+    },
+    "src-512c239eca25": {
+      "sourceId": "src-512c239eca25",
+      "sourceUrl": "https://www.sae.org",
+      "fetchedAt": "2026-12-18T02:01:09.849Z",
+      "hash": "bb1a042c71fee216ec7619f822b71436356c781d0f16916d3c88ffafdbcb8b0a",
+      "title": "The Mission of SAE International is to advance mobility knowledge and solutions",
+      "items": [
+        {
+          "key": "src-512c239eca25",
+          "title": "SAE",
+          "url": "https://www.sae.org/sitemap.xml",
+          "contentHash": "32470e71e10f7b8ae0ee9f45366e16e527eb740c096fec40d5e62c7271d001a0"
+        }
+      ],
+      "excerpt": "306 个标准链接",
+      "warning": "原入口 未取得有效正文。备用范围为 SAE 公开网址索引，不含标准正文。306 个标准链接",
+      "retrievalUrls": [
+        "https://www.sae.org/sitemap.xml"
+      ],
+      "coverage": "partial"
+    },
+    "src-c9d03cba8545": {
+      "sourceId": "src-c9d03cba8545",
+      "sourceUrl": "http://www.tatc.com.cn/html/zxkx.html",
+      "fetchedAt": "2026-12-18T02:01:12.258Z",
+      "hash": "22026fbb49f4d7eef4114542a153b70a98ebd3b50cb41df217ca16663e1634a1",
+      "title": "国家轿车质量监督检验中心",
+      "items": [
+        {
+          "key": "src-c9d03cba8545",
+          "title": "中汽研汽车检验中心（天津）有限公司",
+          "url": "https://www.tatc.com.cn/",
+          "contentHash": "2f8acbad2ba698e38d7ddd59e5c1ba3fcd0753fc2dab43edbf65edf441908bf3"
+        }
+      ],
+      "excerpt": "中汽研汽车检验中心（天津）有限公司 · 1694 字符，2 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 中汽研天津检验中心官网，非原栏目。中汽研汽车检验中心（天津）有限公司 · 1694 字符，2 个附件链接",
+      "retrievalUrls": [
+        "https://www.tatc.com.cn/"
+      ],
+      "coverage": "partial"
+    },
+    "src-8940a4e1490b": {
+      "sourceId": "src-8940a4e1490b",
+      "sourceUrl": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-0-20",
+      "fetchedAt": "2026-12-18T02:00:39.333Z",
+      "hash": "ed6dc08ee4266bdbfd454720e1239705aecfb70d4dd24492038bde328f8ee7b9",
+      "title": "Addenda to the 1958 Agreement (Regulations 0-20) | UNECE",
+      "items": [
+        {
+          "key": "src-8940a4e1490b",
+          "title": "UNTC",
+          "url": "https://treaties.un.org/Pages/Treaties.aspx?id=11&subid=B&lang=_en&clang=_en",
+          "contentHash": "73c0256fa5403b4bc88352fca98729abd9440fd0b497f1a940e20715e9548360"
+        }
+      ],
+      "excerpt": "22 项登记",
+      "warning": "原入口 HTTP 403。备用范围为 联合国条约库 R0 至 R20 登记目录。22 项登记",
+      "retrievalUrls": [
+        "https://treaties.un.org/Pages/Treaties.aspx?id=11&subid=B&lang=_en&clang=_en"
+      ],
+      "coverage": "partial"
+    },
+    "src-2a33f2232847": {
+      "sourceId": "src-2a33f2232847",
+      "sourceUrl": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition",
+      "fetchedAt": "2026-12-18T02:00:58.532Z",
+      "hash": "47a378fa44db74885ee1a5c8e1bbeae94a2b6b0c89673d51af9b2fe39ad9b557",
+      "title": "Current Australian Design Rules | Department of Infrastructure, Transport, Regional Development, Communications and the Arts",
+      "items": [
+        {
+          "key": "src-2a33f2232847",
+          "title": "Search results - Federal Register of Legislation",
+          "url": "https://www.legislation.gov.au/search?query=Australian%20Design%20Rule",
+          "contentHash": "03670caf7eff7c1b860f355e6ff0f0cce471d14aeb7c7d5a6684a068f434566b"
+        }
+      ],
+      "excerpt": "Search results - Federal Register of Legislation · 20832 字符，100 个附件链接",
+      "warning": "原入口 The operation was aborted due to timeout。备用范围为 澳大利亚联邦立法库 ADR 检索结果。Search results - Federal Register of Legislation · 20832 字符，100 个附件链接",
+      "retrievalUrls": [
+        "https://www.legislation.gov.au/search?query=Australian%20Design%20Rule"
+      ],
+      "coverage": "partial"
+    },
+    "src-e1afb8b66f27": {
+      "sourceId": "src-e1afb8b66f27",
+      "sourceUrl": "https://unece.org/transport/inland-transport-committee",
+      "fetchedAt": "2026-12-18T02:00:41.599Z",
+      "hash": "bc8d94412022115dcf659fdabd5b6c7ac5f3c04a1738ddede1518c42035c5b9e",
+      "title": "Inland Transport Committee | UNECE",
+      "items": [
+        {
+          "key": "src-e1afb8b66f27",
+          "title": "联合国数字图书馆",
+          "url": "https://digitallibrary.un.org/search?ln=en&p=Inland+Transport+Committee&of=xm&rg=15",
+          "contentHash": "fcc8bec65aa4097c0dab273a96ff62fb733fd890f5a858822948abf88e9b89e6"
+        }
+      ],
+      "excerpt": "15 条馆藏摘要 · E/2017/SR.50 E/ 2017-S C88 E2017SR50 E2017S (DHLAUTH)877103 Summary record of th",
+      "warning": "原入口 HTTP 403。备用范围为 联合国数字图书馆内陆运输委员会相关馆藏。15 条馆藏摘要 · E/2017/SR.50 E/ 2017-S C88 E2017SR50 E2017S (DHLAUTH)877103 Summary record of th",
+      "retrievalUrls": [
+        "https://digitallibrary.un.org/search?ln=en&p=Inland+Transport+Committee&of=xm&rg=15"
+      ],
+      "coverage": "partial"
+    },
+    "src-c1198e9fbf00": {
+      "sourceId": "src-c1198e9fbf00",
+      "sourceUrl": "https://www.unece.org/trans/main/wp29/wp29regs.html",
+      "fetchedAt": "2026-12-18T02:00:55.783Z",
+      "hash": "aa111cab9926bcb58caa91dd392b5646872cddac2c898303d23b1efda6524c44",
+      "title": "Text of the 1958 Agreement - Transport - UNECE",
+      "items": [
+        {
+          "key": "src-c1198e9fbf00",
+          "title": "UNTC",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16&chapter=11&clang=_en",
+          "contentHash": "cf81239ab2681476b60b01444c9173473b21bb8b198c89539f3ff8b842fc5411"
+        }
+      ],
+      "excerpt": "UNTC · 22157 字符，20 个附件链接",
+      "warning": "原入口 HTTP 403。备用范围为 1958 年协定登记和通知。UNTC · 22157 字符，20 个附件链接",
+      "retrievalUrls": [
+        "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XI-B-16&chapter=11&clang=_en"
+      ],
+      "coverage": "partial"
+    },
+    "src-c08e64268cbe": {
+      "sourceId": "src-c08e64268cbe",
+      "sourceUrl": "https://unece.org/fileadmin/DAM/trans/doc/2018/wp29grsp/GRSP-65-31e.pdf",
+      "fetchedAt": "2026-12-18T02:01:24.739Z",
+      "hash": "539b75a7dd401d8889ab18d4d5194189d58f72ff3b6f609ebcd49451c91fe305",
+      "title": "UNECE WP.29/GRSP 第65次会议工作文件 GRSP-65-31e（PDF）",
+      "items": [
+        {
+          "key": "src-c08e64268cbe",
+          "title": "PDF",
+          "url": "https://documents.un.org/api/symbol/access?s=ECE/TRANS/WP.29/GRSP/65&l=en&t=pdf",
+          "contentHash": "0b14d44bf74ea4c532d528d1e46e6343a27dbb755c9a9fa67ff91c2c51e1b623"
+        }
+      ],
+      "excerpt": "28 页 PDF · GE.19-09981(E)  Economic Commission for Europe Inland Transport Committee World Forum",
+      "warning": "原入口 HTTP 403。备用范围为 GRSP 第65次会议报告，非原工作文件 65-31。28 页 PDF · GE.19-09981(E)  Economic Commission for Europe Inland Transport Committee World Forum",
+      "retrievalUrls": [
+        "https://documents.un.org/api/symbol/access?s=ECE/TRANS/WP.29/GRSP/65&l=en&t=pdf"
+      ],
+      "coverage": "partial"
+    },
+    "src-d7b79d783cf8": {
+      "sourceId": "src-d7b79d783cf8",
+      "sourceUrl": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=2019%2F2144&lang=en&type=quick&qid=1767939337448",
+      "fetchedAt": "2026-12-18T01:59:53.481Z",
+      "hash": "e9e179a9c924f4eabbceb66e7044e59ba5cd7b58deab84a4d54fe7076e9d7b4a",
+      "title": "欧盟指令查询EUR-Lex",
+      "items": [
+        {
+          "key": "src-d7b79d783cf8",
+          "title": "Vehicle safety and automated/connected vehicles - Internal Market, Industry, Entrepreneurship and SMEs",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/vehicle-safety-and-automatedconnected-vehicles_en",
+          "contentHash": "2422b3d29cb693a07e6f23d0ae904cd7a30b2d37e1ee8318b0b24761c9a60feb"
+        }
+      ],
+      "excerpt": "Vehicle safety and automated/connected vehicles - Internal Market, Industry, Entrepreneurship and SMEs · 3473 字符，1 个附件链接",
+      "warning": "原入口 HTTP 202。备用范围为 欧盟车辆安全专题，含 2019/2144 引用，非完整检索结果。Vehicle safety and automated/connected vehicles - Internal Market, Industry, Entrepreneurship and SMEs · 3473 字符，1 个附件链接",
+      "retrievalUrls": [
+        "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/vehicle-safety-and-automatedconnected-vehicles_en"
+      ],
+      "coverage": "partial"
+    },
+    "src-5e33e3d84e53": {
+      "sourceId": "src-5e33e3d84e53",
+      "sourceUrl": "https://www.nhtsa.gov/laws-regulations/guidance-documents",
+      "fetchedAt": "2026-12-18T01:59:56.898Z",
+      "hash": "f889a5235a88a6f14a2be7e32feaff8ffc11b2e4b9b6d66dbdf015c6f15ee9d4",
+      "title": "Guidance Documents | NHTSA",
+      "items": [
+        {
+          "key": "src-5e33e3d84e53",
+          "title": "Federal Register",
+          "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=national-highway-traffic-safety-administration&conditions%5Bterm%5D=guidance&per_page=20&order=newest",
+          "contentHash": "b025826eac0d94e22334700a8765c86a7756ea5086781868797ed1129b196c54"
+        }
+      ],
+      "excerpt": "20 条公告 · Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehi",
+      "warning": "原入口 HTTP 403。备用范围为 联邦公报 NHTSA guidance 相关公告，非完整指导文件库。20 条公告 · Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehi",
+      "retrievalUrls": [
+        "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=national-highway-traffic-safety-administration&conditions%5Bterm%5D=guidance&per_page=20&order=newest"
+      ],
+      "coverage": "partial"
+    },
+    "src-3d61b2450384": {
+      "sourceId": "src-3d61b2450384",
+      "sourceUrl": "https://www.regulations.gov/document/NHTSA-2006-26555-0114",
+      "fetchedAt": "2026-12-18T01:59:58.593Z",
+      "hash": "3d43401c7c566e67c5fb395fae950092cdd3032051d774fd12f074b6d08dfafb",
+      "title": "Regulations.gov",
+      "items": [
+        {
+          "key": "src-3d61b2450384",
+          "title": "Consumer Information; New Car Assessment Program",
+          "url": "https://api.regulations.gov/v4/documents/NHTSA-2006-26555-0114?api_key=DEMO_KEY",
+          "contentHash": "d56948f3d840ba038a200efffc936eae7fc43ff77ca608d5737e0edf9a97ffbb"
+        }
+      ],
+      "excerpt": "NHTSA-2006-26555-0114 · Consumer Information; New Car Assessment Program",
+      "warning": "原入口 HTTP 403。备用范围为 Regulations.gov 原文件元数据。NHTSA-2006-26555-0114 · Consumer Information; New Car Assessment Program",
+      "retrievalUrls": [
+        "https://api.regulations.gov/v4/documents/NHTSA-2006-26555-0114?api_key=DEMO_KEY"
+      ],
+      "coverage": "partial"
+    },
+    "src-0a6fc576b9f5": {
+      "sourceId": "src-0a6fc576b9f5",
+      "sourceUrl": "https://www.bjxwk.com/doc/222011",
+      "fetchedAt": "2026-12-18T02:00:09.346Z",
+      "hash": "c0036f3da47d20d8edf5b88371f1af9928ad5b7890e19393101286ee22232f9e",
+      "title": "JIS D4701-1988 scan_北极星标准文库",
+      "items": [
+        {
+          "key": "src-0a6fc576b9f5",
+          "title": "JIS D 4701:1988 バス用シートの形状及び寸法 | 日本規格協会",
+          "url": "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20D%204701:1988",
+          "contentHash": "57b7ef8bb503afa88bf2e67f9ec04340317f2b01a86d21d819eaee89e8e65cf6"
+        }
+      ],
+      "excerpt": "JIS D 4701:1988 バス用シートの形状及び寸法 | 日本規格協会 · 4093 字符，0 个附件链接",
+      "warning": "原入口 HTTP 403。备用范围为 日本规格协会 JIS D 4701:1988 书目信息。JIS D 4701:1988 バス用シートの形状及び寸法 | 日本規格協会 · 4093 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20D%204701:1988"
+      ],
+      "coverage": "partial"
+    },
+    "src-cd643aadb79a": {
+      "sourceId": "src-cd643aadb79a",
+      "sourceUrl": "https://www.araiindia.com/downloads/ais-downloads",
+      "fetchedAt": "2026-12-18T02:00:10.408Z",
+      "hash": "e02279b2a793e428bfcae98d015ae878fec01f450e940eabd22479605ff359cb",
+      "title": "Automotive Industry Standards (AIS) – Official Downloads | ARAI",
+      "items": [
+        {
+          "key": "src-cd643aadb79a",
+          "title": "Regulations « iCAT",
+          "url": "https://icat.in/regulations/",
+          "contentHash": "175aeb528ef29f7b6a9a85b50e5177f6b36c079238232cf6b4f0cf753ac00c62"
+        }
+      ],
+      "excerpt": "Regulations « iCAT · 51162 字符，337 个附件链接",
+      "warning": "原入口 UNABLE_TO_VERIFY_LEAF_SIGNATURE。备用范围为 iCAT 国内法规与 AIS 清单。Regulations « iCAT · 51162 字符，337 个附件链接",
+      "retrievalUrls": [
+        "https://icat.in/regulations/"
+      ],
+      "coverage": "partial"
+    },
+    "src-0b5e233ee3e5": {
+      "sourceId": "src-0b5e233ee3e5",
+      "sourceUrl": "https://icat.in/information/ais",
+      "fetchedAt": "2026-12-18T02:00:15.915Z",
+      "hash": "20310df3bc310ed18dd78540f1140a96471153cd5ece0b2c3d406e7098e2972e",
+      "title": "AIS Regulations, Automotive Industry Regulations in India",
+      "items": [
+        {
+          "key": "src-0b5e233ee3e5",
+          "title": "Regulations « iCAT",
+          "url": "https://icat.in/regulations/",
+          "contentHash": "175aeb528ef29f7b6a9a85b50e5177f6b36c079238232cf6b4f0cf753ac00c62"
+        }
+      ],
+      "excerpt": "Regulations « iCAT · 51162 字符，337 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 iCAT 法规与 AIS 清单。Regulations « iCAT · 51162 字符，337 个附件链接",
+      "retrievalUrls": [
+        "https://icat.in/regulations/"
+      ],
+      "coverage": "partial"
+    },
+    "src-b37190f3d87d": {
+      "sourceId": "src-b37190f3d87d",
+      "sourceUrl": "https://www.araiindia.com/downloads",
+      "fetchedAt": "2026-12-18T02:00:15.915Z",
+      "hash": "4f0379356111ba98ea1311aaf0c647dd540867e4057d85846fbb58cfa66daf33",
+      "title": "Automotive Research And Development, Automotive Service Provider, India, Vehicle Type Certification, Automotive Testing And Calibration, Vehicle Design Labs, Advanced Automotive Design Standards, Automotive Engineering Course",
+      "items": [
+        {
+          "key": "src-b37190f3d87d",
+          "title": "Regulations « iCAT",
+          "url": "https://icat.in/regulations/",
+          "contentHash": "175aeb528ef29f7b6a9a85b50e5177f6b36c079238232cf6b4f0cf753ac00c62"
+        }
+      ],
+      "excerpt": "Regulations « iCAT · 51162 字符，337 个附件链接",
+      "warning": "原入口 UNABLE_TO_VERIFY_LEAF_SIGNATURE。备用范围为 iCAT 法规及 AIS 下载目录，非 ARAI 全站。Regulations « iCAT · 51162 字符，337 个附件链接",
+      "retrievalUrls": [
+        "https://icat.in/regulations/"
+      ],
+      "coverage": "partial"
+    },
+    "src-36c1034c300d": {
+      "sourceId": "src-36c1034c300d",
+      "sourceUrl": "https://www.jisc.go.jp/eng/index.html",
+      "fetchedAt": "2026-12-18T02:00:17.092Z",
+      "hash": "edbfc676e5515f7632bf0424faa176494eac4aa5b7785e93c104601560728ca9",
+      "title": "JISC-Japanese Industrial Standards Committee",
+      "items": [
+        {
+          "key": "src-36c1034c300d",
+          "title": "規格・書籍・物品 | 日本規格協会",
+          "url": "https://webdesk.jsa.or.jp/books/W11M0010/index/",
+          "contentHash": "221083781f5ceb5e5bcee4e048771fd91391db0de2df3e1b22b87a193e26e520"
+        }
+      ],
+      "excerpt": "規格・書籍・物品 | 日本規格協会 · 12726 字符，7 个附件链接",
+      "warning": "原入口 HTTP 502。备用范围为 日本规格协会标准目录，非 JISC 公告。規格・書籍・物品 | 日本規格協会 · 12726 字符，7 个附件链接",
+      "retrievalUrls": [
+        "https://webdesk.jsa.or.jp/books/W11M0010/index/"
+      ],
+      "coverage": "partial"
+    },
+    "src-8e547acf4788": {
+      "sourceId": "src-8e547acf4788",
+      "sourceUrl": "http://www.c-ncap.org.cn",
+      "fetchedAt": "2026-12-18T02:00:40.694Z",
+      "hash": "97653f3bb727994dfd81bdbd78243dfe9ec9572e7c68e46e1ce22456ffcb935c",
+      "title": "中国新车评价规程（C-NCAP）官方网站",
+      "items": [
+        {
+          "key": "src-8e547acf4788",
+          "title": "中汽测评 - 引领汽车行业进步 支撑汽车强国建设",
+          "url": "https://www.c-ncap.org.cn",
+          "contentHash": "2f4e5a178d6642d252dd136180828771ff193cbdf0155f8cbd60268f871f43fe"
+        }
+      ],
+      "excerpt": "中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "warning": "中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.c-ncap.org.cn"
+      ]
+    },
+    "src-427c06ecad1a": {
+      "sourceId": "src-427c06ecad1a",
+      "sourceUrl": "http://www.c-ncap.org.cn/guicheng/cncap?columnId=cb6014a591dd4b2fb7192367fec9012b&childindex=1",
+      "fetchedAt": "2026-12-18T02:00:41.750Z",
+      "hash": "d3ba596f8b4c367b54ff92a2deb30174aa4405329c3277d7999d024e080067eb",
+      "title": "C-NCAP官方网站|技术规程",
+      "items": [
+        {
+          "key": "src-427c06ecad1a",
+          "title": "C-NCAP技术规程 | 中汽测评",
+          "url": "https://www.c-ncap.org.cn/cncap/rules?columnId=cb6014a591dd4b2fb7192367fec9012b&childindex=2",
+          "contentHash": "6bbb4bc041fcb66b329ba94883fe14d14f3fe760583a0dcb1d942c3da0e4d34a"
+        }
+      ],
+      "excerpt": "C-NCAP技术规程 | 中汽测评 · 156 字符，0 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 C-NCAP 技术规程新目录。C-NCAP技术规程 | 中汽测评 · 156 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.c-ncap.org.cn/cncap/rules?columnId=cb6014a591dd4b2fb7192367fec9012b&childindex=2"
+      ],
+      "coverage": "partial"
+    },
+    "src-fb10ceadcc5f": {
+      "sourceId": "src-fb10ceadcc5f",
+      "sourceUrl": "https://hmr.araiindia.com/api/AISFiles/7_AIS_145%20and%20Amds_124e76b4-2435-4fd7-a605-0d31ef1accaa.pdf",
+      "fetchedAt": "2026-12-18T02:00:57.553Z",
+      "hash": "024b29e89879bd4eb77d3dbbfdd3df3e0b25eaa07ecd1383a053ac4137089343",
+      "title": "印度 AIS-145 及修正案（PDF）",
+      "items": [
+        {
+          "key": "src-fb10ceadcc5f",
+          "title": "PDF",
+          "url": "https://icat.in/wp-content/uploads/2026/04/1771996128_7_AIS_145-and-Amd_7.pdf",
+          "contentHash": "b7f31aacd8bdedd51c9571cd65826325663b158d2b6290039a190497b6e82bde"
+        }
+      ],
+      "excerpt": "49 页 PDF · 1 / 3 AMENDMENT NO. 7* (05/ 2025) to AIS-145: 2018 Additional Safety features for Category M an",
+      "warning": "原入口 HTTP 404。备用范围为 iCAT 发布的 AIS-145 及第 1 至 7 号修正案。49 页 PDF · 1 / 3 AMENDMENT NO. 7* (05/ 2025) to AIS-145: 2018 Additional Safety features for Category M an",
+      "retrievalUrls": [
+        "https://icat.in/wp-content/uploads/2026/04/1771996128_7_AIS_145-and-Amd_7.pdf"
+      ],
+      "coverage": "partial"
+    },
+    "src-02339cf87211": {
+      "sourceId": "src-02339cf87211",
+      "sourceUrl": "http://c-ncap.org/C-NCAP/index.htm",
+      "fetchedAt": "2026-12-18T02:01:02.365Z",
+      "hash": "265affc89661b835d1f304e6b96d0bc17dc336fa5c99e785fe0655ecfb60c4e8",
+      "title": "C-NCAP官方网站",
+      "items": [
+        {
+          "key": "src-02339cf87211",
+          "title": "中汽测评 - 引领汽车行业进步 支撑汽车强国建设",
+          "url": "https://www.c-ncap.org.cn",
+          "contentHash": "2f4e5a178d6642d252dd136180828771ff193cbdf0155f8cbd60268f871f43fe"
+        }
+      ],
+      "excerpt": "中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "warning": "原入口 ENOTFOUND。备用范围为 C-NCAP 新官网。中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.c-ncap.org.cn"
+      ],
+      "coverage": "partial"
+    },
+    "src-6c395f27fd6d": {
+      "sourceId": "src-6c395f27fd6d",
+      "sourceUrl": "http://www.c-ncap.org/content/pzjg/Alcyc.htm",
+      "fetchedAt": "2026-12-18T02:01:03.888Z",
+      "hash": "cf45792b3749c026f158994057387f6e2e6daf5b434f77b23a5f7e55f3cc3ea7",
+      "title": "中国新车评价规程（C-NCAP）官方网站",
+      "items": [
+        {
+          "key": "src-6c395f27fd6d",
+          "title": "中汽测评 - 引领汽车行业进步 支撑汽车强国建设",
+          "url": "https://www.c-ncap.org.cn",
+          "contentHash": "2f4e5a178d6642d252dd136180828771ff193cbdf0155f8cbd60268f871f43fe"
+        }
+      ],
+      "excerpt": "中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "warning": "原入口 ENOTFOUND。备用范围为 C-NCAP 新官网，不含原碰撞结果页。中汽测评 - 引领汽车行业进步 支撑汽车强国建设 · 2504 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.c-ncap.org.cn"
+      ],
+      "coverage": "partial"
+    },
+    "src-b2b823f8d57b": {
+      "sourceId": "src-b2b823f8d57b",
+      "sourceUrl": "http://www.rcar.org/About/About_RCAR.htm",
+      "fetchedAt": "2026-12-18T02:01:05.407Z",
+      "hash": "b6f9348cddc9c29f2175279a30b85c217ca835cb914ef4ca84589dd62f99ed76",
+      "title": "RCAR  About RCAR",
+      "items": [
+        {
+          "key": "src-b2b823f8d57b",
+          "title": "About RCAR | RCAR",
+          "url": "https://www.rcar.org/about",
+          "contentHash": "15f2258755fc4f9fc4ba6f5b0308b1376a74c9b8a43ccbdb1ddbd204d22a3db8"
+        }
+      ],
+      "excerpt": "About RCAR | RCAR · 2195 字符，2 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 RCAR 组织简介。About RCAR | RCAR · 2195 字符，2 个附件链接",
+      "retrievalUrls": [
+        "https://www.rcar.org/about"
+      ],
+      "coverage": "partial"
+    },
+    "src-56e345224d6d": {
+      "sourceId": "src-56e345224d6d",
+      "sourceUrl": "http://www.thatcham.org/ncwr",
+      "fetchedAt": "2026-12-18T02:01:06.956Z",
+      "hash": "008ae62021aadd8be6c84741713308e90709dc286b81d31b58ac11116606dd2c",
+      "title": "thatcham.org  Safety  New Car Whiplash Ratings",
+      "items": [
+        {
+          "key": "src-56e345224d6d",
+          "title": "You searched for whiplash - Thatcham Research",
+          "url": "https://www.thatcham.org/?s=whiplash",
+          "contentHash": "482d9b1c7d7704f6a988278a0924affa11ead7d766aa8991a19ff1bfe6157d12"
+        }
+      ],
+      "excerpt": "You searched for whiplash - Thatcham Research · 110 字符，0 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 Thatcham 鞭打伤相关文章，非原规程。You searched for whiplash - Thatcham Research · 110 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.thatcham.org/?s=whiplash"
+      ],
+      "coverage": "partial"
+    },
+    "src-b363ce3d26ef": {
+      "sourceId": "src-b363ce3d26ef",
+      "sourceUrl": "http://webstore.spc.net.cn/produce/showonebook.asp?strid=121518",
+      "fetchedAt": "2026-12-18T02:01:09.194Z",
+      "hash": "3a0bc32fd40fdec9bb17778236958c6b610a2bad7f7732ef3d799b204196d6f9",
+      "title": "中国质量标准出版传媒有限公司",
+      "items": [
+        {
+          "key": "src-b363ce3d26ef",
+          "title": "首页-中国标网",
+          "url": "https://webstore.spc.net.cn/",
+          "contentHash": "c05843c741bd27c88bb4eb3024475276072fa4f01d86abab21f6ee45e09491cc"
+        }
+      ],
+      "excerpt": "首页-中国标网 · 2524 字符，0 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 中国标网目录，未取得原书籍页面。首页-中国标网 · 2524 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://webstore.spc.net.cn/"
+      ],
+      "coverage": "partial"
+    },
+    "src-54f4f9507153": {
+      "sourceId": "src-54f4f9507153",
+      "sourceUrl": "https://www.vda.de/en/association/departments/department-standardization/standardization.html",
+      "fetchedAt": "2026-12-18T02:01:11.241Z",
+      "hash": "cfd81618c6db7870ada0541c5e65e527d795fbba993e06a9a8a9677945ef771f",
+      "title": "Standardization - VDA",
+      "items": [
+        {
+          "key": "src-54f4f9507153",
+          "title": "Standardization & Technical Standards | VDA",
+          "url": "https://www.vda.de/en/association/organization/departments/standardization--and-technical-standards",
+          "contentHash": "a57ec5627a23ee487acccd0d143896e53405ceb85154aae992d60dc2f31a803b"
+        }
+      ],
+      "excerpt": "Standardization & Technical Standards | VDA · 5373 字符，1 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 VDA 标准化部门新址。Standardization & Technical Standards | VDA · 5373 字符，1 个附件链接",
+      "retrievalUrls": [
+        "https://www.vda.de/en/association/organization/departments/standardization--and-technical-standards"
+      ],
+      "coverage": "partial"
+    },
+    "src-7dd4393c19de": {
+      "sourceId": "src-7dd4393c19de",
+      "sourceUrl": "https://www.catarc-cert.cn/h-col-137.html",
+      "fetchedAt": "2026-12-18T02:01:18.632Z",
+      "hash": "d0228054de64e7a34f420b5bb80602c91b6bf974b823cbfbb0a8147cdf863ea3",
+      "title": "CATARC标志认证",
+      "items": [
+        {
+          "key": "src-7dd4393c19de",
+          "title": "中汽研华诚认证（天津）有限公司",
+          "url": "https://www.catarc-cert.cn/",
+          "contentHash": "36a59c1a8519d8fd11ad50c56e847837f01b4721983578177a7b6a473cb73236"
+        }
+      ],
+      "excerpt": "CATARC标志",
+      "warning": "原入口 未取得有效正文。备用范围为 中汽研华诚官网 CATARC 标志认证栏目。CATARC标志",
+      "retrievalUrls": [
+        "https://www.catarc-cert.cn/"
+      ],
+      "coverage": "partial"
+    },
+    "src-db4e3741f7ef": {
+      "sourceId": "src-db4e3741f7ef",
+      "sourceUrl": "https://www.iso.org/standard/41059.html",
+      "fetchedAt": "2026-12-18T02:01:19.531Z",
+      "hash": "efbac719dedc2dd2bf138bffd6083357a56fcc928703fc55ffe19426f4b40b8b",
+      "title": "ISO 1798:2008 - Flexible cellular polymeric materials — Determination of tensile strength and elongation at break",
+      "items": [
+        {
+          "key": "src-db4e3741f7ef",
+          "title": "Produkte",
+          "url": "https://www.dinmedia.de/en/search-results/62730!search?query=ISO+1798",
+          "contentHash": "b156ba585487b776e94c51c559215ce82fef86412a7fd99aedb2ec97c25b30fa"
+        }
+      ],
+      "excerpt": "Produkte · 1444 字符，0 个附件链接",
+      "warning": "原入口 HTTP 403。备用范围为 DIN Media 的 ISO 1798:2008 标准目录。Produkte · 1444 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.dinmedia.de/en/search-results/62730!search?query=ISO+1798"
+      ],
+      "coverage": "partial"
+    },
+    "src-1873d386811a": {
+      "sourceId": "src-1873d386811a",
+      "sourceUrl": "https://www.bis.gov.in",
+      "fetchedAt": "2026-12-18T02:06:53.448Z",
+      "hash": "49fbfc1de93fea97c4c37a850e46c1cb2980ac9e9ac81e31b20f54117df3bea1",
+      "title": "印度标准局",
+      "items": [
+        {
+          "key": "src-1873d386811a",
+          "title": "- Bureau of Indian Standards",
+          "url": "https://www.bis.gov.in",
+          "contentHash": "2b21cf9b8eefacd028ce25b4f1ff22a26744f3dffc793d6b25027811ed0deaf6"
+        }
+      ],
+      "excerpt": "- Bureau of Indian Standards · 15081 字符，42 个附件链接",
+      "warning": "- Bureau of Indian Standards · 15081 字符，42 个附件链接"
+    },
+    "src-f2b8382ea3aa": {
+      "sourceId": "src-f2b8382ea3aa",
+      "sourceUrl": "http://www.cvtsc.org.cn/cvtsc/zhxx/409.htm",
+      "fetchedAt": "2026-12-18T02:06:55.009Z",
+      "hash": "4e069a22e5080749bd2883248481fd95fd10fe2ad07e0870c35653691e207205",
+      "title": "检测机构专题 - 中机车辆技术服务中心",
+      "items": [
+        {
+          "key": "src-f2b8382ea3aa",
+          "title": "汽车工业",
+          "url": "https://www.miit.gov.cn/jgsj/zbys/qcgy/index.html",
+          "contentHash": "a9ea7c14bfd6e43419347c0fffd14213618b7e2270c2d7c34a4b6e715c7b54b7"
+        }
+      ],
+      "excerpt": "汽车工业 智能制造 装备工业科普宣传 首页 > 工业和信息化部 > 机关司局 > 装备工业一司 > 汽车工业 装备工业一司 机构职责 办事指南 工作动态 文件发布 机械工业 汽车工业 智能制造 汽车工业 一图读懂强制性国",
+      "warning": "原入口 UND_ERR_SOCKET。备用范围为 工信部汽车工业公告，仅供跟踪行业政策，未取得原机构专题。汽车工业 智能制造 装备工业科普宣传 首页 > 工业和信息化部 > 机关司局 > 装备工业一司 > 汽车工业 装备工业一司 机构职责 办事指南 工作动态 文件发布 机械工业 汽车工业 智能制造 汽车工业 一图读懂强制性国",
+      "retrievalUrls": [
+        "https://www.miit.gov.cn/jgsj/zbys/qcgy/index.html"
+      ],
+      "coverage": "partial"
+    },
+    "src-6605743440c6": {
+      "sourceId": "src-6605743440c6",
+      "sourceUrl": "https://www.elegislation.gov.hk/hk/cap374F!en-sc?xpid=ID_1438403126612_001&INDEX_CS=N",
+      "fetchedAt": "2026-12-18T02:07:05.424Z",
+      "hash": "271932dbcffc754af2a76406fb37693d7bf773ff5a6df1c0449bf5426d4cf76d",
+      "title": "香港第374F章 《道路交通(安全装备)规例》 - Cap. 374F Road Traffic (Safety Equipment) Regulations",
+      "items": [
+        {
+          "key": "src-6605743440c6",
+          "title": "CAP 374F | HKLII",
+          "url": "https://www.hklii.hk/en/legis/reg/374F",
+          "contentHash": "c45d224a3939b75b3f95793b46caf0a57260f993d29b28ea208fdfbe30355ab4"
+        }
+      ],
+      "excerpt": "CAP 374F Latest Version Version Count",
+      "warning": "原入口 未取得有效正文。备用范围为 香港大学 HKLII 第 374F 章版本信息，未取得条文。CAP 374F Latest Version Version Count",
+      "retrievalUrls": [
+        "https://www.hklii.hk/en/legis/reg/374F"
+      ],
+      "coverage": "partial"
+    },
+    "src-393043c8755e": {
+      "sourceId": "src-393043c8755e",
+      "sourceUrl": "http://c-ahi.caeri.com.cn/download/detail?type=1",
+      "fetchedAt": "2026-12-18T02:07:08.636Z",
+      "hash": "27ac28d62b9ae6436fa51c1e8f1d747290d9fbd20f6c58bb6438b4481fe71438",
+      "title": "中国汽车健康指数",
+      "items": [
+        {
+          "key": "src-393043c8755e",
+          "title": "中国汽研汽车指数官网",
+          "url": "https://autoindex.org.cn/indexmarkjk/indexmark.html",
+          "contentHash": "12526941ff704914effeed9e4fde4b4c5d41d33eaa14d76025bfd3b05e9b8686"
+        }
+      ],
+      "excerpt": "中国汽研汽车指数官网 · 630 字符，0 个附件链接",
+      "warning": "原入口 UND_ERR_CONNECT_TIMEOUT。备用范围为 中国汽研汽车指数官网 C-AHI 健康指数专栏，未核实旧站全部附件。中国汽研汽车指数官网 · 630 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://autoindex.org.cn/indexmarkjk/indexmark.html"
+      ],
+      "coverage": "partial"
+    },
+    "src-144d608a9c70": {
+      "sourceId": "src-144d608a9c70",
+      "sourceUrl": "https://www.kncap.org/indexNew.jsp",
+      "fetchedAt": "2026-12-18T02:07:10.688Z",
+      "hash": "e70354fb4ecbbe455ba9c6fde8c9f0263f72c9b0ecac8d654a000c7b563d6904",
+      "title": "K-NCAP 韩国新车评价规程官网",
+      "items": [
+        {
+          "key": "src-144d608a9c70",
+          "title": "KNCAP",
+          "url": "https://www.kncap.org/ncs/common/forward?pageUrl=mobile",
+          "contentHash": "f61f26b1de0332ba80e2eef79f351e6a8b093588d2eaea0e71b7c6e1d945bd1e"
+        }
+      ],
+      "excerpt": "KNCAP 메뉴 자동차안전도평가소개 안전도 평가결과 안전도 평가방법 알림/홍보 고시 및 기술규정 print 2026년 자동차안전도평가 결과 공개 토요타 RAV4 PHEV 2026년 자동차안전도평가",
+      "warning": "原入口 未取得有效正文。备用范围为 韩国 KNCAP 官方移动版评价结果与公告首页。KNCAP 메뉴 자동차안전도평가소개 안전도 평가결과 안전도 평가방법 알림/홍보 고시 및 기술규정 print 2026년 자동차안전도평가 결과 공개 토요타 RAV4 PHEV 2026년 자동차안전도평가 ",
+      "retrievalUrls": [
+        "https://www.kncap.org/ncs/common/forward?pageUrl=mobile"
+      ],
+      "coverage": "partial"
     }
   },
-  "scopeSnapshots": {}
+  "scopeSnapshots": {
+    "src-998c7255b8ff:12c61c9e746fc4ce": {
+      "sourceId": "src-998c7255b8ff",
+      "sourceUrl": "https://www.nhtsa.gov/laws-regulations/fmvss",
+      "fetchedAt": "2026-12-17T08:42:50.437Z",
+      "hash": "65328bb91bdbdf47a7178c90b6ee6cf92d465c36e69352a3047e7ed0beffa77e",
+      "title": "Regulations | NHTSA",
+      "items": [
+        {
+          "key": "govinfo:571.1",
+          "title": "571.1 Scope.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.1",
+          "contentHash": "11cf7fea4cc3ff5a25b63a4d",
+          "summary": "§ 571.1 Scope. This part contains the Federal Motor Vehicle Safety Standards for motor vehicles and motor vehicle equipment established under section 103 of the National Traffic and Motor Vehicle Safety Act of 1966 (80 Stat. 718). [33 FR 19703, Dec. 25, 1968. Redesignated at 35 FR 5118, Mar. 26, 1970]"
+        },
+        {
+          "key": "govinfo:571.3",
+          "title": "571.3 Definitions.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.3",
+          "contentHash": "23d8b23f9b3d964164e59de6",
+          "summary": "§ 571.3 Definitions. (a) Statutory definitions. All terms defined in section 102 of the Act are used in their statutory meaning. (b) Other definitions. As used in this chapter— Act means the National Traffic and Motor Vehicle Safety Act of 1966 (80 Stat. 718). Approved, unless used with reference to another person, means approved by the Secretary. Boat trailer means a trailer designed with cradle-type mountings to tr"
+        },
+        {
+          "key": "govinfo:571.4",
+          "title": "571.4 Explanation of usage.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.4",
+          "contentHash": "56d6fef91972611b2c409336",
+          "summary": "§ 571.4 Explanation of usage. The word any, used in connection with a range of values or set of items in the requirements, conditions, and procedures of the standards or regulations in this chapter, means generally the totality of the items or values, any one of which may be selected by the Administration for testing, except where clearly specified otherwise. Examples: “The vehicle shall meet the requirements of S4.1"
+        },
+        {
+          "key": "govinfo:571.5",
+          "title": "571.5 Matter incorporated by reference.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.5",
+          "contentHash": "a9bb4575aa4e3062958946ea",
+          "summary": "§ 571.5 Matter incorporated by reference. (a) Certain material is incorporated by reference into this part with the approval of the Director of the Federal Register in accordance with 5 U.S.C. 552(a) and 1 CFR part 51. To enforce any edition other than that specified in this section, the National Highway Traffic Safety Administration (NHTSA) must publish a document in the Federal Register and the material must be ava"
+        },
+        {
+          "key": "govinfo:571.7",
+          "title": "571.7 Applicability.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.7",
+          "contentHash": "658fca116da09f2b976ee65f",
+          "summary": "§ 571.7 Applicability. (a) General. Except as provided in paragraphs (c) and (d) of this section, each standard set forth in subpart B of this part applies according to its terms to all motor vehicles or items of motor vehicle equipment the manufacture of which is completed on or after the effective date of the standard. (b) [Reserved] (c) Military vehicles. No standard applies to a vehicle or item of equipment manuf"
+        },
+        {
+          "key": "govinfo:571.8",
+          "title": "571.8 Effective date.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.8",
+          "contentHash": "88c939e398c6c2423c87ce5f",
+          "summary": "§ 571.8 Effective date. (a) Firefighting vehicles. Notwithstanding the effective date provisions of the motor vehicle safety standards in this part, the effective date of any standard or amendment of a standard issued after September 1, 1971, to which firefighting vehicles must conform shall be, with respect to such vehicles, either 2 years after the date on which such standard or amendment is published in the rules "
+        },
+        {
+          "key": "govinfo:571.9",
+          "title": "571.9 Separability.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.9",
+          "contentHash": "1fdb2cd92ffb0e5386ce1048",
+          "summary": "§ 571.9 Separability. If any standard established in this part or its application to any person or circumstance is held invalid, the remainder of the part and the application of that standard to other persons or circumstances is not affected thereby. [33 FR 19705, Dec. 25, 1968. Redesignated at 35 FR 5118, Mar. 26, 1970]"
+        },
+        {
+          "key": "govinfo:571.10",
+          "title": "571.10 Designation of seating positions.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.10",
+          "contentHash": "60199e179789a9b098d1a9ce",
+          "summary": "§ 571.10 Designation of seating positions. (a) Application. This section applies to passenger cars, trucks, multipurpose passenger vehicles, and buses manufactured on or after September 1, 2010. However, paragraph (b) of this section does not apply to trucks and multipurpose passenger vehicles with a gross vehicle weight rating greater than 10,000 lbs, school buses, police vehicles as defined in S7 of Standard No. 20"
+        },
+        {
+          "key": "govinfo:571.101",
+          "title": "571.101 Standard No. 101; Controls and displays.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.101",
+          "contentHash": "564941d90abc3083a373394d",
+          "summary": "§ 571.101 Standard No. 101; Controls and displays. S1. Scope. This standard specifies performance requirements for location, identification, color, and illumination of motor vehicle controls, telltales and indicators. S2. Purpose. The purpose of this standard is to ensure the accessibility, visibility and recognition of motor vehicle controls, telltales and indicators, and to facilitate the proper selection of contro"
+        },
+        {
+          "key": "govinfo:571.102",
+          "title": "571.102 Standard No. 102; Transmission shift position sequence, starter interlock, and transmission braking effect.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.102",
+          "contentHash": "b81b0fb5520adcc251f527d9",
+          "summary": "§ 571.102 Standard No. 102; Transmission shift position sequence, starter interlock, and transmission braking effect. S1. Purpose and scope. This standard specifies the requirements for the transmission shift position sequence, a starter interlock, and for a braking effect of automatic transmissions, to reduce the likelihood of shifting errors, to prevent starter engagement by the driver when the transmission is in a"
+        },
+        {
+          "key": "govinfo:571.103",
+          "title": "571.103 Standard No. 103; Windshield defrosting and defogging systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.103",
+          "contentHash": "1c07cb23ea64d1c81cea5528",
+          "summary": "§ 571.103 Standard No. 103; Windshield defrosting and defogging systems. S1. Scope. This standard specifies requirements for windshield defrosting and defogging systems. S2. Application. This standard applies to passenger cars, multipurpose passenger vehicles, trucks, and buses. S3. Definitions. Road load means the power output required to move a given motor vehicle at curb weight plus 180 kilograms on level, clean, "
+        },
+        {
+          "key": "govinfo:571.104",
+          "title": "571.104 Standard No. 104; Windshield wiping and washing systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.104",
+          "contentHash": "f75328789a2d3a4eb549327e",
+          "summary": "§ 571.104 Standard No. 104; Windshield wiping and washing systems. S1. Scope. This standard specifies requirements for windshield wiping and washing systems. S2. Application. This standard applies to passenger cars, multipurpose passenger vehicles, trucks, and buses. S3. Definitions. The term seating reference point is substituted for the terms manikin H point, manikin H point with seat in rearmost position and H poi"
+        },
+        {
+          "key": "govinfo:571.105",
+          "title": "571.105 Standard No. 105; Hydraulic and electric brake systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.105",
+          "contentHash": "4deb286ad7e120bef2557660",
+          "summary": "§ 571.105 Standard No. 105; Hydraulic and electric brake systems. S1. Scope. This standard specifies requirements for hydraulic and electric service brake systems, and associated parking brake systems. S2. Purpose. The purpose of this standard is to insure safe braking performance under normal and emergency conditions. S3. Application. This standard applies to multi-purpose passenger vehicles, trucks, and buses with "
+        },
+        {
+          "key": "govinfo:571.106",
+          "title": "571.106 Standard No. 106; Brake hoses.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.106",
+          "contentHash": "d661eeaf0eb597d04888c82f",
+          "summary": "§ 571.106 Standard No. 106; Brake hoses. S1. Scope. This standard specifies labeling and performance requirements for motor vehicle brake hose, brake hose assemblies, and brake hose end fittings. S2. Purpose. The purpose of this standard is to reduce deaths and injuries occurring as a result of brake system failure from pressure or vacuum loss due to hose or hose assembly rupture. S3. Application. This standard appli"
+        },
+        {
+          "key": "govinfo:571.107",
+          "title": "571.107",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.107",
+          "contentHash": "8bc6fd670b2e22b6a8cc8015",
+          "summary": "§ 571.107 [Reserved]"
+        },
+        {
+          "key": "govinfo:571.108",
+          "title": "571.108 Standard No. 108; Lamps, reflective devices, and associated equipment.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.108",
+          "contentHash": "1fcac56ba408f2ea295fb0f3",
+          "summary": "§ 571.108 Standard No. 108; Lamps, reflective devices, and associated equipment. S1 Scope. This standard specifies requirements for original and replacement lamps, reflective devices, and associated equipment. S2 Purpose. The purpose of this standard is to reduce traffic accidents and deaths and injuries resulting from traffic accidents, by providing adequate illumination of the roadway, and by enhancing the conspicu"
+        },
+        {
+          "key": "govinfo:571.109",
+          "title": "571.109 Standard No. 109; New pneumatic tires for vehicles manufactured from 1949 to 1975, bias ply tires, and T-type spare tires.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.109",
+          "contentHash": "0c5d5ebe8c9790ad487d8eda",
+          "summary": "§ 571.109 Standard No. 109; New pneumatic tires for vehicles manufactured from 1949 to 1975, bias ply tires, and T-type spare tires. S1. Scope. This standard specifies tire dimensions and laboratory test requirements for bead unseating resistance, strength, endurance, and high speed performance; defines tire load ratings; and specifies labeling requirements for passenger car tires. S2. Application. This standard appl"
+        },
+        {
+          "key": "govinfo:571.110",
+          "title": "571.110 Tire selection and rims and motor home/recreation vehicle trailer load carrying capacity information for motor vehicles with a GVWR of 4,536 kilograms (10,000 pounds) or less.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.110",
+          "contentHash": "35ce2b0140ffe59b0ca850fc",
+          "summary": "§ 571.110 Tire selection and rims and motor home/recreation vehicle trailer load carrying capacity information for motor vehicles with a GVWR of 4,536 kilograms (10,000 pounds) or less. S1. Purpose and scope. This standard specifies requirements for tire selection to prevent tire overloading and for motor home/recreation vehicle trailer load carrying capacity information. S2. Application. This standard applies to mot"
+        },
+        {
+          "key": "govinfo:571.111",
+          "title": "571.111 Standard No. 111; Rear visibility.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.111",
+          "contentHash": "0ce85c49a438ed5adef4f9a5",
+          "summary": "§ 571.111 Standard No. 111; Rear visibility. S1. Scope. This standard specifies requirements for rear visibility devices and systems. S2. Purpose. The purpose of this standard is to reduce the number of deaths and injuries that occur when the driver of a motor vehicle does not have a clear and reasonably unobstructed view to the rear. S3. Application. This standard applies to passenger cars, multipurpose passenger ve"
+        },
+        {
+          "key": "govinfo:571.112",
+          "title": "571.112",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.112",
+          "contentHash": "12a418aabecd3062bd22df17",
+          "summary": "§ 571.112 [Reserved]"
+        },
+        {
+          "key": "govinfo:571.113",
+          "title": "571.113 Standard No. 113; Hood latch system.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.113",
+          "contentHash": "b3a7221ea5f6b148ac88d520",
+          "summary": "§ 571.113 Standard No. 113; Hood latch system. S1. Purpose and scope. This standard establishes the requirement for providing a hood latch system or hood latch systems. S2. Application. This standard applies to passenger cars, multipurpose passenger vehicles, trucks, and buses. S3. Definitions. Hood means any exterior movable body panel forward of the windshield that is used to cover an engine, luggage, storage, or b"
+        },
+        {
+          "key": "govinfo:571.114",
+          "title": "571.114 Standard No. 114; Theft protection and rollaway prevention.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.114",
+          "contentHash": "6f66f7203b24310eb65696c2",
+          "summary": "§ 571.114 Standard No. 114; Theft protection and rollaway prevention. S1. Scope. This standard specifies vehicle performance requirements intended to reduce the incidence of crashes resulting from theft and accidental rollaway of motor vehicles. S2. Purpose. The purpose of this standard is to decrease the likelihood that a vehicle is stolen, or accidentally set in motion. S3. Application. This standard applies to all"
+        },
+        {
+          "key": "govinfo:571.115",
+          "title": "571.115",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.115",
+          "contentHash": "cce1f501b6a66f4ddd4a9337",
+          "summary": "§ 571.115 [Reserved]"
+        },
+        {
+          "key": "govinfo:571.116",
+          "title": "571.116 Standard No. 116; Motor vehicle brake fluids.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.116",
+          "contentHash": "29bfb763c330e3799a1f33ea",
+          "summary": "§ 571.116 Standard No. 116; Motor vehicle brake fluids. S1. Scope. This standard specifies requirements for fluids for use in hydraulic brake systems of motor vehicles, containers for these fluids, and labeling of the containers. S2. Purpose. The purpose of this standard is to reduce failures in the hydraulic braking systems of motor vehicles which may occur because of the manufacture or use of improper or contaminat"
+        },
+        {
+          "key": "govinfo:571.117",
+          "title": "571.117 Standard No. 117; Retreaded pneumatic tires.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.117",
+          "contentHash": "1776d6f5d63aded86036ea5a",
+          "summary": "§ 571.117 Standard No. 117; Retreaded pneumatic tires. S1. Scope. This standard specifies performance, labeling, and certification requirements for retreaded pneumatic passenger car tires. S2. Purpose. The purpose of this standard is to require retreaded pneumatic passenger car tires to meet safety criteria similar to those for new pneumatic passenger car tires. S3. Application. This standard applies to retreaded pne"
+        },
+        {
+          "key": "govinfo:571.118",
+          "title": "571.118 Standard No. 118; Power-operated window, partition, and roof panel systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.118",
+          "contentHash": "b56c168179a5731108c06df1",
+          "summary": "§ 571.118 Standard No. 118; Power-operated window, partition, and roof panel systems. S1. Purpose and scope. This standard specifies requirements for power operated window, partition, and roof panel systems to minimize the likelihood of death or injury from their accidental operation. S2. Application. This standard applies to passenger cars, multipurpose passenger vehicles, and trucks with a gross vehicle weight rati"
+        },
+        {
+          "key": "govinfo:571.119",
+          "title": "571.119 Standard No. 119; New pneumatic tires for motor vehicles with a GVWR of more than 4,536 kilograms (10,000 pounds), specialty tires, and tires for motorcycles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.119",
+          "contentHash": "36ca59ebfc72f2b45d6c3927",
+          "summary": "§ 571.119 Standard No. 119; New pneumatic tires for motor vehicles with a GVWR of more than 4,536 kilograms (10,000 pounds), specialty tires, and tires for motorcycles. S1. Scope. This standard establishes performance and marking requirements for tires for use on motor vehicles with a GVWR of more than 4,536 kilograms (10,000 pounds), specialty tires, and tires for motorcycles. S2. Purpose. The purpose of this standa"
+        },
+        {
+          "key": "govinfo:571.120",
+          "title": "571.120 Tire selection and rims and motor home/recreation vehicle trailer load carrying capacity information for motor vehicles with a GVWR of more than 4,536 kilograms (10,000 pounds).",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.120",
+          "contentHash": "121df137304bbf2db5048377",
+          "summary": "§ 571.120 Tire selection and rims and motor home/recreation vehicle trailer load carrying capacity information for motor vehicles with a GVWR of more than 4,536 kilograms (10,000 pounds). S1. Scope. This standard specifies tire and rim selection requirements, rim marking requirements and motor home/recreation vehicle trailer load carrying capacity information. S2. Purpose. The purpose of this standard is to provide s"
+        },
+        {
+          "key": "govinfo:571.121",
+          "title": "571.121 Standard No. 121; Air brake systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.121",
+          "contentHash": "73578a102a4f4711fc9caec3",
+          "summary": "§ 571.121 Standard No. 121; Air brake systems. S1. Scope. This standard establishes performance and equipment requirements for braking systems on vehicles equipped with air brake systems. S2. Purpose. The purpose of this standard is to insure safe braking performance under normal and emergency conditions. S3. Application. This standard applies to trucks, buses, and trailers equipped with air brake systems. However, i"
+        },
+        {
+          "key": "govinfo:571.122",
+          "title": "571.122 Standard No. 122; Motorcycle brake systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.122",
+          "contentHash": "177b5fac13b54a2b4eae00db",
+          "summary": "§ 571.122 Standard No. 122; Motorcycle brake systems. S1. Scope. This standard specifies requirements for motorcycle service brake systems and, where applicable, associated parking brake systems. S2. Purpose. The purpose of the standard is to ensure safe motorcycle braking performance under normal and emergency riding conditions. S3. Application. This standard applies to category 3-1 motorcycles, category 3-2 motorcy"
+        },
+        {
+          "key": "govinfo:571.122a",
+          "title": "571.122a Standard No. 122; Motorcycle brake systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.122a",
+          "contentHash": "b258e79e50e45daf62077120",
+          "summary": "§ 571.122a Standard No. 122; Motorcycle brake systems. S1. Scope. This standard specifies performance requirements for motorcycle brake systems. S2. Purpose. The purpose of the standard is to insure safe motorcycle braking performance under normal and emergency conditions. S3. Application. This standard applies to motorcycles. However, this standard does not apply to motorcycles certified to comply with § 571.122. S4"
+        },
+        {
+          "key": "govinfo:571.123",
+          "title": "571.123 Standard No. 123; Motorcycle controls and displays.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.123",
+          "contentHash": "062f8ca9fbb9a3c5cec8568d",
+          "summary": "§ 571.123 Standard No. 123; Motorcycle controls and displays. S1. Scope. This standard specifies requirements for the location, operation, identification, and illumination of motorcycle controls and displays, and requirements for motorcycle stands and footrests. S2. Purpose. The purpose of this standard is to minimize accidents caused by operator error in responding to the motoring environment, by standardizing certa"
+        },
+        {
+          "key": "govinfo:571.124",
+          "title": "571.124 Standard No. 124; Accelerator control systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.124",
+          "contentHash": "fc5b115ae9939b533cda0c29",
+          "summary": "§ 571.124 Standard No. 124; Accelerator control systems. S1. Scope. This standard establishes requirements for the return of a vehicle's throttle to the idle position when the driver removes the actuating force from the accelerator control, or in the event of a severance or disconnection in the accelerator control system. S2. Purpose. The purpose of this standard is to reduce deaths and injuries resulting from engine"
+        },
+        {
+          "key": "govinfo:571.125",
+          "title": "571.125 Standard No. 125; Warning devices.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.125",
+          "contentHash": "2f8cd36b1da241fa1a11c102",
+          "summary": "§ 571.125 Standard No. 125; Warning devices. S1. Scope. This standard establishes requirements for devices, without self-contained energy sources, that are designed to be carried in motor vehicles and used to warn approaching traffic of the presence of a stopped vehicle, except for devices designed to be permanently affixed to the vehicle. S2. Purpose. The purpose of this standard is to reduce deaths and injuries due"
+        },
+        {
+          "key": "govinfo:571.126",
+          "title": "571.126 Standard No. 126; Electronic stability control systems for light vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.126",
+          "contentHash": "0fdd741d54bbc508c9157d00",
+          "summary": "§ 571.126 Standard No. 126; Electronic stability control systems for light vehicles. S1. Scope. This standard establishes performance and equipment requirements for electronic stability control (ESC) systems. S2. Purpose. The purpose of this standard is to reduce the number of deaths and injuries that result from crashes in which the driver loses directional control of the vehicle, including those resulting in vehicl"
+        },
+        {
+          "key": "govinfo:571.127",
+          "title": "571.127 Standard No. 127; Automatic emergency braking systems for light vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.127",
+          "contentHash": "c882786bb9b80b605e7d1c5a",
+          "summary": "§ 571.127 Standard No. 127; Automatic emergency braking systems for light vehicles. S1. Scope. This standard establishes performance requirements for automatic emergency braking (AEB) systems for light vehicles. S2. Purpose. The purpose of this standard is to reduce the number of deaths and injuries that result from crashes in which drivers do not apply the brakes or fail to apply sufficient braking power to avoid or"
+        },
+        {
+          "key": "govinfo:571.128",
+          "title": "571.128",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.128",
+          "contentHash": "ae643ddf02c15d9463b805a4",
+          "summary": "§ 571.128 [Reserved]"
+        },
+        {
+          "key": "govinfo:571.129",
+          "title": "571.129 Standard No. 129; New non-pneumatic tires for passenger cars.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.129",
+          "contentHash": "e8f9fd888c2c83c8159ff055",
+          "summary": "§ 571.129 Standard No. 129; New non-pneumatic tires for passenger cars. S1 Scope. This standard specifies tire dimensions and laboratory test requirements for lateral strength, strength, endurance, and high speed performance; defines the tire load rating; and specifies labeling requirements for non-pneumatic spare tires. S2 Application. This standard applies to new temporary spare non-pneumatic tires for use on passe"
+        },
+        {
+          "key": "govinfo:571.131",
+          "title": "571.131 Standard No. 131; School bus pedestrian safety devices.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.131",
+          "contentHash": "60ca3a1e2501cb84a309cc33",
+          "summary": "§ 571.131 Standard No. 131; School bus pedestrian safety devices. S1. Scope. This standard establishes requirements for devices that can be installed on school buses to improve the safety of pedestrians in the vicinity of stopped school buses. S2. Purpose. The purpose of this standard is to reduce deaths and injuries by minimizing the likelihood of vehicles passing a stopped school bus and striking pedestrians in the"
+        },
+        {
+          "key": "govinfo:571.135",
+          "title": "571.135 Standard No. 135; Light vehicle brake systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.135",
+          "contentHash": "49947a371dc2ce0f6e782389",
+          "summary": "§ 571.135 Standard No. 135; Light vehicle brake systems. S1. Scope. This standard specifies requirements for service brake and associated parking brake systems. S2. Purpose. The purpose of this standard is to ensure safe braking performance under normal and emergency driving conditions. S3. Application. This standard applies to passenger cars manufactured on or after September 1, 2000 and to multi-purpose passenger v"
+        },
+        {
+          "key": "govinfo:571.136",
+          "title": "571.136 Standard No. 136; Electronic stability control systems for heavy vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.136",
+          "contentHash": "aec8341510ecb6ad46b5f2b6",
+          "summary": "§ 571.136 Standard No. 136; Electronic stability control systems for heavy vehicles. S1 Scope. This standard establishes performance and equipment requirements for electronic stability control (ESC) systems on heavy vehicles. S2 Purpose. The purpose of this standard is to reduce crashes caused by rollover or by directional loss-of-control. S3 Application. This standard applies to the following vehicles: S3.1 Truck tr"
+        },
+        {
+          "key": "govinfo:571.138",
+          "title": "571.138 Standard No. 138; Tire pressure monitoring systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.138",
+          "contentHash": "c566c05d435f0a156f6f70d2",
+          "summary": "§ 571.138 Standard No. 138; Tire pressure monitoring systems. S1 Purpose and scope. This standard specifies performance requirements for tire pressure monitoring systems (TPMSs) to warn drivers of significant under-inflation of tires and the resulting safety problems. S2 Application. This standard applies to passenger cars, multipurpose passenger vehicles, trucks, and buses that have a gross vehicle weight rating of "
+        },
+        {
+          "key": "govinfo:571.139",
+          "title": "571.139 Standard No. 139; New pneumatic radial tires for light vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.139",
+          "contentHash": "9e4cd20670c74016db86517b",
+          "summary": "§ 571.139 Standard No. 139; New pneumatic radial tires for light vehicles. S1. Scope and purpose. This standard specifies tire dimensions, test requirements, labeling requirements, and defines tire load ratings. S2 Application. This standard applies to new pneumatic radial tires for use on motor vehicles (other than motorcycles and low speed vehicles) that have a gross vehicle weight rating (GVWR) of 10,000 pounds or"
+        },
+        {
+          "key": "govinfo:571.141",
+          "title": "571.141 Standard No. 141; Minimum Sound Requirements for Hybrid and Electric Vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.141",
+          "contentHash": "296ba815b34043789a4c2c3f",
+          "summary": "§ 571.141 Standard No. 141; Minimum Sound Requirements for Hybrid and Electric Vehicles. S1. Scope. This standard establishes performance requirements for pedestrian alert sounds for motor vehicles. S2. Purpose. The purpose of this standard is to reduce the number of injuries that result from electric and hybrid vehicle crashes with pedestrians by providing a sound level and sound characteristics necessary for these "
+        },
+        {
+          "key": "govinfo:571.201",
+          "title": "571.201 Standard No. 201; Occupant protection in interior impact.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.201",
+          "contentHash": "91dadca7d05c14623203258b",
+          "summary": "§ 571.201 Standard No. 201; Occupant protection in interior impact. S1. Purpose and scope. This standard specifies requirements to afford impact protection for occupants. S2. Application. This standard applies to passenger cars and to multipurpose passenger vehicles, trucks designed to carry at least one person, and buses with a GVWR of 4,536 kilograms or less, except that the requirements of S6 do not apply to buses"
+        },
+        {
+          "key": "govinfo:571.202",
+          "title": "571.202 Standard No. 202; Head restraints; Applicable at the manufacturers option until September 1, 2009.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.202",
+          "contentHash": "6a7ac2c1e21759d26996d951",
+          "summary": "§ 571.202 Standard No. 202; Head restraints; Applicable at the manufacturers option until September 1, 2009. S1. Purpose and scope. This standard specifies requirements for head restraints to reduce the frequency and severity of neck injury in rear-end and other collisions. S2. Application. This standard applies to passenger cars, and to multipurpose passenger vehicles, trucks and buses with a GVWR of 4,536 kg or les"
+        },
+        {
+          "key": "govinfo:571.202a",
+          "title": "571.202a Standard No. 202a; Head restraints; Mandatory applicability begins on September 1, 2009.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.202a",
+          "contentHash": "8849c770e846ff7a787ec979",
+          "summary": "§ 571.202a Standard No. 202a; Head restraints; Mandatory applicability begins on September 1, 2009. S1. Purpose and scope. This standard specifies requirements for head restraints to reduce the frequency and severity of neck injury in rear-end and other collisions. S2 Application. This standard applies to passenger cars, and to multipurpose passenger vehicles, trucks and buses with a GVWR of 4,536 kg or less, manufac"
+        },
+        {
+          "key": "govinfo:571.203",
+          "title": "571.203 Standard No. 203; Impact protection for the driver from the steering control system.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.203",
+          "contentHash": "fd50cc023cc19eedb718565b",
+          "summary": "§ 571.203 Standard No. 203; Impact protection for the driver from the steering control system. S1. Purpose and scope. This standard specifies requirements for steering control systems that will minimize chest, neck, and facial injuries to the driver as a result of impact. S2. Application. This standard applies to passenger cars and to multipurpose passenger vehicles, trucks and buses with a gross vehicle weight ratin"
+        },
+        {
+          "key": "govinfo:571.204",
+          "title": "571.204 Standard No. 204; Steering control rearward displacement.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.204",
+          "contentHash": "e252dfac80b5d22b3c0c51bc",
+          "summary": "§ 571.204 Standard No. 204; Steering control rearward displacement. S1. Purpose and scope. This standard specifies requirements limiting the rearward displacement of the steering control into the passenger compartment to reduce the likelihood of chest, neck, or head injury. S2. Application. This standard applies to passenger cars and to multipurpose passenger vehicles, trucks, and buses. However, it does not apply to"
+        },
+        {
+          "key": "govinfo:571.205",
+          "title": "571.205 Standard No. 205, Glazing materials.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.205",
+          "contentHash": "98445c3ed0072a02c4a0c2e9",
+          "summary": "§ 571.205 Standard No. 205, Glazing materials. S1. Scope. This standard specifies requirements for glazing materials for use in motor vehicles and motor vehicle equipment. S2. Purpose. The purpose of this standard is to reduce injuries resulting from impact to glazing surfaces, to ensure a necessary degree of transparency in motor vehicle windows for driver visibility, and to minimize the possibility of occupants bei"
+        },
+        {
+          "key": "govinfo:571.205(a)",
+          "title": "571.205(a) Glazing equipment manufactured before September 1, 2006 and glazing materials used in vehicles manufactured before November 1, 2006.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.205(a)",
+          "contentHash": "ea861323df133ceb3cbe5ac9",
+          "summary": "§ 571.205(a) Glazing equipment manufactured before September 1, 2006 and glazing materials used in vehicles manufactured before November 1, 2006. S1. Scope. This standard specifies requirements for glazing equipment manufactured before September 1, 2006 for use in motor vehicles and motor vehicle equipment, and specifies requirements for motor vehicles manufactured before November 1, 2006 and for replacement glazing "
+        },
+        {
+          "key": "govinfo:571.206",
+          "title": "571.206 Standard No. 206; Door locks and door retention components.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.206",
+          "contentHash": "f05e9ca4cdbbcbeab3550cde",
+          "summary": "§ 571.206 Standard No. 206; Door locks and door retention components. S1. Scope and Purpose. This standard specifies requirements for vehicle door locks and door retention components, including latches, hinges, and other supporting means, to minimize the likelihood of occupants being ejected from a vehicle as a result of impact. S2. Application. This standard applies to passenger cars, multipurpose passenger vehicles"
+        },
+        {
+          "key": "govinfo:571.207",
+          "title": "571.207 Standard No. 207; Seating systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.207",
+          "contentHash": "95fa893e2712882e08e7c58d",
+          "summary": "§ 571.207 Standard No. 207; Seating systems. S1. Purpose and scope. This standard establishes requirements for seats, their attachment assemblies, and their installation to minimize the possibility of their failure by forces acting on them as a result of vehicle impact. S2. Application. This standard applies to passenger cars, multipurpose passenger vehicles, trucks designed to carry at least one person, and buses. S"
+        },
+        {
+          "key": "govinfo:571.208",
+          "title": "571.208 Standard No. 208; Occupant crash protection.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.208",
+          "contentHash": "5a6d6cc9d6d258d969ec6db4",
+          "summary": "§ 571.208 Standard No. 208; Occupant crash protection. S1. Scope. This standard specifies performance requirements for the protection of vehicle occupants in crashes. S2. Purpose. The purpose of this standard is to reduce the number of deaths of vehicle occupants, and the severity of injuries, by specifying vehicle crashworthiness requirements in terms of forces and accelerations measured on anthropomorphic dummies i"
+        },
+        {
+          "key": "govinfo:571.209",
+          "title": "571.209 Standard No. 209; Seat belt assemblies.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.209",
+          "contentHash": "90bf577868e5f2bcc8a0f65f",
+          "summary": "§ 571.209 Standard No. 209; Seat belt assemblies. S1. Purpose and scope. This standard specifies requirements for seat belt assemblies. S2. Application. This standard applies to seat belt assemblies for use in passenger cars, multipurpose passenger vehicles, trucks, and buses. S3. Definitions. Adjustment hardware means any or all hardware designed for adjusting the size of a seat belt assembly to fit the user, includ"
+        },
+        {
+          "key": "govinfo:571.210",
+          "title": "571.210 Standard No. 210; Seat belt assembly anchorages.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.210",
+          "contentHash": "bdd5344fc2dc94f4f518f84b",
+          "summary": "§ 571.210 Standard No. 210; Seat belt assembly anchorages. S1. Purpose and scope. This standard establishes requirements for seat belt assembly anchorages to insure their proper location for effective occupant restraint and to reduce the likelihood of their failure. S2. Application. This standard applies to passenger cars, multipurpose passenger vehicles, trucks, buses, and school buses. S3. Definitions. Actuator mea"
+        },
+        {
+          "key": "govinfo:571.211",
+          "title": "571.211",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.211",
+          "contentHash": "2735ddf88a84a409a2c9a38c",
+          "summary": "§ 571.211 [Reserved]"
+        },
+        {
+          "key": "govinfo:571.212",
+          "title": "571.212 Standard No. 212; Windshield mounting.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.212",
+          "contentHash": "dbd58f04d4ff1f5c13abc316",
+          "summary": "§ 571.212 Standard No. 212; Windshield mounting. S1. Scope. This standard establishes windshield retention requirements for motor vehicles during crashes. S2. Purpose. The purpose of this standard is to reduce crash injuries and fatalities by providing for retention of the vehicle windshield during a crash, thereby utilizing fully the penetration-resistance and injury-avoidance properties of the windshield glazing ma"
+        },
+        {
+          "key": "govinfo:571.213",
+          "title": "571.213 Child restraint systems; Applicable unless a vehicle or child restraint system is certified to § 571.213b.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.213",
+          "contentHash": "35395d6183517f42e8cf9eb3",
+          "summary": "§ 571.213 Child restraint systems; Applicable unless a vehicle or child restraint system is certified to § 571.213b. S1. Scope. This standard specifies requirements for child restraint systems used in motor vehicles and aircraft. S2. Purpose. The purpose of this standard is to reduce the number of children killed or injured in motor vehicle crashes and in aircraft. S3. Application. This standard applies to passenger "
+        },
+        {
+          "key": "govinfo:571.213a",
+          "title": "571.213a Standard No. 213a; Child restraint systems—side impact protection.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.213a",
+          "contentHash": "9dc5b445cc98337f2133a0e8",
+          "summary": "§ 571.213a Standard No. 213a; Child restraint systems—side impact protection. S1. Scope. This standard specifies side impact protection requirements for child restraint systems recommended for children in a weight range that includes weights up to 18 kilograms (40 pounds) or by children in a height range that includes heights up to 1100 millimeters (43 inches). S2. Purpose. The purpose of this standard is to reduce t"
+        },
+        {
+          "key": "govinfo:571.213b",
+          "title": "571.213b Standard No. 213b; Child restraint systems; Mandatory applicability beginning December 5, 2026.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.213b",
+          "contentHash": "df83d9c0001a4fde98b30a10",
+          "summary": "§ 571.213b Standard No. 213b; Child restraint systems; Mandatory applicability beginning December 5, 2026. S1. Scope. This standard specifies requirements for child restraint systems used in motor vehicles and aircraft. S2. Purpose. The purpose of this standard is to reduce the number of children killed or injured in motor vehicle crashes and in aircraft. S3. Application. This standard applies to passenger cars, mult"
+        },
+        {
+          "key": "govinfo:571.214",
+          "title": "571.214 Standard No. 214; Side impact protection.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.214",
+          "contentHash": "f25b046a6e2b3124971028c9",
+          "summary": "§ 571.214 Standard No. 214; Side impact protection. S1 Scope and purpose. (a) Scope. This standard specifies performance requirements for protection of occupants in side impacts. (b) Purpose. The purpose of this standard is to reduce the risk of serious and fatal injury to occupants of passenger cars, multipurpose passenger vehicles, trucks and buses in side impacts by specifying strength requirements for side doors,"
+        },
+        {
+          "key": "govinfo:571.215",
+          "title": "571.215",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.215",
+          "contentHash": "9ef0c0b6c1bd8aad71e21ba4",
+          "summary": "§ 571.215 [Reserved]"
+        },
+        {
+          "key": "govinfo:571.216",
+          "title": "571.216 Standard No. 216; Roof crush resistance; Applicable unless a vehicle is certified to § 571.216a.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.216",
+          "contentHash": "ff81200221ed6f7d58478859",
+          "summary": "§ 571.216 Standard No. 216; Roof crush resistance; Applicable unless a vehicle is certified to § 571.216a. S1. Scope. This standard establishes strength requirements for the passenger compartment roof. S2. Purpose. The purpose of this standard is to reduce deaths and injuries due to the crushing of the roof into the occupant compartment in rollover crashes. S3. Application. (a) This standard applies to passenger cars"
+        },
+        {
+          "key": "govinfo:571.216a",
+          "title": "571.216a Standard No. 216a; Roof crush resistance; Upgraded standard.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.216a",
+          "contentHash": "51c3d6e81f02aab67e6f92c5",
+          "summary": "§ 571.216a Standard No. 216a; Roof crush resistance; Upgraded standard. S1. Scope. This standard establishes strength requirements for the passenger compartment roof. S2. Purpose. The purpose of this standard is to reduce deaths and injuries due to the crushing of the roof into the occupant compartment in rollover crashes. S3 Application and selection of compliance options. S3.1 Application. (a) This standard applies"
+        },
+        {
+          "key": "govinfo:571.217",
+          "title": "571.217 Standard No. 217; Bus emergency exits and window retention and release.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.217",
+          "contentHash": "eb7e72aeb708ba6e809d9600",
+          "summary": "§ 571.217 Standard No. 217; Bus emergency exits and window retention and release. S1. Scope. This standard establishes requirements for the retention of windows other than windshields in buses, and establishes operating forces, opening dimensions, and markings for bus emergency exits. S2. Purpose. The purpose of this standard is to minimize the likelihood of occupants being thrown from the bus and to provide a means "
+        },
+        {
+          "key": "govinfo:571.217a",
+          "title": "571.217a Standard No. 217a; Anti-ejection glazing for bus portals; Mandatory applicability beginning October 30, 2027.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.217a",
+          "contentHash": "92054055a01c4fe0922d3207",
+          "summary": "§ 571.217a Standard No. 217a; Anti-ejection glazing for bus portals; Mandatory applicability beginning October 30, 2027. S1. Scope. This standard establishes requirements to improve side and roof bus portals by way of glazing that is highly resistant to partial or complete occupant ejection in all types of crashes. S2. Purpose. The purpose of this standard is to reduce death and injuries resulting from complete and p"
+        },
+        {
+          "key": "govinfo:571.218",
+          "title": "571.218 Standard No. 218; Motorcycle helmets.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.218",
+          "contentHash": "ca11964b897ce82bba8cf8fb",
+          "summary": "§ 571.218 Standard No. 218; Motorcycle helmets. S1. Scope. This standard establishes minimum performance requirements for helmets designed for use by motorcyclists and other motor vehicle users. S2. Purpose. The purpose of this standard is to reduce deaths and injuries to motorcyclists and other motor vehicle users resulting from head impacts. S3. Application. This standard applies to all helmets designed for use by "
+        },
+        {
+          "key": "govinfo:571.219",
+          "title": "571.219 Standard No. 219; Windshield zone intrusion.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.219",
+          "contentHash": "24b7794f1ecb88b0f66716da",
+          "summary": "§ 571.219 Standard No. 219; Windshield zone intrusion. S1. Scope. This standard specifies limits for the displacement into the windshield area of motor vehicle components during a crash. S2. Purpose. The purpose of this standard is to reduce crash injuries and fatalities that result from occupants contacting vehicle components displaced near or through the windshield. S3. Application. This standard applies to passeng"
+        },
+        {
+          "key": "govinfo:571.220",
+          "title": "571.220 Standard No. 220; School bus rollover protection.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.220",
+          "contentHash": "9540353c23cf7f8929e4b145",
+          "summary": "§ 571.220 Standard No. 220; School bus rollover protection. S1. Scope. This standard establishes performance requirements for school bus rollover protection. S2. Purpose. The purpose of this standard is to reduce the number of deaths and the severity of injuries that result from failure of the school bus body structure to withstand forces encountered in rollover crashes. S3. Applicability. This standard applies to sc"
+        },
+        {
+          "key": "govinfo:571.221",
+          "title": "571.221 Standard No. 221; School bus body joint strength.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.221",
+          "contentHash": "0cf9cf6b359a5b9611971ee0",
+          "summary": "§ 571.221 Standard No. 221; School bus body joint strength. S1. Scope. This standard establishes requirements for the strength of the body panel joints in school bus bodies. S2. Purpose. The purpose of this standard is to reduce deaths and injuries resulting from the structural collapse of school bus bodies during crashes. S3. Application. This standard applies to school buses. S4. Definitions. Body component means a"
+        },
+        {
+          "key": "govinfo:571.222",
+          "title": "571.222 Standard No. 222; School bus passenger seating and crash protection.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.222",
+          "contentHash": "0d4df1ffe64e54c93afcff27",
+          "summary": "§ 571.222 Standard No. 222; School bus passenger seating and crash protection. S1. Scope. This standard establishes occupant protection requirements for school bus passenger seating and restraining barriers. S2. Purpose. The purpose of this standard is to reduce the number of deaths and the severity of injuries that result from the impact of school bus occupants against structures within the vehicle during crashes an"
+        },
+        {
+          "key": "govinfo:571.223",
+          "title": "571.223 Standard No. 223; Rear impact guards.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.223",
+          "contentHash": "1e9351b1c3accb2e59fac3d5",
+          "summary": "§ 571.223 Standard No. 223; Rear impact guards. S1. Scope. This standard specifies requirements for rear impact guards for trailers and semitrailers. S2. Purpose. The purpose of this standard is to reduce the number of deaths and serious injuries that occur when light duty vehicles collide with the rear end of trailers and semitrailers. S3. Application. This standard applies to rear impact guards for trailers and sem"
+        },
+        {
+          "key": "govinfo:571.224",
+          "title": "571.224 Standard No. 224; Rear impact protection.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.224",
+          "contentHash": "3fe42c0d59e46677b6be7cb3",
+          "summary": "§ 571.224 Standard No. 224; Rear impact protection. S1. Scope. This standard establishes requirements for the installation of rear impact guards on trailers and semitrailers with a gross vehicle weight rating (GVWR) of 4,536 kg or more. S2. Purpose. The purpose of this standard is to reduce the number of deaths and serious injuries occurring when light duty vehicles impact the rear of trailers and semitrailers with a"
+        },
+        {
+          "key": "govinfo:571.225",
+          "title": "571.225 Standard No. 225; Child restraint anchorage systems.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.225",
+          "contentHash": "46a7336bccd951c1e05f75d2",
+          "summary": "§ 571.225 Standard No. 225; Child restraint anchorage systems. S1. Purpose and scope. This standard establishes requirements for child restraint anchorage systems to ensure their proper location and strength for the effective securing of child restraints, to reduce the likelihood of the anchorage systems' failure, and to increase the likelihood that child restraints are properly secured and thus more fully achieve th"
+        },
+        {
+          "key": "govinfo:571.226",
+          "title": "571.226 Standard No. 226; Ejection Mitigation.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.226",
+          "contentHash": "77d7813b5d5720522a1cd57e",
+          "summary": "§ 571.226 Standard No. 226; Ejection Mitigation. S1. Purpose and Scope. This standard establishes requirements for ejection mitigation systems to reduce the likelihood of complete and partial ejections of vehicle occupants through side windows during rollovers or side impact events. S2. Application. This standard applies to passenger cars, and to multipurpose passenger vehicles, trucks designed to carry at least one "
+        },
+        {
+          "key": "govinfo:571.227",
+          "title": "571.227 Standard No. 227; Bus rollover structural integrity.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.227",
+          "contentHash": "b05f6088a536b974584ef7e3",
+          "summary": "§ 571.227 Standard No. 227; Bus rollover structural integrity. S1. Scope. This standard establishes performance requirements for bus rollover structural integrity. S2. Purpose. The purpose of this standard is to reduce death and injuries resulting from the structural collapse of the bus body structure in rollover crashes and from partial and complete ejections through emergency exits opening in such crashes. S3. Appl"
+        },
+        {
+          "key": "govinfo:571.301",
+          "title": "571.301 Standard No. 301; Fuel system integrity.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.301",
+          "contentHash": "9bb97811b73dc26db0712e34",
+          "summary": "§ 571.301 Standard No. 301; Fuel system integrity. S1. Scope. This standard specifies requirements for the integrity of motor vehicle fuel systems. S2. Purpose. The purpose of this standard is to reduce deaths and injuries occurring from fires that result from fuel spillage during and after motor vehicle crashes, and resulting from ingestion of fuels during siphoning. S3. Application. This standard applies to passeng"
+        },
+        {
+          "key": "govinfo:571.302",
+          "title": "571.302 Standard No. 302; Flammability of interior materials.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.302",
+          "contentHash": "366e78a1b828852e9f99af09",
+          "summary": "§ 571.302 Standard No. 302; Flammability of interior materials. S1. Scope. This standard specifies burn resistance requirements for materials used in the occupant compartments of motor vehicles. S2. Purpose. The purpose of this standard is to reduce the deaths and injuries to motor vehicle occupants caused by vehicle fires, especially those originating in the interior of the vehicle from sources such as matches or ci"
+        },
+        {
+          "key": "govinfo:571.303",
+          "title": "571.303 Standard No. 303; Fuel system integrity of compressed natural gas vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.303",
+          "contentHash": "0f4884fd894345e5101261c5",
+          "summary": "§ 571.303 Standard No. 303; Fuel system integrity of compressed natural gas vehicles. S1. Scope. This standard specifies requirements for the integrity of motor vehicle fuel systems using compressed natural gas (CNG), including the CNG fuel systems of bi-fuel, dedicated, and dual fuel CNG vehicles. S2. Purpose. The purpose of this standard is to reduce deaths and injuries occurring from fires that result from fuel le"
+        },
+        {
+          "key": "govinfo:571.304",
+          "title": "571.304 Standard No. 304; Compressed natural gas fuel container integrity.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.304",
+          "contentHash": "769aa4d9943420ec3836f047",
+          "summary": "§ 571.304 Standard No. 304; Compressed natural gas fuel container integrity. S1. Scope. This standard specifies requirements for the integrity of compressed natural gas (CNG), motor vehicle fuel containers. S2. Purpose. The purpose of this standard is to reduce deaths and injuries occurring from fires that result from fuel leakage during and after motor vehicle crashes. S3. Application. This standard applies to each "
+        },
+        {
+          "key": "govinfo:571.305",
+          "title": "571.305 Standard No. 305; electric-powered vehicles: electrolyte spillage and electrical shock protection; applicable unless a vehicle is certified to § 571.305a.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.305",
+          "contentHash": "b9eb21fb3505e017a0cea405",
+          "summary": "§ 571.305 Standard No. 305; electric-powered vehicles: electrolyte spillage and electrical shock protection; applicable unless a vehicle is certified to § 571.305a. S1. Scope. This standard specifies requirements for limitation of electrolyte spillage and retention of electric energy storage/conversion devices during and after a crash, and protection from harmful electric shock during and after a crash and during nor"
+        },
+        {
+          "key": "govinfo:571.305a",
+          "title": "571.305a Standard No. 305a; electric-powered vehicles: Electric powertrain integrity; mandatory applicability begins on September 1, 2027.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.305a",
+          "contentHash": "b75de8c59d66dc8d40fc0934",
+          "summary": "§ 571.305a Standard No. 305a; electric-powered vehicles: Electric powertrain integrity; mandatory applicability begins on September 1, 2027. S1. Scope. This standard specifies requirements for protection from harmful electric shock, fire, explosion, and gas venting during normal vehicle operation and during and after a crash. S2. Purpose. The purpose of this standard is to reduce deaths and injuries during normal veh"
+        },
+        {
+          "key": "govinfo:571.307",
+          "title": "571.307 Standard No. 307; Fuel system integrity of hydrogen vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.307",
+          "contentHash": "3eeff198c9eca619e7d083be",
+          "summary": "§ 571.307 Standard No. 307; Fuel system integrity of hydrogen vehicles. S1. Scope. This standard specifies requirements for the integrity of motor vehicle hydrogen fuel systems. S2. Purpose. The purpose of this standard is to reduce deaths and injuries occurring from fires that result from hydrogen fuel leakage during vehicle operation and after motor vehicle crashes. S3. Application. This standard applies to each mo"
+        },
+        {
+          "key": "govinfo:571.308",
+          "title": "571.308 Standard No. 308; Compressed hydrogen storage system integrity.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.308",
+          "contentHash": "401517caf48be3178f7570be",
+          "summary": "§ 571.308 Standard No. 308; Compressed hydrogen storage system integrity. S1. Scope. This standard specifies requirements for compressed hydrogen storage systems used in motor vehicles. S2. Purpose. The purpose of this standard is to reduce deaths and injuries occurring from fires that result from hydrogen fuel leakage during vehicle operation and to reduce deaths and injuries occurring from explosions resulting from"
+        },
+        {
+          "key": "govinfo:571.401",
+          "title": "571.401 Standard No. 401; Interior trunk release.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.401",
+          "contentHash": "757abf26711e8276f36b91ff",
+          "summary": "§ 571.401 Standard No. 401; Interior trunk release. S1. Purpose and scope. This standard establishes the requirement for providing a trunk release mechanism that makes it possible for a person trapped inside the trunk compartment of a passenger car to escape from the compartment. S2. Application. This standard applies to passenger cars that have a trunk compartment. This standard does not apply to passenger cars with"
+        },
+        {
+          "key": "govinfo:571.403",
+          "title": "571.403 Standard No. 403; Platform lift systems for motor vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.403",
+          "contentHash": "b723cd70a9b0e5dedda9b6c2",
+          "summary": "§ 571.403 Standard No. 403; Platform lift systems for motor vehicles. S1. Scope. This standard specifies requirements for platform lifts used to assist persons with limited mobility in entering or leaving a vehicle. S2. Purpose. The purpose of this standard is to prevent injuries and fatalities to passengers and bystanders during the operation of platform lifts installed in motor vehicles. S3 Application. This standa"
+        },
+        {
+          "key": "govinfo:571.404",
+          "title": "571.404 Standard No. 404; Platform lift installations in motor vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.404",
+          "contentHash": "5e1d62742efc1e5089aeb6df",
+          "summary": "§ 571.404 Standard No. 404; Platform lift installations in motor vehicles. S1. Scope. This standard specifies requirements for vehicles equipped with platform lifts used to assist persons with limited mobility in entering or leaving a vehicle. S2. Purpose. The purpose of this standard is to prevent injuries and fatalities to passengers and bystanders during the operation of platform lifts installed in motor vehicles."
+        },
+        {
+          "key": "govinfo:571.500",
+          "title": "571.500 Standard No. 500; Low-speed vehicles.",
+          "url": "https://www.ecfr.gov/current/title-49/section-571.500",
+          "contentHash": "03ad1dd350ae5de7a8c43c1e",
+          "summary": "§ 571.500 Standard No. 500; Low-speed vehicles. S1. Scope. This standard specifies requirements for low-speed vehicles. S2. Purpose. The purpose of this standard is to ensure that low-speed vehicles operated on the public streets, roads, and highways are equipped with the minimum motor vehicle equipment appropriate for motor vehicle safety. S3. Applicability. This standard applies to low-speed vehicles. S4. [Reserved"
+        }
+      ],
+      "excerpt": "571.1 Scope. | 571.3 Definitions. | 571.4 Explanation of usage. | 571.5 Matter incorporated by reference. | 571.7 Applicability. | 571.8 Effective date. | 571.9 Separability. | 571.10 Designation of seating positions. | 571.101 Standard No. 101; Controls and displays. | 571.102 Standard No. 102; Transmission shift position sequence, starter interlock, and transmission braking effect. | 571.103 Standard No. 103; Windshield defrosting and defogging systems. | 571.104 Standard No. 104; Windshield wiping and washing systems. | 571.105 Standard No. 105; Hydraulic and electric brake systems. | 571.106 Standard No. 106; Brake hoses. | 571.107",
+      "lastModified": "Sun, 08 Nov 2026 01:42:29 GMT",
+      "warning": "NHTSA 页面无法自动读取（HTTP 403 Forbidden for https://www.nhtsa.gov/laws-regulations/fmvss），本轮使用美国 GPO 2025 版 49 CFR Part 571 XML 作官方备份。"
+    },
+    "src-555fab194e45:12df6742be11145a": {
+      "sourceId": "src-555fab194e45",
+      "sourceUrl": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/motor-vehicle-safety-regulations-crc-c-1038-regulatory-change",
+      "fetchedAt": "2026-12-08T23:29:30.484Z",
+      "hash": "f58a3dfb78ffbf032b9697dc5a5c0e49b177064573ea30db25e73583a5dedd86",
+      "title": "Motor Vehicle Safety Regulations (C.R.C., c. 1038): Regulatory change",
+      "items": [
+        {
+          "key": "tc.canada.ca/en/corporate-services/acts-regulations",
+          "title": "Acts and regulations",
+          "url": "https://tc.canada.ca/en/corporate-services/acts-regulations",
+          "contentHash": "9c6d47f832b835317ae3935b",
+          "summary": "Acts and regulations"
+        },
+        {
+          "key": "tc.canada.ca/en/corporate-services/acts-regulations/list-regulations",
+          "title": "List of regulations",
+          "url": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations",
+          "contentHash": "1cb251face3f62c0eb732def",
+          "summary": "List of regulations"
+        },
+        {
+          "key": "tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038",
+          "title": "Motor Vehicle Safety Regulations (C.R.C., c. 1038)",
+          "url": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038",
+          "contentHash": "9470e6a06b69fd9aac79ee9d",
+          "summary": "Motor Vehicle Safety Regulations (C.R.C., c. 1038)"
+        },
+        {
+          "key": "tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/about-regulations",
+          "title": "About the regulations",
+          "url": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/about-regulations",
+          "contentHash": "00b1cd3ae96f13fb7bc5e979",
+          "summary": "About the regulations"
+        },
+        {
+          "key": "tc.canada.ca/en/corporate-services/consultations/updating-regulations-modernize-strengthen-motor-vehicle-safety-canadians",
+          "title": "October 21, 2020",
+          "url": "https://tc.canada.ca/en/corporate-services/consultations/updating-regulations-modernize-strengthen-motor-vehicle-safety-canadians",
+          "publishedAt": "2025-01-01",
+          "contentHash": "44f57586aeff2c8ea1f6e1a2",
+          "summary": "Updating regulations to modernize and strengthen motor vehicles safety for CanadiansOctober 21, 2020June 17, 2023SOR/2024-274 - January 01, 2025"
+        },
+        {
+          "key": "tc.canada.ca/en/corporate-services/consultations/various-changes-motor-vehicle-safety-regulations-mvsr-2025",
+          "title": "July 23, 2025",
+          "url": "https://tc.canada.ca/en/corporate-services/consultations/various-changes-motor-vehicle-safety-regulations-mvsr-2025",
+          "publishedAt": "2025-07-23",
+          "contentHash": "2fa45c5a229de73d163a3de4",
+          "summary": "Various changes to the regulations under the Motor Vehicle Safety Act (MVSA)July 23, 2025 & January 30, 2026"
+        },
+        {
+          "key": "tc.canada.ca/en/corporate-services/consultations/various-changes-regulations-under-motor-vehicle-safety-act-mvsa-2026",
+          "title": "January 30, 2026",
+          "url": "https://tc.canada.ca/en/corporate-services/consultations/various-changes-regulations-under-motor-vehicle-safety-act-mvsa-2026",
+          "publishedAt": "2025-07-23",
+          "contentHash": "2fa45c5a229de73d163a3de4",
+          "summary": "Various changes to the regulations under the Motor Vehicle Safety Act (MVSA)July 23, 2025 & January 30, 2026"
+        }
+      ],
+      "excerpt": "Acts and regulations | List of regulations | Motor Vehicle Safety Regulations (C.R.C., c. 1038) | About the regulations | October 21, 2020 | July 23, 2025 | January 30, 2026",
+      "etag": "W/\"1796767724\"",
+      "lastModified": "Tue, 08 Dec 2026 22:08:44 GMT"
+    }
+  }
 }

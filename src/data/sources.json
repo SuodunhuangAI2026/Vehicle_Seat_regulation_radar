@@ -4,7 +4,8 @@
     "name": "（非正式ECE法规查询）World Forum for Harmonization of Vehicle Regulations (WP.29) | UNECE",
     "url": "https://unece.org/transport/vehicle-regulations/world-forum-harmonization-vehicle-regulations-wp29",
     "category": "UNECE / WP.29 全球统一法规",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-d74762a20471",
@@ -21,7 +22,8 @@
     "url": "https://unece.org/transport/standards/transport/vehicle-regulations-wp29/global-technical-regulations-gtrs",
     "category": "UNECE / WP.29 全球统一法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-40eef0bb1d31",
@@ -29,7 +31,8 @@
     "url": "https://unece.org/resolutions",
     "category": "UNECE / WP.29 全球统一法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-8940a4e1490b",
@@ -37,7 +40,8 @@
     "url": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-0-20",
     "category": "UNECE / WP.29 全球统一法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-e1afb8b66f27",
@@ -45,7 +49,8 @@
     "url": "https://unece.org/transport/inland-transport-committee",
     "category": "UNECE / WP.29 全球统一法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-9aa62dafe0ce",
@@ -53,7 +58,8 @@
     "url": "http://www.doc88.com/p-14160514356.html",
     "category": "UNECE / WP.29 全球统一法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-c1198e9fbf00",
@@ -61,7 +67,8 @@
     "url": "https://www.unece.org/trans/main/wp29/wp29regs.html",
     "category": "UNECE / WP.29 全球统一法规",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-c08e64268cbe",
@@ -69,7 +76,8 @@
     "url": "https://unece.org/fileadmin/DAM/trans/doc/2018/wp29grsp/GRSP-65-31e.pdf",
     "category": "UNECE / WP.29 全球统一法规",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-d7b79d783cf8",
@@ -77,7 +85,8 @@
     "url": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=2019%2F2144&lang=en&type=quick&qid=1767939337448",
     "category": "欧盟法规与协调标准",
     "bookmarkLocation": "其他",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-aede829598d8",
@@ -85,7 +94,8 @@
     "url": "https://echa.europa.eu",
     "category": "欧盟法规与协调标准",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-dcd84560cd0c",
@@ -93,7 +103,8 @@
     "url": "https://europa.eu/european-union/index_en",
     "category": "欧盟法规与协调标准",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-db36202abed8",
@@ -101,7 +112,8 @@
     "url": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
     "category": "欧盟法规与协调标准",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-f32a1a2997bc",
@@ -109,7 +121,8 @@
     "url": "http://ec.europa.eu/geninfo/query/index.do?queryText=end-of+life+vehicle&query_source=europa_default&page=&filter=&swlang=en&filterSource=europa_default&more_options_date=*&more_options_language=en&more_options_f_formats=pdf",
     "category": "欧盟法规与协调标准",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-a50f0bc5aea4",
@@ -117,7 +130,8 @@
     "url": "https://www.doc88.com/p-28547615059922.html",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "工作",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-742c39553750",
@@ -125,7 +139,8 @@
     "url": "https://std.samr.gov.cn",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-31727a534539",
@@ -133,7 +148,8 @@
     "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_28ba93dcb0414369863a9ac8e85ec6a6.html",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-0762b0b30cee",
@@ -141,7 +157,8 @@
     "url": "http://c.gb688.cn/bzgk/gb/showGb?type=online&hcno=21DD8BFD6059935369C02BB322D0C21D",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-3e2b21e00644",
@@ -149,7 +166,8 @@
     "url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B19DCCA575D9406856ABF87A511EE11F",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-e6dda6627c8f",
@@ -157,7 +175,8 @@
     "url": "https://openstd.samr.gov.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-ed7fd1278778",
@@ -165,7 +184,8 @@
     "url": "http://www.cnca.gov.cn",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-ba524ce04999",
@@ -173,7 +193,8 @@
     "url": "https://www.biaozhun.org",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-dd8089153d79",
@@ -181,7 +202,8 @@
     "url": "https://www.miit.gov.cn/jgsj/jns/gzdt/art/2020/art_6154448a8d3a4081893ddbd46cab4c2c.html?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiIxOTYzZjViMWNkMjczN2EyLWQ3MTdiODhhZDEzN2UzMjIifQ%3D%3D",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-f62c28ddaab6",
@@ -189,7 +211,8 @@
     "url": "http://www.gb688.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-7e8df03c7f27",
@@ -197,7 +220,8 @@
     "url": "http://www.autoinfo.gov.cn/autoinfo_cn/hybz/gb/lsan/webinfo/2003/01/1177670442482527.htm",
     "category": "中国国家标准与强制性法规",
     "bookmarkLocation": "工作",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-04c50911ee83",
@@ -214,7 +238,8 @@
     "url": "https://www.govinfo.gov",
     "category": "美国联邦机动车安全法规",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-92f69b114c87",
@@ -231,7 +256,8 @@
     "url": "https://www.nhtsa.gov/laws-regulations/guidance-documents",
     "category": "美国联邦机动车安全法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-3d61b2450384",
@@ -239,7 +265,8 @@
     "url": "https://www.regulations.gov/document/NHTSA-2006-26555-0114",
     "category": "美国联邦机动车安全法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-a938110b7b9a",
@@ -247,7 +274,8 @@
     "url": "https://www.federalregister.gov/documents/2018/03/14/2018-05136/toyota-motor-engineering-and-manufacturing-north-america-inc-grant-of-petition-for-decision-of",
     "category": "美国联邦机动车安全法规",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-998c7255b8ff",
@@ -264,7 +292,8 @@
     "url": "https://tc.canada.ca/en/road-transportation/safety-standards-vehicles-tires-child-car-seats",
     "category": "加拿大机动车安全法规",
     "bookmarkLocation": "其他收藏夹",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-71e08ef4fbc5",
@@ -272,7 +301,8 @@
     "url": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038",
     "category": "加拿大机动车安全法规",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-555fab194e45",
@@ -289,7 +319,8 @@
     "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1038/FULLText.html",
     "category": "加拿大机动车安全法规",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-11c47c3b10eb",
@@ -297,7 +328,8 @@
     "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.%2C_c._1038/page-11.html",
     "category": "加拿大机动车安全法规",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-ff0bc2db8802",
@@ -305,7 +337,8 @@
     "url": "https://tc.canada.ca/en/road-transportation/safety-standards-vehicles-tires-child-car-seats/safety-standards-vehicles",
     "category": "加拿大机动车安全法规",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-2a33f2232847",
@@ -313,7 +346,8 @@
     "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition",
     "category": "澳大利亚设计规则",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-732cd39a4d82",
@@ -321,7 +355,8 @@
     "url": "https://www.legislation.gov.au/Details/F2017L01351",
     "category": "澳大利亚设计规则",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-1873d386811a",
@@ -329,7 +364,8 @@
     "url": "https://www.bis.gov.in",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-5fcfdb203107",
@@ -337,7 +373,8 @@
     "url": "https://law.go.kr/lsSc.do?menuId=1&subMenuId=15&tabMenuId=81&query=",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-bc91515b49eb",
@@ -345,7 +382,8 @@
     "url": "https://www.law.go.kr/lsSc.do?menuId=1&subMenuId=15&tabMenuId=81&query=",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-0a6fc576b9f5",
@@ -353,7 +391,8 @@
     "url": "https://www.bjxwk.com/doc/222011",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-cd643aadb79a",
@@ -361,7 +400,8 @@
     "url": "https://www.araiindia.com/downloads/ais-downloads",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-36c1034c300d",
@@ -369,7 +409,8 @@
     "url": "https://www.jisc.go.jp/eng/index.html",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-0b5e233ee3e5",
@@ -377,7 +418,8 @@
     "url": "https://icat.in/information/ais",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-bbd557e72685",
@@ -385,7 +427,8 @@
     "url": "https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-09-2011-bgtvt-chat-luong-an-toan-ky-thuat-bvmt-voi-o-to-161274-d3.html",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-b37190f3d87d",
@@ -393,7 +436,8 @@
     "url": "https://www.araiindia.com/downloads",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-fb10ceadcc5f",
@@ -401,7 +445,8 @@
     "url": "https://hmr.araiindia.com/api/AISFiles/7_AIS_145%20and%20Amds_124e76b4-2435-4fd7-a605-0d31ef1accaa.pdf",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-6605743440c6",
@@ -409,7 +454,8 @@
     "url": "https://www.elegislation.gov.hk/hk/cap374F!en-sc?xpid=ID_1438403126612_001&INDEX_CS=N",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-8fd8b0697641",
@@ -417,7 +463,8 @@
     "url": "http://www.mt.gov.vn/Images/FileVanBan/_QCVN09.signed.pdf",
     "category": "亚太其他国家与地区",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-9b088441480b",
@@ -425,7 +472,8 @@
     "url": "https://www.auto-testing.net/news/show-112252.html",
     "category": "全球法规指南与其他市场",
     "bookmarkLocation": "其他收藏夹",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-3153b5cd675b",
@@ -433,7 +481,8 @@
     "url": "https://www.atic-zh.com/%e3%80%90%e6%b3%b0%e6%b5%8b%ef%bd%9c%e6%b3%95%e8%a7%84%e8%bf%bd%e8%b8%aa%e3%80%91%e5%a2%a8%e8%a5%bf%e5%93%a5%e8%bd%bb%e5%9e%8b%e8%bd%a6%e5%ae%89%e5%85%a8%e6%a1%86%e6%9e%b6%e6%b3%95%e8%a7%84nom-194-se",
     "category": "全球法规指南与其他市场",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-8cd97eb51c50",
@@ -441,7 +490,8 @@
     "url": "https://www.acea.auto/publication/automotive-regulatory-guide-2022",
     "category": "全球法规指南与其他市场",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-7e1c68e89540",
@@ -449,7 +499,8 @@
     "url": "https://www.acea.auto/publication/automotive-regulatory-guide-2023",
     "category": "全球法规指南与其他市场",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-7d81ae99db48",
@@ -457,7 +508,8 @@
     "url": "http://www.ceaode.com/www/hylb/jdc/gcc/html/148.html",
     "category": "全球法规指南与其他市场",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-a9755270960d",
@@ -465,7 +517,8 @@
     "url": "http://www.tbtmap.cn/portal/tbt/detail.jsf?id=7619364",
     "category": "全球法规指南与其他市场",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-144d608a9c70",
@@ -473,7 +526,8 @@
     "url": "https://www.kncap.org/indexNew.jsp",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-719b37eb882e",
@@ -481,7 +535,8 @@
     "url": "https://www.latinncap.com/en/our-tests",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-40dda9b63936",
@@ -489,7 +544,8 @@
     "url": "https://www.ancap.com.au/protocols-and-policies",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-8e547acf4788",
@@ -497,7 +553,8 @@
     "url": "http://www.c-ncap.org.cn",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-e01e9e75574e",
@@ -505,7 +562,8 @@
     "url": "http://www.ciasi.org.cn",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-1ae66054c509",
@@ -513,7 +571,8 @@
     "url": "http://www.euroncap.com/home.aspx",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-4c404891a7be",
@@ -521,7 +580,8 @@
     "url": "https://www.ancap.com.au",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-8478fe7aa9b2",
@@ -529,7 +589,8 @@
     "url": "https://www.nasva.go.jp/mamoru/en",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-3a95d73ae12b",
@@ -537,7 +598,8 @@
     "url": "https://www.nasva.go.jp/mamoru/en/assessment_child/use_test.html",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-161b56563ab3",
@@ -545,7 +607,8 @@
     "url": "https://www.nhtsa.gov",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-75bb1fa32393",
@@ -553,7 +616,8 @@
     "url": "http://www.aseancap.org",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-4e2310ed3077",
@@ -561,7 +625,8 @@
     "url": "https://www.iihs.org/ratings/about-our-tests/test-protocols-and-technical-information",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-9c34d31ce188",
@@ -569,7 +634,8 @@
     "url": "https://www.globalncap.org/car-ratings",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-f2dbb901f4f9",
@@ -577,7 +643,8 @@
     "url": "https://www.nasva.go.jp/mamoru/en/assessment_car/crackup_test.html",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-ca6d1f940847",
@@ -585,7 +652,8 @@
     "url": "https://www.iihs.org/media/836d8002-3dd0-489a-8d0e-57790db3b3d7/iw0pnw/Ratings/Protocols/current/LATCH_protocol.pdf",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-319965c4b8da",
@@ -593,7 +661,8 @@
     "url": "https://www.nhtsa.gov/ratings",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-dc586460da5c",
@@ -601,7 +670,8 @@
     "url": "https://www.euroncap.com/en/for-engineers",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-427c06ecad1a",
@@ -609,7 +679,8 @@
     "url": "http://www.c-ncap.org.cn/guicheng/cncap?columnId=cb6014a591dd4b2fb7192367fec9012b&childindex=1",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-ae4af2d5c834",
@@ -617,7 +688,8 @@
     "url": "https://www.nasva.go.jp/mamoru/en/download/car_download.html",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-e5cc0e508bd1",
@@ -625,7 +697,8 @@
     "url": "https://www.nasva.go.jp/mamoru/en/download/2023_en.pdf",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-3c45dbc3fac2",
@@ -633,7 +706,8 @@
     "url": "https://www.tncap.org.tw",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-02339cf87211",
@@ -641,7 +715,8 @@
     "url": "http://c-ncap.org/C-NCAP/index.htm",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-c9091138ddfe",
@@ -649,7 +724,8 @@
     "url": "https://www.euroncap.com/en",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-b2b823f8d57b",
@@ -657,7 +733,8 @@
     "url": "http://www.rcar.org/About/About_RCAR.htm",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-56e345224d6d",
@@ -665,7 +742,8 @@
     "url": "http://www.thatcham.org/ncwr",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-6c395f27fd6d",
@@ -673,7 +751,8 @@
     "url": "http://www.c-ncap.org/content/pzjg/Alcyc.htm",
     "category": "全球新车评价规程与保险安全指数",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-db4e3741f7ef",
@@ -681,7 +760,8 @@
     "url": "https://www.iso.org/standard/41059.html",
     "category": "国际与行业标准文本",
     "bookmarkLocation": "技术",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-512c239eca25",
@@ -689,7 +769,8 @@
     "url": "https://www.sae.org",
     "category": "标准组织、标准检索与检测认证机构",
     "bookmarkLocation": "收藏夹栏",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-54f4f9507153",
@@ -697,7 +778,8 @@
     "url": "https://www.vda.de/en/association/departments/department-standardization/standardization.html",
     "category": "标准组织、标准检索与检测认证机构",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-b363ce3d26ef",
@@ -705,7 +787,8 @@
     "url": "http://webstore.spc.net.cn/produce/showonebook.asp?strid=121518",
     "category": "标准组织、标准检索与检测认证机构",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-393043c8755e",
@@ -713,7 +796,8 @@
     "url": "http://c-ahi.caeri.com.cn/download/detail?type=1",
     "category": "标准组织、标准检索与检测认证机构",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-7dd4393c19de",
@@ -721,7 +805,8 @@
     "url": "https://www.catarc-cert.cn/h-col-137.html",
     "category": "标准组织、标准检索与检测认证机构",
     "bookmarkLocation": "标准网站",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-c9d03cba8545",
@@ -729,7 +814,8 @@
     "url": "http://www.tatc.com.cn/html/zxkx.html",
     "category": "标准组织、标准检索与检测认证机构",
     "bookmarkLocation": "舒适性分析",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   },
   {
     "id": "src-f2b8382ea3aa",
@@ -737,6 +823,7 @@
     "url": "http://www.cvtsc.org.cn/cvtsc/zhxx/409.htm",
     "category": "标准组织、标准检索与检测认证机构",
     "bookmarkLocation": "其他收藏夹",
-    "monitoringMode": "catalogued"
+    "monitoringMode": "automated",
+    "adapterId": "web"
   }
 ]
