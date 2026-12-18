@@ -4,7 +4,7 @@
     "src-04c50911ee83": {
       "sourceId": "src-04c50911ee83",
       "sourceUrl": "https://www.ecfr.gov/current/title-49/subtitle-B",
-      "fetchedAt": "2026-12-18T02:15:00.225Z",
+      "fetchedAt": "2026-12-18T02:20:41.670Z",
       "hash": "2599a4a1893ac07ddef535c7cd8c1f7bf5451332ad4207480ee48ff061cf9938",
       "title": "eCFR :: 49 CFR Subtitle B -- Other Regulations Relating to Transportation",
       "items": [
@@ -624,7 +624,7 @@
     "src-92f69b114c87": {
       "sourceId": "src-92f69b114c87",
       "sourceUrl": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-572?toc=1",
-      "fetchedAt": "2026-12-18T02:15:02.094Z",
+      "fetchedAt": "2026-12-18T02:20:43.273Z",
       "hash": "b042a1eb7d4780eb24d1cb452fb2c1bc3b452c950517e2ecc916d93a9356a30f",
       "title": "eCFR :: 49 CFR Part 572 -- Anthropomorphic Test Devices",
       "items": [
@@ -1587,7 +1587,7 @@
     "src-998c7255b8ff": {
       "sourceId": "src-998c7255b8ff",
       "sourceUrl": "https://www.nhtsa.gov/laws-regulations/fmvss",
-      "fetchedAt": "2026-12-18T02:15:00.434Z",
+      "fetchedAt": "2026-12-18T02:20:41.155Z",
       "hash": "65328bb91bdbdf47a7178c90b6ee6cf92d465c36e69352a3047e7ed0beffa77e",
       "title": "Regulations | NHTSA",
       "items": [
@@ -2226,7 +2226,7 @@
     "src-555fab194e45": {
       "sourceId": "src-555fab194e45",
       "sourceUrl": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038/motor-vehicle-safety-regulations-crc-c-1038-regulatory-change",
-      "fetchedAt": "2026-12-18T02:15:01.089Z",
+      "fetchedAt": "2026-12-18T02:20:43.075Z",
       "hash": "e99a1002267d90ad6b390d15102dc5ea0281db77aff109c3c40c25d243c3a51e",
       "title": "Motor Vehicle Safety Regulations (C.R.C., c. 1038): Regulatory change",
       "items": [
@@ -2247,7 +2247,7 @@
     "src-d74762a20471": {
       "sourceId": "src-d74762a20471",
       "sourceUrl": "https://unece.org/un-regulations-addenda-1958-agreement",
-      "fetchedAt": "2026-12-18T02:15:06.306Z",
+      "fetchedAt": "2026-12-18T02:20:46.491Z",
       "hash": "bff3182ede12569686dd666636cf2cc6e6d4ae9a2d9072e75b61d7b9000de640",
       "title": "最新目录UN Regulations (Addenda to the 1958 Agreement) | UNECE",
       "items": [
@@ -3212,7 +3212,7 @@
     "src-9aa62dafe0ce": {
       "sourceId": "src-9aa62dafe0ce",
       "sourceUrl": "http://www.doc88.com/p-14160514356.html",
-      "fetchedAt": "2026-12-18T02:14:55.409Z",
+      "fetchedAt": "2026-12-18T02:20:37.472Z",
       "hash": "3712a19c1eb10895784cc7488fa43647696a88e03229987001cda9b652ffa924",
       "title": "ECE R.E.3 汽车结构强化标准（Consolidated Resolution R.E.3）",
       "items": [
@@ -3232,7 +3232,7 @@
     "src-dcd84560cd0c": {
       "sourceId": "src-dcd84560cd0c",
       "sourceUrl": "https://europa.eu/european-union/index_en",
-      "fetchedAt": "2026-12-18T02:14:55.386Z",
+      "fetchedAt": "2026-12-18T02:20:36.666Z",
       "hash": "d9ab43d4816d6c09f0f165685f496888d795ba4703cf0d4d3ed4fb137bca7520",
       "title": "欧盟委员会Official website of the European Union | European Union",
       "items": [
@@ -3249,7 +3249,7 @@
     "src-aede829598d8": {
       "sourceId": "src-aede829598d8",
       "sourceUrl": "https://echa.europa.eu",
-      "fetchedAt": "2026-12-18T02:14:55.940Z",
+      "fetchedAt": "2026-12-18T02:20:36.760Z",
       "hash": "37e06e1922f8343c8b22345308d84e1eba25b1b3269e9f40568552e670c2f8ff",
       "title": "Homepage - ECHA",
       "items": [
@@ -3270,7 +3270,7 @@
     "src-db36202abed8": {
       "sourceId": "src-db36202abed8",
       "sourceUrl": "https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards_en",
-      "fetchedAt": "2026-12-18T02:14:55.668Z",
+      "fetchedAt": "2026-12-18T02:20:36.545Z",
       "hash": "0f4a2b754f916404d0397ebff2937ff52db4f3380018a631783aa60635bce95a",
       "title": "EC Harmonised Standards",
       "items": [
@@ -3287,7 +3287,7 @@
     "src-4aed42c8513b": {
       "sourceId": "src-4aed42c8513b",
       "sourceUrl": "https://unece.org/transport/vehicle-regulations/world-forum-harmonization-vehicle-regulations-wp29",
-      "fetchedAt": "2026-12-18T02:14:55.541Z",
+      "fetchedAt": "2026-12-18T02:20:36.879Z",
       "hash": "c6702bcacb1972a6f5e581c318682b26e33dc961951a6645f9162c11d39f98bf",
       "title": "（非正式ECE法规查询）World Forum for Harmonization of Vehicle Regulations (WP.29) | UNECE",
       "items": [
@@ -3308,7 +3308,7 @@
     "src-742c39553750": {
       "sourceId": "src-742c39553750",
       "sourceUrl": "https://std.samr.gov.cn",
-      "fetchedAt": "2026-12-18T02:14:59.669Z",
+      "fetchedAt": "2026-12-18T02:20:39.647Z",
       "hash": "39c1ffb7ce3985d5a5b2617cc5b9e51a09ffe3d646e34b5850debcd429e666f6",
       "title": "首页 - 全国标准信息公共服务平台",
       "items": [
@@ -3325,7 +3325,7 @@
     "src-a50f0bc5aea4": {
       "sourceId": "src-a50f0bc5aea4",
       "sourceUrl": "https://www.doc88.com/p-28547615059922.html",
-      "fetchedAt": "2026-12-18T02:14:56.298Z",
+      "fetchedAt": "2026-12-18T02:20:38.449Z",
       "hash": "f76ba17a764e783964c6d9b6c689ed7a7175df1d7931b4d49ca8385ddc5ae823",
       "title": "GB/T 228.1-2021 金属材料 拉伸试验 第1部分：室温试验方法",
       "items": [
@@ -3342,7 +3342,7 @@
     "src-f32a1a2997bc": {
       "sourceId": "src-f32a1a2997bc",
       "sourceUrl": "http://ec.europa.eu/geninfo/query/index.do?queryText=end-of+life+vehicle&query_source=europa_default&page=&filter=&swlang=en&filterSource=europa_default&more_options_date=*&more_options_language=en&more_options_f_formats=pdf",
-      "fetchedAt": "2026-12-18T02:14:56.766Z",
+      "fetchedAt": "2026-12-18T02:20:37.674Z",
       "hash": "a9085373086b678d2d1ddf8916d7c3909e19f80995a13eff5c5b147bc1f6069f",
       "title": "European Commission  Search",
       "items": [
@@ -3363,7 +3363,7 @@
     "src-31727a534539": {
       "sourceId": "src-31727a534539",
       "sourceUrl": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_28ba93dcb0414369863a9ac8e85ec6a6.html",
-      "fetchedAt": "2026-12-18T02:14:57.028Z",
+      "fetchedAt": "2026-12-18T02:20:38.353Z",
       "hash": "9c16b086859b00dce6cb6e0fa743a621ba936880b979fab339dbbb0febe5d422",
       "title": "市场监管总局关于调整强制性产品认证目录内部分产品认证模式的公告",
       "items": [
@@ -3380,7 +3380,7 @@
     "src-ba524ce04999": {
       "sourceId": "src-ba524ce04999",
       "sourceUrl": "https://www.biaozhun.org",
-      "fetchedAt": "2026-12-18T02:14:57.768Z",
+      "fetchedAt": "2026-12-18T02:20:39.340Z",
       "hash": "3470c5256c4473dfe55072cbb90547955248f35a5744d87d0f9ac744c957716a",
       "title": "标准网 - 免费国家标准查询、下载网站 - 标准网_www.biaozhun.org",
       "items": [
@@ -3397,7 +3397,7 @@
     "src-ed7fd1278778": {
       "sourceId": "src-ed7fd1278778",
       "sourceUrl": "http://www.cnca.gov.cn",
-      "fetchedAt": "2026-12-18T02:14:57.816Z",
+      "fetchedAt": "2026-12-18T02:20:40.218Z",
       "hash": "c5783538bd9d853fe7ffde391cdf8f7eb23430fcf9cf76fc2b588e0c5e1a63ad",
       "title": "中国国家认证认可监督管理委员会",
       "items": [
@@ -3434,7 +3434,7 @@
     "src-0762b0b30cee": {
       "sourceId": "src-0762b0b30cee",
       "sourceUrl": "http://c.gb688.cn/bzgk/gb/showGb?type=online&hcno=21DD8BFD6059935369C02BB322D0C21D",
-      "fetchedAt": "2026-12-18T02:14:58.113Z",
+      "fetchedAt": "2026-12-18T02:20:40.470Z",
       "hash": "6231b6812cd4d3746d2568da25e4239882847a143c310ab2767c7d32caa070ee",
       "title": "GB 14167-2024 在线预览（国家标准全文公开系统）",
       "items": [
@@ -3455,7 +3455,7 @@
     "src-3e2b21e00644": {
       "sourceId": "src-3e2b21e00644",
       "sourceUrl": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=B19DCCA575D9406856ABF87A511EE11F",
-      "fetchedAt": "2026-12-18T02:14:58.440Z",
+      "fetchedAt": "2026-12-18T02:20:40.508Z",
       "hash": "191fe917395df3c85accf5bbe4bb7c521a9f2f4dbddefbe9d72814e5aa4890d8",
       "title": "国家标准|GB/T 10000-2023",
       "items": [
@@ -3472,7 +3472,7 @@
     "src-abeec1296dc2": {
       "sourceId": "src-abeec1296dc2",
       "sourceUrl": "https://www.govinfo.gov",
-      "fetchedAt": "2026-12-18T02:14:59.544Z",
+      "fetchedAt": "2026-12-18T02:20:40.542Z",
       "hash": "35717449f94cbd4f6af004066c165519708bc150da6d542dfcc718da07e542fa",
       "title": "FMVSS查询",
       "items": [
@@ -3489,7 +3489,7 @@
     "src-f62c28ddaab6": {
       "sourceId": "src-f62c28ddaab6",
       "sourceUrl": "http://www.gb688.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
-      "fetchedAt": "2026-12-18T02:14:59.399Z",
+      "fetchedAt": "2026-12-18T02:20:41.776Z",
       "hash": "9c05c3e94b77daecc21d011a0d7450e02cb652c97a89586a0107da3eded6bc98",
       "title": "强制性国家标准全文公开系统（GB 688）",
       "items": [
@@ -3510,7 +3510,7 @@
     "src-e6dda6627c8f": {
       "sourceId": "src-e6dda6627c8f",
       "sourceUrl": "https://openstd.samr.gov.cn/bzgk/gb/std_list_type?p.p1=1&p.p90=circulation_date&p.p91=desc",
-      "fetchedAt": "2026-12-18T02:14:59.399Z",
+      "fetchedAt": "2026-12-18T02:20:41.776Z",
       "hash": "d5be33d0229278a1ff089eb772457295afa876b2f3cf70bf941287adb7c3d5eb",
       "title": "GB强制性国家标准",
       "items": [
@@ -3527,7 +3527,7 @@
     "src-7e8df03c7f27": {
       "sourceId": "src-7e8df03c7f27",
       "sourceUrl": "http://www.autoinfo.gov.cn/autoinfo_cn/hybz/gb/lsan/webinfo/2003/01/1177670442482527.htm",
-      "fetchedAt": "2026-12-18T02:15:00.908Z",
+      "fetchedAt": "2026-12-18T02:20:42.787Z",
       "hash": "071f41537258ee8ccf7d8ab7131104cebf2eeda4e17ff37f6400f486af0ca496",
       "title": "GB 13057—2003　客车座椅及其车辆固定件的强度",
       "items": [
@@ -3548,7 +3548,7 @@
     "src-a938110b7b9a": {
       "sourceId": "src-a938110b7b9a",
       "sourceUrl": "https://www.federalregister.gov/documents/2018/03/14/2018-05136/toyota-motor-engineering-and-manufacturing-north-america-inc-grant-of-petition-for-decision-of",
-      "fetchedAt": "2026-12-18T02:15:00.300Z",
+      "fetchedAt": "2026-12-18T02:20:41.833Z",
       "hash": "a6adafa35e51b2f318658068edde913c512cccd609b408c84a0c042f20548676",
       "title": "Federal Register  Toyota Motor Engineering &amp; Manufacturing North America, Inc., Grant of Petition for Decision of Inconse",
       "items": [
@@ -3569,7 +3569,7 @@
     "src-156880a821e2": {
       "sourceId": "src-156880a821e2",
       "sourceUrl": "https://tc.canada.ca/en/road-transportation/safety-standards-vehicles-tires-child-car-seats",
-      "fetchedAt": "2026-12-18T02:14:59.984Z",
+      "fetchedAt": "2026-12-18T02:20:42.011Z",
       "hash": "05269d50f9344e40b1db998ce72270221bd5320cd8e573fb7940c5281704d52b",
       "title": "车辆、轮胎和儿童汽车安全座椅的安全标准",
       "items": [
@@ -3590,7 +3590,7 @@
     "src-5235afbf8862": {
       "sourceId": "src-5235afbf8862",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1038/FULLText.html",
-      "fetchedAt": "2026-12-18T02:15:00.422Z",
+      "fetchedAt": "2026-12-18T02:20:42.195Z",
       "hash": "beb1efaac53f6b0edc82525dfbdf46c5e4fac886be3e88b14819d5276afcc635",
       "title": "CMVSS - Motor Vehicle Safety Regulations",
       "items": [
@@ -3611,7 +3611,7 @@
     "src-732cd39a4d82": {
       "sourceId": "src-732cd39a4d82",
       "sourceUrl": "https://www.legislation.gov.au/Details/F2017L01351",
-      "fetchedAt": "2026-12-18T02:15:02.275Z",
+      "fetchedAt": "2026-12-18T02:20:43.588Z",
       "hash": "715923ec8768e343223ec1c54f14c61bfdb318019fed020c3188f4271f047e83",
       "title": "Vehicle Standard (Australian Design Rule 34-03 – Child Restraint Anchorages and Child Restraint Anchor Fittings) 2017",
       "items": [
@@ -3628,7 +3628,7 @@
     "src-71e08ef4fbc5": {
       "sourceId": "src-71e08ef4fbc5",
       "sourceUrl": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/motor-vehicle-safety-regulations-crc-c-1038",
-      "fetchedAt": "2026-12-18T02:15:00.535Z",
+      "fetchedAt": "2026-12-18T02:20:42.547Z",
       "hash": "dd9d7a613807467a846d9f8be2958480188318bc4e38e328901fb23bb0476772",
       "title": "Motor Vehicle Safety Regulations (C.R.C., c. 1038)",
       "items": [
@@ -3649,7 +3649,7 @@
     "src-11c47c3b10eb": {
       "sourceId": "src-11c47c3b10eb",
       "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.%2C_c._1038/page-11.html",
-      "fetchedAt": "2026-12-18T02:15:00.974Z",
+      "fetchedAt": "2026-12-18T02:20:42.725Z",
       "hash": "0e45008a77a176ffe81ed91728dcb8bd4f6bd33b5c9c941bee92a29e3657324a",
       "title": "Motor Vehicle Safety Regulations",
       "items": [
@@ -3670,7 +3670,7 @@
     "src-161b56563ab3": {
       "sourceId": "src-161b56563ab3",
       "sourceUrl": "https://www.nhtsa.gov",
-      "fetchedAt": "2026-12-18T02:15:01.885Z",
+      "fetchedAt": "2026-12-18T02:20:41.961Z",
       "hash": "a9ed085843f60f2bcbf40e5464cfdb8ecb5dacb169c11e74483b59d78627fa5e",
       "title": "NHTSA 美国国家公路交通安全管理局（US NCAP）官网",
       "items": [
@@ -3708,7 +3708,7 @@
     "src-319965c4b8da": {
       "sourceId": "src-319965c4b8da",
       "sourceUrl": "https://www.nhtsa.gov/ratings",
-      "fetchedAt": "2026-12-18T02:15:02.474Z",
+      "fetchedAt": "2026-12-18T02:20:42.485Z",
       "hash": "9db394ae4cf5ade3624365c651bb411d2be9ab2defe2806b0faa84f6e61b4689",
       "title": "U-NCAP 美国 NHTSA 新车评价规程",
       "items": [
@@ -3729,7 +3729,7 @@
     "src-ff0bc2db8802": {
       "sourceId": "src-ff0bc2db8802",
       "sourceUrl": "https://tc.canada.ca/en/road-transportation/safety-standards-vehicles-tires-child-car-seats/safety-standards-vehicles",
-      "fetchedAt": "2026-12-18T02:15:01.641Z",
+      "fetchedAt": "2026-12-18T02:20:43.612Z",
       "hash": "eafb747c4fe9c0d5521dd9e292a02b8036dfb30253d7b3650c25cfb2206e3413",
       "title": "Safety standards for vehicles",
       "items": [
@@ -3767,7 +3767,7 @@
     "src-bbd557e72685": {
       "sourceId": "src-bbd557e72685",
       "sourceUrl": "https://luatvietnam.vn/giao-thong/quy-chuan-qcvn-09-2011-bgtvt-chat-luong-an-toan-ky-thuat-bvmt-voi-o-to-161274-d3.html",
-      "fetchedAt": "2026-12-18T02:15:06.592Z",
+      "fetchedAt": "2026-12-18T02:20:48.781Z",
       "hash": "58b7f5111c255e3c7c909f552615bfd64f3544a0e23a66e16a1428def4511cbc",
       "title": "越南标准Quy chuẩn QCVN 09:2011/BGTVT Chất lượng an toàn kỹ thuật, BVMT với ô tô",
       "items": [
@@ -3784,7 +3784,7 @@
     "src-8f6f1dc71f21": {
       "sourceId": "src-8f6f1dc71f21",
       "sourceUrl": "https://unece.org/transport/standards/transport/vehicle-regulations-wp29/global-technical-regulations-gtrs",
-      "fetchedAt": "2026-12-18T02:15:07.352Z",
+      "fetchedAt": "2026-12-18T02:20:47.242Z",
       "hash": "5da345cb6d462d2560cb3bc84da4765e7f035825e739bec823d4055d4e32ac91",
       "title": "GTR标准查询",
       "items": [
@@ -3805,7 +3805,7 @@
     "src-9b088441480b": {
       "sourceId": "src-9b088441480b",
       "sourceUrl": "https://www.auto-testing.net/news/show-112252.html",
-      "fetchedAt": "2026-12-18T02:15:13.071Z",
+      "fetchedAt": "2026-12-18T02:20:56.071Z",
       "hash": "ebaba647d80bc8ad2865cb9d52aca58b506da4cc9439919c790d9966535b1457",
       "title": "墨西哥汽车安全框架性法规NOM-194-SE-2021发布_汽车检测行业资讯__汽车测试网",
       "items": [
@@ -3826,7 +3826,7 @@
     "src-3153b5cd675b": {
       "sourceId": "src-3153b5cd675b",
       "sourceUrl": "https://www.atic-zh.com/%e3%80%90%e6%b3%b0%e6%b5%8b%ef%bd%9c%e6%b3%95%e8%a7%84%e8%bf%bd%e8%b8%aa%e3%80%91%e5%a2%a8%e8%a5%bf%e5%93%a5%e8%bd%bb%e5%9e%8b%e8%bd%a6%e5%ae%89%e5%85%a8%e6%a1%86%e6%9e%b6%e6%b3%95%e8%a7%84nom-194-se",
-      "fetchedAt": "2026-12-18T02:15:13.071Z",
+      "fetchedAt": "2026-12-18T02:20:55.166Z",
       "hash": "ad5a10b22d3ace7ad8d739e2439ad01b6d2ce1bdb660b82cbed27acbdad2163d",
       "title": "墨西哥轻型车安全框架法规NOM-194-SE-2021发布",
       "items": [
@@ -3843,7 +3843,7 @@
     "src-8fd8b0697641": {
       "sourceId": "src-8fd8b0697641",
       "sourceUrl": "http://www.mt.gov.vn/Images/FileVanBan/_QCVN09.signed.pdf",
-      "fetchedAt": "2026-12-18T02:15:08.121Z",
+      "fetchedAt": "2026-12-18T02:20:53.138Z",
       "hash": "568e5f052d4f9b6bb1aa9c46e7e05da887a0cabbe8195b4dc93b7d4c4536958f",
       "title": "http--www.mt.gov.vn-Images-FileVanBan-_QCVN09.signed.pdf",
       "items": [
@@ -3864,53 +3864,61 @@
     "src-8cd97eb51c50": {
       "sourceId": "src-8cd97eb51c50",
       "sourceUrl": "https://www.acea.auto/publication/automotive-regulatory-guide-2022",
-      "fetchedAt": "2026-12-18T02:18:38.428Z",
-      "hash": "800f87f978956cb46a76e1cbcc317a4c5e86aa41b14cbd75b471fc7d10f401ee",
+      "fetchedAt": "2026-12-18T02:20:56.184Z",
+      "hash": "fe2fda6afcdf9adc8021fb07031eb40c7dd538a7512587a1149580e00b6f46a1",
       "title": "世界各地汽车法规目录Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association",
       "items": [
         {
           "key": "src-8cd97eb51c50",
-          "title": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association",
-          "url": "https://www.acea.auto/publication/automotive-regulatory-guide-2022",
-          "contentHash": "142ee91a4da195830acd1a705faf250c844a7d4914981eb9ec5bdfd11d7ee318"
+          "title": "PDF",
+          "url": "https://www.acea.auto/files/ACEA-Regulatory-Guide-2022.pdf",
+          "contentHash": "ce9b25a3f82ea04f4763080f71d18d194c30cc88e984bb66afe342d5052dba77"
         }
       ],
-      "excerpt": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association · 1948 字符，3 个附件链接",
-      "warning": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association · 1948 字符，3 个附件链接"
+      "excerpt": "197 页 PDF · THE AUTOMOTIVE REGULATORY GUIDE www.acea.auto 2 0 2 2 2www.acea.auto A U T O M O T I V E R E G",
+      "warning": "原入口 HTTP 202。备用范围为 ACEA 官网 2022 年汽车法规指南 PDF 原件，未读取介绍页。197 页 PDF · THE AUTOMOTIVE REGULATORY GUIDE www.acea.auto 2 0 2 2 2www.acea.auto A U T O M O T I V E R E G ",
+      "retrievalUrls": [
+        "https://www.acea.auto/files/ACEA-Regulatory-Guide-2022.pdf"
+      ],
+      "coverage": "partial"
     },
     "src-7e1c68e89540": {
       "sourceId": "src-7e1c68e89540",
       "sourceUrl": "https://www.acea.auto/publication/automotive-regulatory-guide-2023",
-      "fetchedAt": "2026-12-18T02:18:39.572Z",
-      "hash": "e1a1c61278b6549bead40ddf64c15241e0aa01fe4d1cf9c05b0957ad5d4352e9",
+      "fetchedAt": "2026-12-18T02:20:58.231Z",
+      "hash": "3bdbedca616d3d540560727ab56c2a14f6e99da7282399696000a2815c6da0dd",
       "title": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association",
       "items": [
         {
           "key": "src-7e1c68e89540",
-          "title": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association",
-          "url": "https://www.acea.auto/publication/automotive-regulatory-guide-2023",
-          "contentHash": "93ba03818c501c0f4c1a8f52e1cec6cb44b943c5af0476f18e9f14d9b66542f1"
+          "title": "PDF",
+          "url": "https://www.acea.auto/files/ACEA-Regulatory-Guide-2023.pdf",
+          "contentHash": "7ddd63d0b22e7dfdc7a332e959473af4d29774b5db540094d037ef1ce86c8db2"
         }
       ],
-      "excerpt": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association · 2314 字符，2 个附件链接",
-      "warning": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association · 2314 字符，2 个附件链接"
+      "excerpt": "311 页 PDF · THE AUTOMOTIVE REGULATORY GUIDE www.acea.auto 2 0 2 3 2www.acea.auto A U T O M O T I V E R E G",
+      "warning": "原入口 HTTP 202。备用范围为 ACEA 官网 2023 年汽车法规指南 PDF 原件，未读取介绍页。311 页 PDF · THE AUTOMOTIVE REGULATORY GUIDE www.acea.auto 2 0 2 3 2www.acea.auto A U T O M O T I V E R E G ",
+      "retrievalUrls": [
+        "https://www.acea.auto/files/ACEA-Regulatory-Guide-2023.pdf"
+      ],
+      "coverage": "partial"
     },
     "src-7d81ae99db48": {
       "sourceId": "src-7d81ae99db48",
       "sourceUrl": "http://www.ceaode.com/www/hylb/jdc/gcc/html/148.html",
-      "fetchedAt": "2026-12-18T02:15:18.324Z",
-      "hash": "887c4b39196bee3cf42a472493409cebef1493bdbbf08cf3c9aeef0cce984d74",
+      "fetchedAt": "2026-12-18T02:21:03.351Z",
+      "hash": "15aa55d477635d9a5a44c2614e8f618cc21865fbab695668a43ec4d0c7bd0872",
       "title": "GCC认证检测标准清单2007GSO 海湾车车辆认证GCC 澳德检测技术开发",
       "items": [
         {
           "key": "src-7d81ae99db48",
           "title": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization",
           "url": "https://www.gso.org.sa/store/standards",
-          "contentHash": "b359dbc02978f7ea31bb1287b624b9af292c581ef9cd691212b82c22c45666d5"
+          "contentHash": "2e2ea7f06091c7c2ff1bf3c0090ca4ab30ef686aea37601c92858aebc7338fed"
         }
       ],
-      "excerpt": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 4030 字符，0 个附件链接",
-      "warning": "原入口 ENOTFOUND。备用范围为 GSO 标准检索目录，非原 2007 清单。البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 4030 字符，0 个附件链接",
+      "excerpt": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
+      "warning": "原入口 ENOTFOUND。备用范围为 GSO 标准检索目录，非原 2007 清单。البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
       "retrievalUrls": [
         "https://www.gso.org.sa/store/standards"
       ],
@@ -3919,19 +3927,19 @@
     "src-a9755270960d": {
       "sourceId": "src-a9755270960d",
       "sourceUrl": "http://www.tbtmap.cn/portal/tbt/detail.jsf?id=7619364",
-      "fetchedAt": "2026-12-18T02:15:18.324Z",
-      "hash": "358e1ee926e53dbac0f4981de22f386838f034b9207649624674121569204845",
+      "fetchedAt": "2026-12-18T02:21:03.351Z",
+      "hash": "986da492595ecb5cb186185f7e7c7073c302e73d638fcebe423d6a85e3b4be26",
       "title": "基于海湾标准化组织（GSO）海湾标准的技术法规。所有通报的文件均为英语的。机动车辆：冲击强度测试方法第2部分：移动障碍物后部碰撞 - 技术壁垒资源网",
       "items": [
         {
           "key": "src-a9755270960d",
           "title": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization",
           "url": "https://www.gso.org.sa/store/standards",
-          "contentHash": "b359dbc02978f7ea31bb1287b624b9af292c581ef9cd691212b82c22c45666d5"
+          "contentHash": "2e2ea7f06091c7c2ff1bf3c0090ca4ab30ef686aea37601c92858aebc7338fed"
         }
       ],
-      "excerpt": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 4030 字符，0 个附件链接",
-      "warning": "原入口 ENOTFOUND。备用范围为 GSO 标准检索目录，不含原通报。البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 4030 字符，0 个附件链接",
+      "excerpt": "البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
+      "warning": "原入口 ENOTFOUND。备用范围为 GSO 标准检索目录，不含原通报。البحث في المواصفات - متجر المواصفات - GCC Standardization Organization · 3646 字符，0 个附件链接",
       "retrievalUrls": [
         "https://www.gso.org.sa/store/standards"
       ],
@@ -3957,7 +3965,7 @@
     "src-40dda9b63936": {
       "sourceId": "src-40dda9b63936",
       "sourceUrl": "https://www.ancap.com.au/protocols-and-policies",
-      "fetchedAt": "2026-12-18T02:15:18.395Z",
+      "fetchedAt": "2026-12-18T02:21:03.429Z",
       "hash": "547397866663d68d2b5a4368b86fe8ac293904179b03d06c7d434bf90273a3c2",
       "title": "Crash Test Assessment & Rating Protocols | ANCAP Testing Policies",
       "items": [
@@ -3974,7 +3982,7 @@
     "src-4c404891a7be": {
       "sourceId": "src-4c404891a7be",
       "sourceUrl": "https://www.ancap.com.au",
-      "fetchedAt": "2026-12-18T02:15:18.926Z",
+      "fetchedAt": "2026-12-18T02:21:03.954Z",
       "hash": "304fb8181d40ab6bbd45a60d821e39a8a68f148f9c71e0d46298eb49cc2ec645",
       "title": "ANCAP官网",
       "items": [
@@ -4011,7 +4019,7 @@
     "src-75bb1fa32393": {
       "sourceId": "src-75bb1fa32393",
       "sourceUrl": "http://www.aseancap.org",
-      "fetchedAt": "2026-12-18T02:15:28.241Z",
+      "fetchedAt": "2026-12-18T02:21:14.407Z",
       "hash": "db8bc9457dfe5dfb31f7178d3d18a51b5486b1f5b9fb98c4bf1ad9119b585bed",
       "title": "东南亚The Ratings Explained – Aseancap",
       "items": [
@@ -4031,7 +4039,7 @@
     "src-4e2310ed3077": {
       "sourceId": "src-4e2310ed3077",
       "sourceUrl": "https://www.iihs.org/ratings/about-our-tests/test-protocols-and-technical-information",
-      "fetchedAt": "2026-12-18T02:15:27.070Z",
+      "fetchedAt": "2026-12-18T02:21:12.737Z",
       "hash": "c32f98c9c6f49691d7e7fb01bcdf39980bc6f1bb72ffa3adb36222ddc6764dd6",
       "title": "IIHS官网协议_IIHS Test protocols and technical information",
       "items": [
@@ -4048,7 +4056,7 @@
     "src-1ae66054c509": {
       "sourceId": "src-1ae66054c509",
       "sourceUrl": "http://www.euroncap.com/home.aspx",
-      "fetchedAt": "2026-12-18T02:15:24.234Z",
+      "fetchedAt": "2026-12-18T02:21:10.463Z",
       "hash": "8cd9764140fe4b7c396ddfd939ac8f3bea68e82f1c247690264d3979b71a19ec",
       "title": "Euro NCAP官网",
       "items": [
@@ -4069,7 +4077,7 @@
     "src-8478fe7aa9b2": {
       "sourceId": "src-8478fe7aa9b2",
       "sourceUrl": "https://www.nasva.go.jp/mamoru/en",
-      "fetchedAt": "2026-12-18T02:15:26.635Z",
+      "fetchedAt": "2026-12-18T02:21:12.116Z",
       "hash": "5e12526fc7861c5c2916b913a18ca94006d0a9baf9aeb1982072f05befd9eddc",
       "title": "JNCAP_Protect｜National agency for Automotive Safety & Victim's Aid",
       "items": [
@@ -4086,7 +4094,7 @@
     "src-dc586460da5c": {
       "sourceId": "src-dc586460da5c",
       "sourceUrl": "https://www.euroncap.com/en/for-engineers",
-      "fetchedAt": "2026-12-18T02:15:26.195Z",
+      "fetchedAt": "2026-12-18T02:21:12.108Z",
       "hash": "ed4e55bdfad23e8e28e75061fb9b04ccb8df2b8dfe725d2f22b0f7ecc1ed702d",
       "title": "Euro NCAP | What's New?",
       "items": [
@@ -4103,7 +4111,7 @@
     "src-ca6d1f940847": {
       "sourceId": "src-ca6d1f940847",
       "sourceUrl": "https://www.iihs.org/media/836d8002-3dd0-489a-8d0e-57790db3b3d7/iw0pnw/Ratings/Protocols/current/LATCH_protocol.pdf",
-      "fetchedAt": "2026-12-18T02:15:29.021Z",
+      "fetchedAt": "2026-12-18T02:21:13.603Z",
       "hash": "1d577a323d905c84370f3285a0d6036651518381b591b82b6c072887bd29be18",
       "title": "IIHS LATCH 儿童座椅固定装置试验规程（PDF）",
       "items": [
@@ -4120,7 +4128,7 @@
     "src-3a95d73ae12b": {
       "sourceId": "src-3a95d73ae12b",
       "sourceUrl": "https://www.nasva.go.jp/mamoru/en/assessment_child/use_test.html",
-      "fetchedAt": "2026-12-18T02:15:27.344Z",
+      "fetchedAt": "2026-12-18T02:21:12.830Z",
       "hash": "d1ae73a0e0d609b945f31cb8611c587e439497d3ca7f68384c191fdf575b803a",
       "title": "J-NCAP儿童座椅安装",
       "items": [
@@ -4137,7 +4145,7 @@
     "src-40eef0bb1d31": {
       "sourceId": "src-40eef0bb1d31",
       "sourceUrl": "https://unece.org/resolutions",
-      "fetchedAt": "2026-12-18T02:15:13.085Z",
+      "fetchedAt": "2026-12-18T02:20:49.886Z",
       "hash": "d7a846e58dcf4bddc7c5e177323c209ede9f4cdad57c586643fe02da521bcfc5",
       "title": "Resolutions | UNECE假人定义",
       "items": [
@@ -4158,7 +4166,7 @@
     "src-f2dbb901f4f9": {
       "sourceId": "src-f2dbb901f4f9",
       "sourceUrl": "https://www.nasva.go.jp/mamoru/en/assessment_car/crackup_test.html",
-      "fetchedAt": "2026-12-18T02:15:27.974Z",
+      "fetchedAt": "2026-12-18T02:21:13.625Z",
       "hash": "e6aaf30779d27fd4331b6a501d1e5577e08962edaf90162026c3a3f1aa953575",
       "title": "Collision Safety Performance Tests / National agency for Automotive Safety & Victim's Aid",
       "items": [
@@ -4175,7 +4183,7 @@
     "src-c9091138ddfe": {
       "sourceId": "src-c9091138ddfe",
       "sourceUrl": "https://www.euroncap.com/en",
-      "fetchedAt": "2026-12-18T02:15:26.695Z",
+      "fetchedAt": "2026-12-18T02:21:12.608Z",
       "hash": "8434999d789a2a57fed86d1ac4a816342191c1b7c784ff044dffbac94bee9f07",
       "title": "Euro NCAP  The European New Car Assessment Programme",
       "items": [
@@ -4192,7 +4200,7 @@
     "src-9c34d31ce188": {
       "sourceId": "src-9c34d31ce188",
       "sourceUrl": "https://www.globalncap.org/car-ratings",
-      "fetchedAt": "2026-12-18T02:15:27.745Z",
+      "fetchedAt": "2026-12-18T02:21:13.811Z",
       "hash": "89af996c50d5b66e52fc78e6c2bf908314df5686d7805e92664a64b566a2e61c",
       "title": "Global NCAP官网",
       "items": [
@@ -4213,7 +4221,7 @@
     "src-ae4af2d5c834": {
       "sourceId": "src-ae4af2d5c834",
       "sourceUrl": "https://www.nasva.go.jp/mamoru/en/download/car_download.html",
-      "fetchedAt": "2026-12-18T02:15:28.597Z",
+      "fetchedAt": "2026-12-18T02:21:14.327Z",
       "hash": "d5082773db3a14c0d760731addfd5cdd0d5b81acbd6289a7c657d23509f2357b",
       "title": "J-NCAP Download / National agency for Automotive Safety & Victims' Aid",
       "items": [
@@ -4247,7 +4255,7 @@
     "src-e5cc0e508bd1": {
       "sourceId": "src-e5cc0e508bd1",
       "sourceUrl": "https://www.nasva.go.jp/mamoru/en/download/2023_en.pdf",
-      "fetchedAt": "2026-12-18T02:15:30.049Z",
+      "fetchedAt": "2026-12-18T02:21:16.300Z",
       "hash": "37fa6f67c0cfedb4268e59b1c4238e6cc9a27bde4c836a72fb177ab892cfe9bc",
       "title": "JNCAP 2023 评价结果与试验方法说明（PDF）",
       "items": [
@@ -4264,7 +4272,7 @@
     "src-512c239eca25": {
       "sourceId": "src-512c239eca25",
       "sourceUrl": "https://www.sae.org",
-      "fetchedAt": "2026-12-18T02:15:29.482Z",
+      "fetchedAt": "2026-12-18T02:21:17.751Z",
       "hash": "bb1a042c71fee216ec7619f822b71436356c781d0f16916d3c88ffafdbcb8b0a",
       "title": "The Mission of SAE International is to advance mobility knowledge and solutions",
       "items": [
@@ -4285,7 +4293,7 @@
     "src-c9d03cba8545": {
       "sourceId": "src-c9d03cba8545",
       "sourceUrl": "http://www.tatc.com.cn/html/zxkx.html",
-      "fetchedAt": "2026-12-18T02:15:33.874Z",
+      "fetchedAt": "2026-12-18T02:21:29.200Z",
       "hash": "22026fbb49f4d7eef4114542a153b70a98ebd3b50cb41df217ca16663e1634a1",
       "title": "国家轿车质量监督检验中心",
       "items": [
@@ -4306,7 +4314,7 @@
     "src-8940a4e1490b": {
       "sourceId": "src-8940a4e1490b",
       "sourceUrl": "https://unece.org/transport/vehicle-regulations-wp29/standards/addenda-1958-agreement-regulations-0-20",
-      "fetchedAt": "2026-12-18T02:15:21.761Z",
+      "fetchedAt": "2026-12-18T02:20:58.312Z",
       "hash": "ed6dc08ee4266bdbfd454720e1239705aecfb70d4dd24492038bde328f8ee7b9",
       "title": "Addenda to the 1958 Agreement (Regulations 0-20) | UNECE",
       "items": [
@@ -4327,7 +4335,7 @@
     "src-2a33f2232847": {
       "sourceId": "src-2a33f2232847",
       "sourceUrl": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation/australian-design-rules/third-edition",
-      "fetchedAt": "2026-12-18T02:15:49.207Z",
+      "fetchedAt": "2026-12-18T02:21:30.639Z",
       "hash": "680689c37a55dc551c7d241682b039c4ca111ea7c327378b8d659f16015f18fe",
       "title": "Current Australian Design Rules | Department of Infrastructure, Transport, Regional Development, Communications and the Arts",
       "items": [
@@ -4348,7 +4356,7 @@
     "src-e1afb8b66f27": {
       "sourceId": "src-e1afb8b66f27",
       "sourceUrl": "https://unece.org/transport/inland-transport-committee",
-      "fetchedAt": "2026-12-18T02:15:22.979Z",
+      "fetchedAt": "2026-12-18T02:20:59.346Z",
       "hash": "bc8d94412022115dcf659fdabd5b6c7ac5f3c04a1738ddede1518c42035c5b9e",
       "title": "Inland Transport Committee | UNECE",
       "items": [
@@ -4369,7 +4377,7 @@
     "src-c1198e9fbf00": {
       "sourceId": "src-c1198e9fbf00",
       "sourceUrl": "https://www.unece.org/trans/main/wp29/wp29regs.html",
-      "fetchedAt": "2026-12-18T02:15:24.147Z",
+      "fetchedAt": "2026-12-18T02:21:00.223Z",
       "hash": "aa111cab9926bcb58caa91dd392b5646872cddac2c898303d23b1efda6524c44",
       "title": "Text of the 1958 Agreement - Transport - UNECE",
       "items": [
@@ -4390,7 +4398,7 @@
     "src-c08e64268cbe": {
       "sourceId": "src-c08e64268cbe",
       "sourceUrl": "https://unece.org/fileadmin/DAM/trans/doc/2018/wp29grsp/GRSP-65-31e.pdf",
-      "fetchedAt": "2026-12-18T02:15:27.268Z",
+      "fetchedAt": "2026-12-18T02:21:02.155Z",
       "hash": "539b75a7dd401d8889ab18d4d5194189d58f72ff3b6f609ebcd49451c91fe305",
       "title": "UNECE WP.29/GRSP 第65次会议工作文件 GRSP-65-31e（PDF）",
       "items": [
@@ -4411,7 +4419,7 @@
     "src-d7b79d783cf8": {
       "sourceId": "src-d7b79d783cf8",
       "sourceUrl": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text=2019%2F2144&lang=en&type=quick&qid=1767939337448",
-      "fetchedAt": "2026-12-18T02:14:55.169Z",
+      "fetchedAt": "2026-12-18T02:20:36.599Z",
       "hash": "e37e32c249e4f80c6869c372ff3d91983f7ae6de38a60221417d4f35de52aa21",
       "title": "欧盟指令查询EUR-Lex",
       "items": [
@@ -4432,7 +4440,7 @@
     "src-5e33e3d84e53": {
       "sourceId": "src-5e33e3d84e53",
       "sourceUrl": "https://www.nhtsa.gov/laws-regulations/guidance-documents",
-      "fetchedAt": "2026-12-18T02:14:59.768Z",
+      "fetchedAt": "2026-12-18T02:20:40.600Z",
       "hash": "f889a5235a88a6f14a2be7e32feaff8ffc11b2e4b9b6d66dbdf015c6f15ee9d4",
       "title": "Guidance Documents | NHTSA",
       "items": [
@@ -4453,15 +4461,15 @@
     "src-3d61b2450384": {
       "sourceId": "src-3d61b2450384",
       "sourceUrl": "https://www.regulations.gov/document/NHTSA-2006-26555-0114",
-      "fetchedAt": "2026-12-18T02:14:59.708Z",
-      "hash": "3d43401c7c566e67c5fb395fae950092cdd3032051d774fd12f074b6d08dfafb",
+      "fetchedAt": "2026-12-18T02:20:42.123Z",
+      "hash": "2abee24c23621365d4372f3af32d875d32686e1c7ec1400571ff62d420efb940",
       "title": "Regulations.gov",
       "items": [
         {
           "key": "src-3d61b2450384",
           "title": "Consumer Information; New Car Assessment Program",
           "url": "https://api.regulations.gov/v4/documents/NHTSA-2006-26555-0114?api_key=DEMO_KEY",
-          "contentHash": "d56948f3d840ba038a200efffc936eae7fc43ff77ca608d5737e0edf9a97ffbb"
+          "contentHash": "fd667c51c02ecb08728ad1a6eddc1cba54531e590c057e826d4f90115573735e"
         }
       ],
       "excerpt": "NHTSA-2006-26555-0114 · Consumer Information; New Car Assessment Program",
@@ -4474,7 +4482,7 @@
     "src-0a6fc576b9f5": {
       "sourceId": "src-0a6fc576b9f5",
       "sourceUrl": "https://www.bjxwk.com/doc/222011",
-      "fetchedAt": "2026-12-18T02:15:09.798Z",
+      "fetchedAt": "2026-12-18T02:20:52.052Z",
       "hash": "c0036f3da47d20d8edf5b88371f1af9928ad5b7890e19393101286ee22232f9e",
       "title": "JIS D4701-1988 scan_北极星标准文库",
       "items": [
@@ -4495,7 +4503,7 @@
     "src-cd643aadb79a": {
       "sourceId": "src-cd643aadb79a",
       "sourceUrl": "https://www.araiindia.com/downloads/ais-downloads",
-      "fetchedAt": "2026-12-18T02:15:05.120Z",
+      "fetchedAt": "2026-12-18T02:20:45.983Z",
       "hash": "e02279b2a793e428bfcae98d015ae878fec01f450e940eabd22479605ff359cb",
       "title": "Automotive Industry Standards (AIS) – Official Downloads | ARAI",
       "items": [
@@ -4516,7 +4524,7 @@
     "src-0b5e233ee3e5": {
       "sourceId": "src-0b5e233ee3e5",
       "sourceUrl": "https://icat.in/information/ais",
-      "fetchedAt": "2026-12-18T02:15:06.594Z",
+      "fetchedAt": "2026-12-18T02:20:48.310Z",
       "hash": "20310df3bc310ed18dd78540f1140a96471153cd5ece0b2c3d406e7098e2972e",
       "title": "AIS Regulations, Automotive Industry Regulations in India",
       "items": [
@@ -4537,7 +4545,7 @@
     "src-b37190f3d87d": {
       "sourceId": "src-b37190f3d87d",
       "sourceUrl": "https://www.araiindia.com/downloads",
-      "fetchedAt": "2026-12-18T02:15:06.039Z",
+      "fetchedAt": "2026-12-18T02:20:46.904Z",
       "hash": "4f0379356111ba98ea1311aaf0c647dd540867e4057d85846fbb58cfa66daf33",
       "title": "Automotive Research And Development, Automotive Service Provider, India, Vehicle Type Certification, Automotive Testing And Calibration, Vehicle Design Labs, Advanced Automotive Design Standards, Automotive Engineering Course",
       "items": [
@@ -4558,7 +4566,7 @@
     "src-36c1034c300d": {
       "sourceId": "src-36c1034c300d",
       "sourceUrl": "https://www.jisc.go.jp/eng/index.html",
-      "fetchedAt": "2026-12-18T02:15:07.336Z",
+      "fetchedAt": "2026-12-18T02:20:50.226Z",
       "hash": "edbfc676e5515f7632bf0424faa176494eac4aa5b7785e93c104601560728ca9",
       "title": "JISC-Japanese Industrial Standards Committee",
       "items": [
@@ -4579,7 +4587,7 @@
     "src-8e547acf4788": {
       "sourceId": "src-8e547acf4788",
       "sourceUrl": "http://www.c-ncap.org.cn",
-      "fetchedAt": "2026-12-18T02:15:20.245Z",
+      "fetchedAt": "2026-12-18T02:21:06.394Z",
       "hash": "97653f3bb727994dfd81bdbd78243dfe9ec9572e7c68e46e1ce22456ffcb935c",
       "title": "中国新车评价规程（C-NCAP）官方网站",
       "items": [
@@ -4599,7 +4607,7 @@
     "src-427c06ecad1a": {
       "sourceId": "src-427c06ecad1a",
       "sourceUrl": "http://www.c-ncap.org.cn/guicheng/cncap?columnId=cb6014a591dd4b2fb7192367fec9012b&childindex=1",
-      "fetchedAt": "2026-12-18T02:15:21.813Z",
+      "fetchedAt": "2026-12-18T02:21:08.364Z",
       "hash": "d3ba596f8b4c367b54ff92a2deb30174aa4405329c3277d7999d024e080067eb",
       "title": "C-NCAP官方网站|技术规程",
       "items": [
@@ -4620,7 +4628,7 @@
     "src-fb10ceadcc5f": {
       "sourceId": "src-fb10ceadcc5f",
       "sourceUrl": "https://hmr.araiindia.com/api/AISFiles/7_AIS_145%20and%20Amds_124e76b4-2435-4fd7-a605-0d31ef1accaa.pdf",
-      "fetchedAt": "2026-12-18T02:15:11.251Z",
+      "fetchedAt": "2026-12-18T02:20:52.915Z",
       "hash": "024b29e89879bd4eb77d3dbbfdd3df3e0b25eaa07ecd1383a053ac4137089343",
       "title": "印度 AIS-145 及修正案（PDF）",
       "items": [
@@ -4641,7 +4649,7 @@
     "src-02339cf87211": {
       "sourceId": "src-02339cf87211",
       "sourceUrl": "http://c-ncap.org/C-NCAP/index.htm",
-      "fetchedAt": "2026-12-18T02:15:28.220Z",
+      "fetchedAt": "2026-12-18T02:21:14.721Z",
       "hash": "265affc89661b835d1f304e6b96d0bc17dc336fa5c99e785fe0655ecfb60c4e8",
       "title": "C-NCAP官方网站",
       "items": [
@@ -4662,7 +4670,7 @@
     "src-6c395f27fd6d": {
       "sourceId": "src-6c395f27fd6d",
       "sourceUrl": "http://www.c-ncap.org/content/pzjg/Alcyc.htm",
-      "fetchedAt": "2026-12-18T02:15:29.094Z",
+      "fetchedAt": "2026-12-18T02:21:15.651Z",
       "hash": "cf45792b3749c026f158994057387f6e2e6daf5b434f77b23a5f7e55f3cc3ea7",
       "title": "中国新车评价规程（C-NCAP）官方网站",
       "items": [
@@ -4683,7 +4691,7 @@
     "src-b2b823f8d57b": {
       "sourceId": "src-b2b823f8d57b",
       "sourceUrl": "http://www.rcar.org/About/About_RCAR.htm",
-      "fetchedAt": "2026-12-18T02:15:28.410Z",
+      "fetchedAt": "2026-12-18T02:21:15.892Z",
       "hash": "b6f9348cddc9c29f2175279a30b85c217ca835cb914ef4ca84589dd62f99ed76",
       "title": "RCAR  About RCAR",
       "items": [
@@ -4704,7 +4712,7 @@
     "src-56e345224d6d": {
       "sourceId": "src-56e345224d6d",
       "sourceUrl": "http://www.thatcham.org/ncwr",
-      "fetchedAt": "2026-12-18T02:15:31.428Z",
+      "fetchedAt": "2026-12-18T02:21:18.427Z",
       "hash": "008ae62021aadd8be6c84741713308e90709dc286b81d31b58ac11116606dd2c",
       "title": "thatcham.org  Safety  New Car Whiplash Ratings",
       "items": [
@@ -4725,21 +4733,21 @@
     "src-b363ce3d26ef": {
       "sourceId": "src-b363ce3d26ef",
       "sourceUrl": "http://webstore.spc.net.cn/produce/showonebook.asp?strid=121518",
-      "fetchedAt": "2026-12-18T02:18:37.517Z",
-      "hash": "3a0bc32fd40fdec9bb17778236958c6b610a2bad7f7732ef3d799b204196d6f9",
+      "fetchedAt": "2026-12-18T02:22:47.730Z",
+      "hash": "9de654aa1812de7c7f3e2e7cde49a56d2073df13d97504af8db1b9d6245d2662",
       "title": "中国质量标准出版传媒有限公司",
       "items": [
         {
           "key": "src-b363ce3d26ef",
-          "title": "首页-中国标网",
-          "url": "https://webstore.spc.net.cn/",
-          "contentHash": "c05843c741bd27c88bb4eb3024475276072fa4f01d86abab21f6ee45e09491cc"
+          "title": "中国质量标准出版传媒有限公司",
+          "url": "https://www.samr.gov.cn/jg/zsdw/art/2022/art_6a36a7b1ee73495c97ee3ac2051395ac.html",
+          "contentHash": "d155b65a6ccd5828665b981ff55bcdfba5c2637510092e36bee956cdb5a9575a"
         }
       ],
-      "excerpt": "首页-中国标网 · 2524 字符，0 个附件链接",
-      "warning": "原入口 HTTP 404。备用范围为 中国标网目录，未取得原书籍页面。首页-中国标网 · 2524 字符，0 个附件链接",
+      "excerpt": "中国质量标准出版传媒有限公司 · 280 字符，0 个附件链接",
+      "warning": "原入口 UND_ERR_CONNECT_TIMEOUT，备用入口 UND_ERR_CONNECT_TIMEOUT，备用入口 UND_ERR_CONNECT_TIMEOUT，备用入口 UND_ERR_CONNECT_TIMEOUT。备用范围为 市场监管总局的中国质量标准出版传媒有限公司机构信息，仅可核对出版范围和官方网址，未取得书籍目录。中国质量标准出版传媒有限公司 · 280 字符，0 个附件链接",
       "retrievalUrls": [
-        "https://webstore.spc.net.cn/"
+        "https://www.samr.gov.cn/jg/zsdw/art/2022/art_6a36a7b1ee73495c97ee3ac2051395ac.html"
       ],
       "coverage": "partial"
     },
@@ -4767,7 +4775,7 @@
     "src-7dd4393c19de": {
       "sourceId": "src-7dd4393c19de",
       "sourceUrl": "https://www.catarc-cert.cn/h-col-137.html",
-      "fetchedAt": "2026-12-18T02:15:35.928Z",
+      "fetchedAt": "2026-12-18T02:21:26.248Z",
       "hash": "d0228054de64e7a34f420b5bb80602c91b6bf974b823cbfbb0a8147cdf863ea3",
       "title": "CATARC标志认证",
       "items": [
@@ -4788,7 +4796,7 @@
     "src-db4e3741f7ef": {
       "sourceId": "src-db4e3741f7ef",
       "sourceUrl": "https://www.iso.org/standard/41059.html",
-      "fetchedAt": "2026-12-18T02:15:31.269Z",
+      "fetchedAt": "2026-12-18T02:21:17.669Z",
       "hash": "efbac719dedc2dd2bf138bffd6083357a56fcc928703fc55ffe19426f4b40b8b",
       "title": "ISO 1798:2008 - Flexible cellular polymeric materials — Determination of tensile strength and elongation at break",
       "items": [
@@ -4809,7 +4817,7 @@
     "src-1873d386811a": {
       "sourceId": "src-1873d386811a",
       "sourceUrl": "https://www.bis.gov.in",
-      "fetchedAt": "2026-12-18T02:15:06.341Z",
+      "fetchedAt": "2026-12-18T02:20:47.524Z",
       "hash": "49fbfc1de93fea97c4c37a850e46c1cb2980ac9e9ac81e31b20f54117df3bea1",
       "title": "印度标准局",
       "items": [
@@ -4826,7 +4834,7 @@
     "src-f2b8382ea3aa": {
       "sourceId": "src-f2b8382ea3aa",
       "sourceUrl": "http://www.cvtsc.org.cn/cvtsc/zhxx/409.htm",
-      "fetchedAt": "2026-12-18T02:16:15.131Z",
+      "fetchedAt": "2026-12-18T02:21:35.436Z",
       "hash": "4e069a22e5080749bd2883248481fd95fd10fe2ad07e0870c35653691e207205",
       "title": "检测机构专题 - 中机车辆技术服务中心",
       "items": [
@@ -4838,7 +4846,7 @@
         }
       ],
       "excerpt": "汽车工业 智能制造 装备工业科普宣传 首页 > 工业和信息化部 > 机关司局 > 装备工业一司 > 汽车工业 装备工业一司 机构职责 办事指南 工作动态 文件发布 机械工业 汽车工业 智能制造 汽车工业 一图读懂强制性国",
-      "warning": "原入口 The operation was aborted due to timeout。备用范围为 工信部汽车工业公告，仅供跟踪行业政策，未取得原机构专题。汽车工业 智能制造 装备工业科普宣传 首页 > 工业和信息化部 > 机关司局 > 装备工业一司 > 汽车工业 装备工业一司 机构职责 办事指南 工作动态 文件发布 机械工业 汽车工业 智能制造 汽车工业 一图读懂强制性国",
+      "warning": "原入口 UND_ERR_SOCKET。备用范围为 工信部汽车工业公告，仅供跟踪行业政策，未取得原机构专题。汽车工业 智能制造 装备工业科普宣传 首页 > 工业和信息化部 > 机关司局 > 装备工业一司 > 汽车工业 装备工业一司 机构职责 办事指南 工作动态 文件发布 机械工业 汽车工业 智能制造 汽车工业 一图读懂强制性国",
       "retrievalUrls": [
         "https://www.miit.gov.cn/jgsj/zbys/qcgy/index.html"
       ],
@@ -4847,7 +4855,7 @@
     "src-6605743440c6": {
       "sourceId": "src-6605743440c6",
       "sourceUrl": "https://www.elegislation.gov.hk/hk/cap374F!en-sc?xpid=ID_1438403126612_001&INDEX_CS=N",
-      "fetchedAt": "2026-12-18T02:15:26.806Z",
+      "fetchedAt": "2026-12-18T02:21:10.743Z",
       "hash": "271932dbcffc754af2a76406fb37693d7bf773ff5a6df1c0449bf5426d4cf76d",
       "title": "香港第374F章 《道路交通(安全装备)规例》 - Cap. 374F Road Traffic (Safety Equipment) Regulations",
       "items": [
@@ -4868,7 +4876,7 @@
     "src-393043c8755e": {
       "sourceId": "src-393043c8755e",
       "sourceUrl": "http://c-ahi.caeri.com.cn/download/detail?type=1",
-      "fetchedAt": "2026-12-18T02:15:31.605Z",
+      "fetchedAt": "2026-12-18T02:21:20.039Z",
       "hash": "27ac28d62b9ae6436fa51c1e8f1d747290d9fbd20f6c58bb6438b4481fe71438",
       "title": "中国汽车健康指数",
       "items": [
@@ -5645,6 +5653,61 @@
       ],
       "excerpt": "墨西哥汽车安全框架性法规NOM-194-SE-2021发布_汽车检测行业资讯__汽车测试网 · 2460 字符，0 个附件链接",
       "warning": "墨西哥汽车安全框架性法规NOM-194-SE-2021发布_汽车检测行业资讯__汽车测试网 · 2460 字符，0 个附件链接"
+    },
+    "src-8cd97eb51c50:559bea567476d306": {
+      "sourceId": "src-8cd97eb51c50",
+      "sourceUrl": "https://www.acea.auto/publication/automotive-regulatory-guide-2022",
+      "fetchedAt": "2026-12-18T02:18:38.428Z",
+      "hash": "800f87f978956cb46a76e1cbcc317a4c5e86aa41b14cbd75b471fc7d10f401ee",
+      "title": "世界各地汽车法规目录Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association",
+      "items": [
+        {
+          "key": "src-8cd97eb51c50",
+          "title": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association",
+          "url": "https://www.acea.auto/publication/automotive-regulatory-guide-2022",
+          "contentHash": "142ee91a4da195830acd1a705faf250c844a7d4914981eb9ec5bdfd11d7ee318"
+        }
+      ],
+      "excerpt": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association · 1948 字符，3 个附件链接",
+      "warning": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association · 1948 字符，3 个附件链接"
+    },
+    "src-7e1c68e89540:ced54beab5ff9ecd": {
+      "sourceId": "src-7e1c68e89540",
+      "sourceUrl": "https://www.acea.auto/publication/automotive-regulatory-guide-2023",
+      "fetchedAt": "2026-12-18T02:18:39.572Z",
+      "hash": "e1a1c61278b6549bead40ddf64c15241e0aa01fe4d1cf9c05b0957ad5d4352e9",
+      "title": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association",
+      "items": [
+        {
+          "key": "src-7e1c68e89540",
+          "title": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association",
+          "url": "https://www.acea.auto/publication/automotive-regulatory-guide-2023",
+          "contentHash": "93ba03818c501c0f4c1a8f52e1cec6cb44b943c5af0476f18e9f14d9b66542f1"
+        }
+      ],
+      "excerpt": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association · 2314 字符，2 个附件链接",
+      "warning": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association · 2314 字符，2 个附件链接"
+    },
+    "src-b363ce3d26ef:1cfd261f06c2f87c": {
+      "sourceId": "src-b363ce3d26ef",
+      "sourceUrl": "http://webstore.spc.net.cn/produce/showonebook.asp?strid=121518",
+      "fetchedAt": "2026-12-18T02:18:37.517Z",
+      "hash": "3a0bc32fd40fdec9bb17778236958c6b610a2bad7f7732ef3d799b204196d6f9",
+      "title": "中国质量标准出版传媒有限公司",
+      "items": [
+        {
+          "key": "src-b363ce3d26ef",
+          "title": "首页-中国标网",
+          "url": "https://webstore.spc.net.cn/",
+          "contentHash": "c05843c741bd27c88bb4eb3024475276072fa4f01d86abab21f6ee45e09491cc"
+        }
+      ],
+      "excerpt": "首页-中国标网 · 2524 字符，0 个附件链接",
+      "warning": "原入口 HTTP 404。备用范围为 中国标网目录，未取得原书籍页面。首页-中国标网 · 2524 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://webstore.spc.net.cn/"
+      ],
+      "coverage": "partial"
     }
   }
 }
