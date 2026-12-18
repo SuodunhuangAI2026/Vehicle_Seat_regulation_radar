@@ -1,6 +1,6 @@
 {
-  "lastSuccessfulRun": "2026-12-18T02:20:36.046Z",
-  "lastAttemptedRun": "2026-12-18T02:20:36.046Z",
+  "lastSuccessfulRun": "2026-12-18T02:23:45.041Z",
+  "lastAttemptedRun": "2026-12-18T02:23:45.041Z",
   "sourceHealth": [
     {
       "sourceId": "src-4aed42c8513b",
@@ -204,13 +204,6 @@
       "error": "标准网 - 免费国家标准查询、下载网站 - 标准网_www.biaozhun.org · 2004 字符，0 个附件链接"
     },
     {
-      "sourceId": "src-dd8089153d79",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:20:39.340Z",
-      "lastSuccessAt": "2026-12-18T02:14:57.768Z",
-      "error": "ETIMEDOUT"
-    },
-    {
       "sourceId": "src-f62c28ddaab6",
       "status": "partial",
       "checkedAt": "2026-12-18T02:20:39.647Z",
@@ -377,20 +370,6 @@
       "error": "- Bureau of Indian Standards · 15081 字符，42 个附件链接"
     },
     {
-      "sourceId": "src-5fcfdb203107",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:20:43.279Z",
-      "lastSuccessAt": "2026-12-18T02:15:02.101Z",
-      "error": "UND_ERR_CONNECT_TIMEOUT"
-    },
-    {
-      "sourceId": "src-bc91515b49eb",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:21:06.087Z",
-      "lastSuccessAt": "2026-12-18T02:15:03.769Z",
-      "error": "UND_ERR_CONNECT_TIMEOUT"
-    },
-    {
       "sourceId": "src-0a6fc576b9f5",
       "status": "partial",
       "checkedAt": "2026-12-18T02:20:43.588Z",
@@ -539,20 +518,6 @@
       "contentChanged": true
     },
     {
-      "sourceId": "src-144d608a9c70",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:21:02.155Z",
-      "lastSuccessAt": "2026-12-18T02:15:13.072Z",
-      "error": "UND_ERR_CONNECT_TIMEOUT，备用入口 page.goto: Timeout 50000ms exceeded."
-    },
-    {
-      "sourceId": "src-719b37eb882e",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:21:03.351Z",
-      "lastSuccessAt": "2026-12-18T02:15:18.324Z",
-      "error": "未取得有效正文"
-    },
-    {
       "sourceId": "src-40dda9b63936",
       "status": "unchanged",
       "checkedAt": "2026-12-18T02:21:03.352Z",
@@ -568,13 +533,6 @@
       "retrievalUrls": [
         "https://www.c-ncap.org.cn"
       ]
-    },
-    {
-      "sourceId": "src-e01e9e75574e",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:21:03.954Z",
-      "lastSuccessAt": "2026-12-18T02:18:36.431Z",
-      "error": "ECONNRESET，备用入口 ECONNRESET，备用入口 ECONNRESET，备用入口 page.goto: net::ERR_CONNECTION_RESET at https://www.ciri.ac.cn/"
     },
     {
       "sourceId": "src-1ae66054c509",
@@ -700,13 +658,6 @@
       "error": "47 页 PDF · VEHICLE SAFETY PERFORMANCE EVALUATION PROCEDURES 0000 FOR NEW CAR ASSESSMENT INFORMATION PROVIS"
     },
     {
-      "sourceId": "src-3c45dbc3fac2",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:21:13.811Z",
-      "lastSuccessAt": "2026-12-18T02:15:27.621Z",
-      "error": "UND_ERR_CONNECT_TIMEOUT"
-    },
-    {
       "sourceId": "src-02339cf87211",
       "status": "partial",
       "checkedAt": "2026-12-18T02:21:14.407Z",
@@ -774,13 +725,6 @@
       ]
     },
     {
-      "sourceId": "src-54f4f9507153",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:21:17.751Z",
-      "lastSuccessAt": "2026-12-18T02:15:29.482Z",
-      "error": "HTTP 403，备用入口 HTTP 403"
-    },
-    {
       "sourceId": "src-b363ce3d26ef",
       "status": "partial",
       "checkedAt": "2026-12-18T02:21:17.957Z",
@@ -829,6 +773,71 @@
       "error": "原入口 UND_ERR_SOCKET。备用范围为 工信部汽车工业公告，仅供跟踪行业政策，未取得原机构专题。汽车工业 智能制造 装备工业科普宣传 首页 > 工业和信息化部 > 机关司局 > 装备工业一司 > 汽车工业 装备工业一司 机构职责 办事指南 工作动态 文件发布 机械工业 汽车工业 智能制造 汽车工业 一图读懂强制性国",
       "retrievalUrls": [
         "https://www.miit.gov.cn/jgsj/zbys/qcgy/index.html"
+      ]
+    },
+    {
+      "sourceId": "src-dd8089153d79",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:23:45.048Z",
+      "lastSuccessAt": "2026-12-18T02:23:45.048Z",
+      "error": "本机补抓成功\n上次失败 2026-12-18T02:20:39.340Z · ETIMEDOUT\n工业和信息化部公告《汽车有害物质和可回收利用率管理要求》 · 1017 字符，1 个附件链接"
+    },
+    {
+      "sourceId": "src-5fcfdb203107",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:23:45.064Z",
+      "lastSuccessAt": "2026-12-18T02:23:45.064Z",
+      "error": "本机补抓成功\n上次失败 2026-12-18T02:20:43.279Z · UND_ERR_CONNECT_TIMEOUT\n국가법령정보센터 · 4765 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-bc91515b49eb",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:23:47.762Z",
+      "lastSuccessAt": "2026-12-18T02:23:47.762Z",
+      "error": "本机补抓成功\n上次失败 2026-12-18T02:21:06.087Z · UND_ERR_CONNECT_TIMEOUT\n국가법령정보센터 · 4765 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-144d608a9c70",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:23:45.066Z",
+      "lastSuccessAt": "2026-12-18T02:23:45.066Z",
+      "error": "本机补抓成功\n上次失败 2026-12-18T02:21:02.155Z · UND_ERR_CONNECT_TIMEOUT，备用入口 page.goto: Timeout 50000ms exceeded.\n原入口 未取得有效正文。备用范围为 韩国 KNCAP 官方移动版评价结果与公告首页。KNCAP 메뉴 자동차안전도평가소개 안전도 평가결과 안전도 평가방법 알림/홍보 고시 및 기술규정 print 2026년 자동차안전도평가 결과 공개 토요타 RAV4 PHEV 2026년 자동차안전도평가 ",
+      "retrievalUrls": [
+        "https://www.kncap.org/ncs/common/forward?pageUrl=mobile"
+      ]
+    },
+    {
+      "sourceId": "src-719b37eb882e",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:23:45.067Z",
+      "lastSuccessAt": "2026-12-18T02:23:45.067Z",
+      "error": "本机补抓成功\n上次失败 2026-12-18T02:21:03.351Z · 未取得有效正文\nOur tests | Latin NCAP · 5861 字符，86 个附件链接"
+    },
+    {
+      "sourceId": "src-e01e9e75574e",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:23:45.067Z",
+      "lastSuccessAt": "2026-12-18T02:23:45.067Z",
+      "error": "本机补抓成功\n上次失败 2026-12-18T02:21:03.954Z · ECONNRESET，备用入口 ECONNRESET，备用入口 ECONNRESET，备用入口 page.goto: net::ERR_CONNECTION_RESET at https://www.ciri.ac.cn/\nC-IASI汽车安全指数 · 518 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.ciasi.org.cn"
+      ]
+    },
+    {
+      "sourceId": "src-3c45dbc3fac2",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:23:45.068Z",
+      "lastSuccessAt": "2026-12-18T02:23:45.068Z",
+      "error": "本机补抓成功\n上次失败 2026-12-18T02:21:13.811Z · UND_ERR_CONNECT_TIMEOUT\n首頁 - TNCAP · 209 字符，0 个附件链接"
+    },
+    {
+      "sourceId": "src-54f4f9507153",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:23:45.492Z",
+      "lastSuccessAt": "2026-12-18T02:23:45.492Z",
+      "error": "本机补抓成功\n上次失败 2026-12-18T02:21:17.751Z · HTTP 403，备用入口 HTTP 403\n原入口 HTTP 404。备用范围为 VDA 标准化部门新址。Standardization & Technical Standards | VDA · 5373 字符，1 个附件链接",
+      "retrievalUrls": [
+        "https://www.vda.de/en/association/organization/departments/standardization--and-technical-standards"
       ]
     }
   ],

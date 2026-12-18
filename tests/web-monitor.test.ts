@@ -1,3 +1,4 @@
+import { reusableOnPush } from "../scripts/monitor/index";
 import { describe, expect, it, vi, afterEach } from "vitest";
 import {
   inspectPage,
@@ -125,4 +126,24 @@ describe("public monitoring", () => {
     expect(next.health[0].contentChanged).toBe(true);
     expect(analyze).not.toHaveBeenCalled();
   });
+});
+
+it("only reuses fresh successful matching snapshots on push", () => {
+  const time = "2026-01-01T10:00:00Z",
+    now = Date.parse(time) + 120000;
+  const health = {
+    sourceId: "s",
+    checkedAt: time,
+    lastSuccessAt: time,
+    status: "partial" as const,
+  };
+  const snap = { sourceUrl: url, fetchedAt: time };
+  expect(reusableOnPush(health, snap, url, now)).toBe(true);
+  expect(reusableOnPush({ ...health, status: "failed" }, snap, url, now)).toBe(
+    false,
+  );
+  expect(reusableOnPush(health, snap, url + "new", now)).toBe(false);
+  expect(reusableOnPush(health, snap, url, now + 1800000)).toBe(false);
+  expect(reusableOnPush(health, snap, url, now - 300000)).toBe(false);
+  expect(reusableOnPush(health, undefined, url, now)).toBe(false);
 });

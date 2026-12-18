@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import type {
   MonitorMeta,
+  SourceHealth,
   RegulationChange,
   ReportRecord,
   SourceRecord,
@@ -19,6 +20,28 @@ import {
 import { runMonitor } from "./runner.js";
 import { readSnapshotState, writeSnapshotState } from "./state.js";
 
+// Push deployments can include a verified retry from another network.
+// Never advance a cached entry's timestamps or reuse a failure.
+export function reusableOnPush(
+  health: SourceHealth | undefined,
+  snapshot: { sourceUrl: string; fetchedAt: string } | undefined,
+  url: string,
+  now: number,
+) {
+  if (
+    !health ||
+    !snapshot ||
+    snapshot.sourceUrl !== url ||
+    !["unchanged", "changed", "partial"].includes(health.status)
+  )
+    return false;
+  return [health.checkedAt, health.lastSuccessAt, snapshot.fetchedAt].every(
+    (time) => {
+      const age = now - Date.parse(time ?? "");
+      return age >= 0 && age < 30 * 60 * 1000;
+    },
+  );
+}
 async function main() {
   const sourcesPath = resolve("src/data/sources.json");
   const changesPath = resolve("src/data/changes.json");
@@ -48,6 +71,7 @@ async function main() {
       "Usage: npm run monitor -- [--source <automated-source-id> | --retry-failed]",
     );
   }
+  const push = process.env.GITHUB_EVENT_NAME === "push" && !args.length;
   const selectedSources = args.length
     ? sources.filter(
         (source) =>
@@ -57,8 +81,21 @@ async function main() {
               )
             : source.id === args[1]) && source.monitoringMode === "automated",
       )
-    : sources;
-  if (retry && !selectedSources.length) return;
+    : push
+      ? sources.filter(
+          (source) =>
+            !reusableOnPush(
+              existingMeta.sourceHealth.find((h) => h.sourceId === source.id),
+              state.snapshots[source.id],
+              source.url,
+              Date.parse(attemptedAt),
+            ),
+        )
+      : sources;
+  if ((retry || push) && !selectedSources.length) {
+    console.log("No outstanding checks", { push, retry });
+    return;
+  }
   if (!selectedSources.length)
     throw new Error(`Unknown automated source: ${args[1]}`);
 
@@ -76,6 +113,20 @@ async function main() {
     concurrency: 6,
   });
 
+  if (retry)
+    for (const h of run.health) {
+      const previous = existingMeta.sourceHealth.find(
+        (item) => item.sourceId === h.sourceId,
+      );
+      if (previous && h.status !== "failed")
+        h.error = [
+          process.env.GITHUB_ACTIONS ? "自动补抓成功" : "本机补抓成功",
+          "上次失败 " + previous.checkedAt + " · " + previous.error,
+          h.error,
+        ]
+          .filter(Boolean)
+          .join("\n");
+    }
   let changes = existingChanges;
   let reports = existingReports;
   const existingById = new Map(changes.map((change) => [change.id, change]));
