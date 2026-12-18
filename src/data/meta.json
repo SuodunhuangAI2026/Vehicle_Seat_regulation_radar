@@ -1,6 +1,6 @@
 {
-  "lastSuccessfulRun": "2026-12-18T02:14:54.237Z",
-  "lastAttemptedRun": "2026-12-18T02:14:54.237Z",
+  "lastSuccessfulRun": "2026-12-18T02:18:36.393Z",
+  "lastAttemptedRun": "2026-12-18T02:18:36.393Z",
   "sourceHealth": [
     {
       "sourceId": "src-4aed42c8513b",
@@ -498,20 +498,6 @@
       "error": "墨西哥轻型车安全框架法规NOM-194-SE-2021发布 · 2225 字符，0 个附件链接"
     },
     {
-      "sourceId": "src-8cd97eb51c50",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:15:11.251Z",
-      "lastSuccessAt": "2026-12-18T02:10:26.406Z",
-      "error": "HTTP 202"
-    },
-    {
-      "sourceId": "src-7e1c68e89540",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:15:11.977Z",
-      "lastSuccessAt": "2026-12-18T02:10:28.281Z",
-      "error": "HTTP 202"
-    },
-    {
       "sourceId": "src-7d81ae99db48",
       "status": "partial",
       "checkedAt": "2026-12-18T02:15:12.168Z",
@@ -566,13 +552,6 @@
       "retrievalUrls": [
         "https://www.c-ncap.org.cn"
       ]
-    },
-    {
-      "sourceId": "src-e01e9e75574e",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:15:18.926Z",
-      "lastSuccessAt": "2026-12-18T02:00:41.750Z",
-      "error": "ECONNRESET，备用入口 ECONNRESET，备用入口 ECONNRESET"
     },
     {
       "sourceId": "src-1ae66054c509",
@@ -782,13 +761,6 @@
       ]
     },
     {
-      "sourceId": "src-b363ce3d26ef",
-      "status": "failed",
-      "checkedAt": "2026-12-18T02:15:29.548Z",
-      "lastSuccessAt": "2026-12-18T02:01:08.674Z",
-      "error": "UND_ERR_CONNECT_TIMEOUT，备用入口 UND_ERR_CONNECT_TIMEOUT，备用入口 UND_ERR_CONNECT_TIMEOUT，备用入口 UND_ERR_CONNECT_TIMEOUT"
-    },
-    {
       "sourceId": "src-393043c8755e",
       "status": "partial",
       "checkedAt": "2026-12-18T02:15:30.049Z",
@@ -826,6 +798,40 @@
       "error": "原入口 The operation was aborted due to timeout。备用范围为 工信部汽车工业公告，仅供跟踪行业政策，未取得原机构专题。汽车工业 智能制造 装备工业科普宣传 首页 > 工业和信息化部 > 机关司局 > 装备工业一司 > 汽车工业 装备工业一司 机构职责 办事指南 工作动态 文件发布 机械工业 汽车工业 智能制造 汽车工业 一图读懂强制性国",
       "retrievalUrls": [
         "https://www.miit.gov.cn/jgsj/zbys/qcgy/index.html"
+      ]
+    },
+    {
+      "sourceId": "src-8cd97eb51c50",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:18:36.406Z",
+      "lastSuccessAt": "2026-12-18T02:18:36.406Z",
+      "error": "Automotive Regulatory Guide – 2022 - ACEA - European Automobile Manufacturers' Association · 1948 字符，3 个附件链接"
+    },
+    {
+      "sourceId": "src-7e1c68e89540",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:18:38.940Z",
+      "lastSuccessAt": "2026-12-18T02:18:38.940Z",
+      "error": "Automotive Regulatory Guide – 2023 - ACEA - European Automobile Manufacturers' Association · 2314 字符，2 个附件链接"
+    },
+    {
+      "sourceId": "src-e01e9e75574e",
+      "status": "unchanged",
+      "checkedAt": "2026-12-18T02:18:36.431Z",
+      "lastSuccessAt": "2026-12-18T02:18:36.431Z",
+      "error": "C-IASI汽车安全指数 · 518 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://www.ciasi.org.cn"
+      ]
+    },
+    {
+      "sourceId": "src-b363ce3d26ef",
+      "status": "partial",
+      "checkedAt": "2026-12-18T02:18:36.435Z",
+      "lastSuccessAt": "2026-12-18T02:18:36.435Z",
+      "error": "原入口 HTTP 404。备用范围为 中国标网目录，未取得原书籍页面。首页-中国标网 · 2524 字符，0 个附件链接",
+      "retrievalUrls": [
+        "https://webstore.spc.net.cn/"
       ]
     }
   ],

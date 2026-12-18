@@ -666,14 +666,21 @@ export function OverviewPage({
                           <StatusBadge
                             value={item.status}
                             label={
-                              item.status === "partial" && item.contentChanged
-                                ? "备用有变化"
+                              item.status === "partial" &&
+                              item.retrievalUrls?.[0]?.includes(
+                                "samr.gov.cn/jg/zsdw/",
+                              )
+                                ? "仅机构资料"
                                 : item.status === "partial" &&
-                                    source?.adapterId === "web"
-                                  ? "备用资料"
-                                  : item.baseline && item.status === "unchanged"
-                                    ? "已建基线"
-                                    : undefined
+                                    item.contentChanged
+                                  ? "备用有变化"
+                                  : item.status === "partial" &&
+                                      source?.adapterId === "web"
+                                    ? "备用资料"
+                                    : item.baseline &&
+                                        item.status === "unchanged"
+                                      ? "已建基线"
+                                      : undefined
                             }
                           />
                         </div>

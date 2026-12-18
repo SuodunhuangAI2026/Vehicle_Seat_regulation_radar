@@ -25,6 +25,16 @@ export async function inspectPage(bytes: Buffer, url: string): Promise<Page> {
       mergePages: true,
     });
     const body = clean(text);
+    const year = url.match(/ACEA-Regulatory-Guide-(\d{4})\.pdf$/)?.[1];
+    if (
+      year &&
+      !body
+        .slice(0, 200)
+        .replace(/\s/g, "")
+        .toLowerCase()
+        .includes("regulatoryguidewww.acea.auto" + year)
+    )
+      throw Error("指南版本不符");
     if (!totalPages) throw Error("PDF 无有效页面");
     return {
       title: "PDF",
@@ -193,6 +203,11 @@ export async function inspectPage(bytes: Buffer, url: string): Promise<Page> {
     !body.includes("中国标准出版社")
   )
     throw Error("未发现出版社信息");
+  if (
+    url.includes("art_6a36a7b1ee73495c97ee3ac2051395ac") &&
+    !body.includes("中国质量标准出版传媒有限公司")
+  )
+    throw Error("机构名称不符");
   if (body.length < 75) throw Error("未取得有效正文");
   const main = $("main,article,[role=main]").first();
   const root = clean(main.text()).length >= 75 ? main : $("body");
@@ -220,6 +235,7 @@ export async function inspectPage(bytes: Buffer, url: string): Promise<Page> {
 }
 
 const dynamic = new Map([
+  ["https://www.ciri.ac.cn/", /中国保险汽车安全指数.{0,50}(测评|规程)/],
   [
     "https://www.kncap.org/ncs/common/forward?pageUrl=mobile",
     /KNCAP.{0,220}자동차안전도평가 결과/,

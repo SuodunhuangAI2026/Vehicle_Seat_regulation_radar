@@ -205,6 +205,10 @@
     {
       "url": "https://www.spc.net.cn/",
       "note": "中国标准出版社官网，未取得原书籍页面"
+    },
+    {
+      "url": "https://www.samr.gov.cn/jg/zsdw/art/2022/art_6a36a7b1ee73495c97ee3ac2051395ac.html",
+      "note": "市场监管总局的中国质量标准出版传媒有限公司机构信息，仅可核对出版范围和官方网址，未取得书籍目录"
     }
   ],
   "src-7dd4393c19de": {
@@ -237,6 +241,18 @@
     {
       "url": "https://www.ciasi.org.cn/products/list-492.html",
       "note": "C-IASI 官方评价结果目录"
+    },
+    {
+      "url": "https://www.ciri.ac.cn/",
+      "note": "中保研发布的 C-IASI 测评结果与规程公告，不含官网全部车型详情"
     }
-  ]
+  ],
+  "src-8cd97eb51c50": {
+    "url": "https://www.acea.auto/files/ACEA-Regulatory-Guide-2022.pdf",
+    "note": "ACEA 官网 2022 年汽车法规指南 PDF 原件，未读取介绍页"
+  },
+  "src-7e1c68e89540": {
+    "url": "https://www.acea.auto/files/ACEA-Regulatory-Guide-2023.pdf",
+    "note": "ACEA 官网 2023 年汽车法规指南 PDF 原件，未读取介绍页"
+  }
 }
